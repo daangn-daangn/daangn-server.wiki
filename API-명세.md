@@ -1,0 +1,49 @@
+## API 명세
+
+### API 사용시 유의점
+- request 시 application/json 사용 
+- response 시 마찬가지로 content-type 을 application/json 으로 응답함
+
+### Request header 형식
+- 회원 인증이 필요한 API의 경우 추가해야함(비회원 제외)
+    key|type|value
+    ---|---|---
+    api_key|string|Bearer {jwt}
+    
+- api_key value의 예시
+    ```
+    Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJuaWNrTmFtZSI6ImtldmluX3N1Z28iLCJyb2xlcyI6WyJST0xFX1VTRVIiXSwiaXNzIjoiYWxnb3JpdGhtX3F1aXpfY3VyYXRvciIsImV4cCI6MTYyNzE5ODQwNSwiaWF0IjoxNjI3MTk0ODA1LCJ1c2VySWQiOiJ6b3JvXzI4MjUiLCJ1c2VyS2V5IjoyOH0.Ahl9IuevGfDTxxVlowf9RWAPPFcXKAsJuGLpXNTGYFxTlmWCBGl0Otgjn3LKslEynv8wo6yxuOZ1vvrJCWo-kw
+    ```
+
+### Response body 형식
+- 데이터 형식
+    key|type|value
+    ---|---|---
+    success|boolean|응답성공시 true, 실패시 false
+    response|Object|요청에 대응하는 결과 / 응답실패시 null
+    error|Object|응답실패시 실패원인 및 HTTP에러코드 / 응답성공시 null
+- 데이터 예시 (성공 응답)
+    ```json
+    {
+        "success": true,
+        "response": {
+            응답 내용
+        },
+        error: null
+    }
+    ```
+    - 실제 요청했던 내용이 response 의 내용안에 들어있게 됨
+- 데이터 예시 (실패 응답)
+    ```json
+    {
+        "success": false,
+        "response": null,
+        error: {
+            "message": "에러 내용",
+            "status": 500 
+        }
+    }
+    ```
+    - error.status 는 HTTP status code 이고 항상 500으로 고정되어 있는것이 아니라 에러 종류에 따라 바뀔 수 있음
+
+### 중요: 아래의 API 문서에서 표현할 Response 항목은 실제 응답의 response 부분만을 표기(success, error는 표기하지 않음)
