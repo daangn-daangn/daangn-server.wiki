@@ -52,11 +52,50 @@
 
 ## 1. Login
 
+- 회원 인증이 필요한 API X
+- 회원가입을 한 사용자는 로그인을 할 수 있다.
+
+### URL
+
+- `POST /api/auth`
+
+### Request
+
+| param        | type | required | description                    |
+|--------------|------|----------|--------------------------------|
+| access_token | body | true     | 카카오 로그인 API access_token |
+
+
+#### Request 예시
+
+```json
+{
+    "access_token": "yz6123kepyF2qasdfkar1234dGvQ321HrSasdfx0I2341PDZYigqe_04E40w"
+}
+```
+
+### Response
+
+- 성공(200)
+
+```json
+{
+    "api_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJvYXV0aElkIjoyMTcyNjMxOTY1LCJyb2xlcyI6WyJST0xFX1VTRVIiXSwiaXNzIjoiZGFhbmduLXNlcnZlciIsIm5pY2tuYW1lIjoi7IiY6rOg67mk7IqkIiwibG9jYXRpb24iOiLshJzsmrgiLCJpZCI6MSwibWFubmVyIjowLjAsImV4cCI6MTY0ODUzOTQ5MywiaWF0IjoxNjQ4NTMyMjkzLCJlbWFpbCI6Im11ZmZpbjAyQGhhbm1haWwubmV0In0.J7noU5NzlKtAkebCFIvIXGaPaUFOvZhx2PD4XvNi8a9g4uzvSgia8Vs34neD8HNVfVfpM_KLY0IcBHsUJeVQvA",
+    "nickname": "너구리",
+    "email": "muffin02@hanmail.net",
+    "location": "서울",
+    "profile_url": null,
+    "manner": 0.0
+}
+```
+
 ## 2. User
 
 ### 2-1. 회원가입
 
----
+- 회원 인증이 필요한 API X
+- 사용자는 회원가입을 할 수 있다.
+
 ### URL
 
 - `POST /api/users/join`
