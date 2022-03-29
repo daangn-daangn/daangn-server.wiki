@@ -7,3 +7,4 @@
 - 현재 로그인한 사용자의 정보를 불러옴
   - Client로부터 `accessToken`을 받아 사용자 정보를 조회할 때 사용
 
+### [로그아웃](https://developers.kakao.com/docs/latest/ko/kakaologin/rest-api#logout)
