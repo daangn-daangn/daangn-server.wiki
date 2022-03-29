@@ -1,4 +1,4 @@
-## API 명세
+## Summary
 
 ### API 사용시 유의점
 - request 시 application/json 사용 
