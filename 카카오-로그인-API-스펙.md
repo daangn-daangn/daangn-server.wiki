@@ -1,0 +1,9 @@
+## 카카오 로그인 API 
+
+- 프로젝트를 진행하며 API Server쪽에서 필요한 카카오 로그인 API 내용을 정리
+
+### [사용자 정보 받아오기](https://developers.kakao.com/docs/latest/ko/kakaologin/rest-api#req-user-info)
+
+- 현재 로그인한 사용자의 정보를 불러옴
+  - Client로부터 `accessToken`을 받아 사용자 정보를 조회할 때 사용
+
