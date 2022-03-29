@@ -47,3 +47,48 @@
     - error.status 는 HTTP status code 이고 항상 500으로 고정되어 있는것이 아니라 에러 종류에 따라 바뀔 수 있음
 
 ### 중요: 아래의 API 문서에서 표현할 Response 항목은 실제 응답의 response 부분만을 표기(success, error는 표기하지 않음)
+
+---
+
+## 1. Login
+
+## 2. User
+
+### 2-1. 회원가입
+
+---
+### URL
+
+- `POST /api/users/join`
+
+### Request
+
+| param        | type | required | description                    |
+|--------------|------|----------|--------------------------------|
+| access_token | body | true     | 카카오 로그인 API access_token |
+| nickname     | body | true     | 닉네임                         |
+| location     | body | true     | 사용자 지역                    |
+| profile_url  | body | false    | 프로필 이미지 URL              |
+
+#### Request 예시
+
+```json
+{
+    "access_token": "yz6123kepyF2qasdfkar1234dGvQ321HrSasdfx0I2341PDZYigqe_04E40w",
+    "nickname": "너구리",
+    "location": "서울시"
+}
+```
+
+### Response
+
+- 성공(200)
+
+```json
+{
+    "id": 1,
+    "oauth_id": 2172631965,
+    "email": "muffin02@hanmail.net"
+}
+```
+
