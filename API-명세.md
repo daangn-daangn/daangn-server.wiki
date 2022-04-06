@@ -89,9 +89,42 @@
 }
 ```
 
-## 3. User
+## 3. Logout
 
-### 3-1. 회원가입
+- `회원 인증이 필요한 API` 
+- 사용자는 로그아웃을 할 수 있다.
+
+### URL
+
+- `POST /api/auth/logout`
+
+### Request
+
+| param        | type | required | description                    |
+|--------------|------|----------|--------------------------------|
+| access_token | body | true     | 카카오 로그인 API access_token |
+
+
+#### Request 예시
+
+```json
+{
+    "access_token": "yz6123kepyF2qasdfkar1234dGvQ321HrSasdfx0I2341PDZYigqe_04E40w"
+}
+```
+
+### Response
+
+- 성공(200)
+
+```json
+{
+}
+```
+
+## 4. User
+
+### 4-1. 회원가입
 
 - 회원 인증이 필요한 API X
 - 사용자는 회원가입을 할 수 있다.
@@ -128,7 +161,7 @@
 
 ---
 
-### 3-2. 회원정보 수정
+### 4-2. 회원정보 수정
 
 - `회원 인증이 필요한 API` 
 - 사용자는 회원정보를 수정할 수 있다.
