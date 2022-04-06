@@ -126,3 +126,36 @@
 }
 ```
 
+---
+
+### 3-2. 회원정보 수정
+
+- 회원 인증이 필요한 API 
+- 사용자는 회원정보를 수정할 수 있다.
+
+### Request
+
+| param       | type | required | description   |
+|-------------|------|----------|---------------|
+| nickname    | body | true     | 닉네임        |
+| location    | body | true     | 지역 정보     |
+| profile_url | body | true     | 프로필 이미지 |
+
+#### Request 예시
+
+```json
+{
+    "nickname": "테스트 닉네임",
+    "location": "서울시 강동구",
+    "profile_url": "abcde"
+}
+```
+
+### Response
+
+- 성공(200)
+
+```json
+{
+}
+```
