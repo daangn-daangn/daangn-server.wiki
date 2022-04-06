@@ -159,7 +159,7 @@
 {
     "id": 1,
     "oauth_id": 2172631965,
-    "profile_url": null
+    "profile_url": "http://k.kakaocdn.net/dn/64fac/btryDjlyt8p/QFcrbqBCShUTP5e7KQ6Pf1/img_640x640.jpg"
 }
 ```
 
