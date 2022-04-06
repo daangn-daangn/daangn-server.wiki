@@ -57,7 +57,7 @@
 
 ### URL
 
-- `POST /api/auth`
+- `POST /api/auth/login`
 
 ### Request
 
@@ -88,6 +88,8 @@
     "manner": 0.0
 }
 ```
+
+---
 
 ## 3. Logout
 
@@ -121,6 +123,8 @@
 {
 }
 ```
+
+---
 
 ## 4. User
 
