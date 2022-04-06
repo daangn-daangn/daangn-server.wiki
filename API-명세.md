@@ -105,17 +105,12 @@
 | param        | type | required | description                    |
 |--------------|------|----------|--------------------------------|
 | access_token | body | true     | 카카오 로그인 API access_token |
-| nickname     | body | true     | 닉네임                         |
-| location     | body | true     | 사용자 지역                    |
-| profile_url  | body | false    | 프로필 이미지 URL              |
 
 #### Request 예시
 
 ```json
 {
-    "access_token": "yz6123kepyF2qasdfkar1234dGvQ321HrSasdfx0I2341PDZYigqe_04E40w",
-    "nickname": "너구리",
-    "location": "서울시"
+    "access_token": "yz6123kepyF2qasdfkar1234dGvQ321HrSasdfx0I2341PDZYigqe_04E40w"
 }
 ```
 
@@ -127,7 +122,7 @@
 {
     "id": 1,
     "oauth_id": 2172631965,
-    "email": "muffin02@hanmail.net"
+    "profile_url": ""
 }
 ```
 
