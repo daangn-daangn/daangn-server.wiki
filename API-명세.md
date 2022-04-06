@@ -133,6 +133,10 @@
 - 회원 인증이 필요한 API 
 - 사용자는 회원정보를 수정할 수 있다.
 
+### URL
+
+- `PUT /api/users`
+
 ### Request
 
 | param       | type | required | description   |
