@@ -122,7 +122,7 @@
 {
     "id": 1,
     "oauth_id": 2172631965,
-    "profile_url": ""
+    "profile_url": null
 }
 ```
 
