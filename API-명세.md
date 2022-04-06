@@ -27,9 +27,9 @@
     {
         "success": true,
         "response": {
-            응답 내용
+            "응답 내용(스트링이 아니라 객체)"
         },
-        error: null
+        "error": null
     }
     ```
     - 실제 요청했던 내용이 response 의 내용안에 들어있게 됨
@@ -38,7 +38,7 @@
     {
         "success": false,
         "response": null,
-        error: {
+        "error": {
             "message": "에러 내용",
             "status": 500 
         }
