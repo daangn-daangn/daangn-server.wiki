@@ -82,9 +82,8 @@
 {
     "api_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJvYXV0aElkIjoyMTcyNjMxOTY1LCJyb2xlcyI6WyJST0xFX1VTRVIiXSwiaXNzIjoiZGFhbmduLXNlcnZlciIsIm5pY2tuYW1lIjoi7IiY6rOg67mk7IqkIiwibG9jYXRpb24iOiLshJzsmrgiLCJpZCI6MSwibWFubmVyIjowLjAsImV4cCI6MTY0ODUzOTQ5MywiaWF0IjoxNjQ4NTMyMjkzLCJlbWFpbCI6Im11ZmZpbjAyQGhhbm1haWwubmV0In0.J7noU5NzlKtAkebCFIvIXGaPaUFOvZhx2PD4XvNi8a9g4uzvSgia8Vs34neD8HNVfVfpM_KLY0IcBHsUJeVQvA",
     "nickname": "너구리",
-    "email": "muffin02@hanmail.net",
     "location": "서울",
-    "profile_url": null,
+    "profile_url": "http://k.kakaocdn.net/dn/dpk9l1/btqmGhA2lKL/Oz0wDuJn1YV2DIn92f6DVK/img_110x110.jpg",
     "manner": 0.0
 }
 ```
