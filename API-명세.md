@@ -7,19 +7,19 @@
 
 | 대분류         | 기능             | method | URI                                       |
 |----------------|------------------|--------|-------------------------------------------|
-| 인증 관련      | 로그인           | POST   | /api/auth/login                           |
-|                | 로그아웃         | POST   | /api/auth/logout                          |
-| 유저 관련      | 회원가입         | POST   | /api/users/join                           |
-|                | 회원정보 수정    | PUT    | /api/users                                |
-| 거래 후기 관련 | 전체 후기 조회   | GET    | /api/sale-reviews/user/{user-id}          |
-|                | 판매자 후기 조회 | GET    | /api/sale-reviews/seller/{user-id}        |
-|                | 판매자 후기 등록 | POST   | /api/sale-reviews/seller                  |
-|                | 판매자 후기 수정 | PUT    | /api/sale-reviews/seller/{sale-review-id} |
-|                | 판매자 후기 삭제 | DELETE | /api/sale-reviews/seller/{sale-review-id} |
-|                | 구매자 후기 조회 | GET    | /api/sale-reviews/buyer/{user-id}         |
-|                | 구매자 후기 등록 | POST   | /api/sale-reviews/buyer                   |
-|                | 구매자 후기 수정 | PUT    | /api/sale-reviews/buyer/{sale-review-id}  |
-|                | 구매자 후기 삭제 | DELETE | /api/sale-reviews/buyer/{sale-review-id}  |
+| 인증 관련      | [로그인](#login)           | POST   | /api/auth/login                           |
+|                | [로그아웃](#logout)         | POST   | /api/auth/logout                          |
+| 유저 관련      | [회원가입](#회원가입)         | POST   | /api/users/join                           |
+|                | [회원정보 수정](#회원정보-수정)    | PUT    | /api/users                                |
+| 거래 후기 관련 | [전체 후기 조회](#전체-후기-조회)   | GET    | /api/sale-reviews/user/{user-id}          |
+|                | [판매자 후기 조회](#판매자-후기-조회) | GET    | /api/sale-reviews/seller/{user-id}        |
+|                | [판매자 후기 등록](#판매자-후기-등록) | POST   | /api/sale-reviews/seller                  |
+|                | [판매자 후기 수정](#판매자-후기-수정) | PUT    | /api/sale-reviews/seller/{sale-review-id} |
+|                | [판매자 후기 삭제](#판매자-후기-삭제) | DELETE | /api/sale-reviews/seller/{sale-review-id} |
+|                | [구매자 후기 조회](#구매자-후기-조회) | GET    | /api/sale-reviews/buyer/{user-id}         |
+|                | [구매자 후기 등록](#구매자-후기-등록) | POST   | /api/sale-reviews/buyer                   |
+|                | [구매자 후기 수정](#구매자-후기-수정) | PUT    | /api/sale-reviews/buyer/{sale-review-id}  |
+|                | [구매자 후기 삭제](#구매자-후기-삭제) | DELETE | /api/sale-reviews/buyer/{sale-review-id}  |
 
 
 ---
