@@ -5,8 +5,6 @@
     - [Request header 형식](#request-header-형식)
     - [Response body 형식](#response-body-형식)
 
-1.
-
 | 기능 | method | URI |
 |------|--------|-----|
 |[로그인](#login)  | POST       |/api/auth/login     |
