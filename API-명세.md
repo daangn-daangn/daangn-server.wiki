@@ -105,7 +105,7 @@
 ### Response
 
 - 성공(200)
-  - 현재 `timestamp`를 리턴한다.
+  - 현재 timestamp를 리턴한다.
 
 ```json
 {
