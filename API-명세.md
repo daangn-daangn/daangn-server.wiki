@@ -13,15 +13,13 @@
 | ---- |[회원정보 수정](#회원정보-수정)      | PUT        |/api/users    |
 | 후기  |[전체 후기 조회]()      | GET        |/api/sale-reviews/user/{user-id}    |
 | 후기  |[판매자 후기 조회]()      | GET        |/api/sale-reviews/user/{user-id}    |
-| 후기  |[구매자 후기 조회]()      | GET        |/api/sale-reviews/user/{user-id}    |
 | 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
-| 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
-| 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
-| 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
-| 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
-| 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
-| 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
-| 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
+| 후기  |[판매자 후기 수정]()      | GET        |/api/sale-reviews/user/{user-id}    |
+| 후기  |[판매자 후기 삭제]()      | GET        |/api/sale-reviews/user/{user-id}    |
+| 후기  |[구매자 후기 조회]()      | GET        |/api/sale-reviews/buyer/{user-id}    |
+| 후기  |[구매자 후기 등록]()      | POST        |/api/sale-reviews/buyer    |
+| 후기  |[구매자 후기 수정]()      | PUT        |/api/sale-reviews/buyer/{sale-review-id}    |
+| 후기  |[구매자 후기 삭제]()      | DELETE        |/api/sale-reviews/buyer/{sale-review-id}    |
 
 
 ---
