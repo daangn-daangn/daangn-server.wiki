@@ -1,9 +1,10 @@
 ## Index
 
-1. [공통사항](#summary)
+1. [공통사항](#공통사항)
     - [API 사용시 유의점](#api-사용시-유의점)
     - [Request header 형식](#request-header-형식)
     - [Response body 형식](#response-body-형식)
+    - [페이징 처리](#response-body-형식)
 
 | 대분류         | 기능             | method | URI                                       |
 |----------------|------------------|--------|-------------------------------------------|
@@ -71,6 +72,14 @@
     }
     ```
     - error.status 는 HTTP status code 이고 항상 500으로 고정되어 있는것이 아니라 에러 종류에 따라 바뀔 수 있음
+
+### 페이징 처리
+
+- 페이징 옵션이 필요한 경우 `page`, `size`를 추가 paramter로 전달한다.
+
+#### Request 예시
+
+- `/api/clubs?page=2&size=2`
 
 ### 중요: 아래의 API 문서에서 표현할 Response 항목은 실제 응답의 response 부분만을 표기(success, error는 표기하지 않음)
 
