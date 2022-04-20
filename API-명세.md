@@ -5,12 +5,30 @@
     - [Request header 형식](#request-header-형식)
     - [Response body 형식](#response-body-형식)
 
-| 기능 | method | URI |
-|------|--------|-----|
-|[로그인](#login)  | POST       |/api/auth/login     |
-|[로그아웃](#logout)      | POST        | /api/auth/logout    |
-|[회원가입](#회원가입)      | POST        |/api/users/join     |
-|[회원정보 수정](#회원정보-수정)      | PUT        |/api/users    |
+| 대분류 | 기능 | method | URI |
+| 대분류 |------|--------|-----|
+| 대분류 |[로그인](#login)  | POST       |/api/auth/login     |
+| 대분류 |[로그아웃](#logout)      | POST        | /api/auth/logout    |
+| ---- |[회원가입](#회원가입)      | POST        |/api/users/join     |
+| ---- |[회원정보 수정](#회원정보-수정)      | PUT        |/api/users    |
+| 후기  |[전체 후기 조회]()      | GET        |/api/sale-reviews/user/{user-id}    |
+| 후기  |[판매자 후기 조회]()      | GET        |/api/sale-reviews/user/{user-id}    |
+| 후기  |[구매자 후기 조회]()      | GET        |/api/sale-reviews/user/{user-id}    |
+| 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
+| 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
+
+| 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
+
+| 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
+
+| 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
+
+| 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
+
+| 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
+
+| 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
+
 
 ---
 
