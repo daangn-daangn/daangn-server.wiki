@@ -1,6 +1,6 @@
 ## Index
 
-1. [Summary](#summary)
+1. [공통사항](#summary)
     - [API 사용시 유의점](#api-사용시-유의점)
     - [Request header 형식](#request-header-형식)
     - [Response body 형식](#response-body-형식)
@@ -24,7 +24,7 @@
 
 ---
 
-## Summary
+## 공통사항
 
 ### API 사용시 유의점
 - request 시 application/json 사용 
