@@ -16,17 +16,11 @@
 | 후기  |[구매자 후기 조회]()      | GET        |/api/sale-reviews/user/{user-id}    |
 | 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
 | 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
-
 | 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
-
 | 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
-
 | 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
-
 | 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
-
 | 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
-
 | 후기  |[판매자 후기 등록]()      | GET        |/api/sale-reviews/user/{user-id}    |
 
 
