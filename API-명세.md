@@ -213,3 +213,198 @@
 {
 }
 ```
+
+---
+
+## SaleReview
+
+### 사용자의 전체 후기 조회
+
+- 사용자의 전체 후기를 조회할 수 있다.
+
+### URL
+
+- `GET /api/sale-reviews/user/{user-id}`
+
+### Request
+
+#### Request 예시
+
+### Response
+
+- 성공(200)
+
+```json
+```
+
+### 사용자의 판매자 후기 조회
+
+- 사용자의 판매자 후기를 조회할 수 있다.
+
+### URL
+
+- `GET /api/sale-reviews/seller/{user-id}`
+
+### Request
+
+#### Request 예시
+
+### Response
+
+- 성공(200)
+
+```json
+```
+
+### 사용자의 구매자 후기 조회
+
+- 사용자의 구매자 후기를 조회할 수 있다.
+
+### URL
+
+- `GET /api/sale-reviews/buyer/{user-id}`
+
+### Request
+
+#### Request 예시
+
+### Response
+
+- 성공(200)
+
+```json
+```
+
+### 판매자 후기 등록
+
+- 거래 완료한 구매자에 대한 판매자 후기를 남길 수 있다.
+
+### URL
+
+- `POST /api/sale-reviews/seller`
+
+### Request
+
+| param       | type | required | description   |
+|-------------|------|----------|---------------|
+| seller_id   | body | true     | 판매자 ID       |
+| buyer_id    | body | true     | 구매자 ID       |
+| content     | body | true     | 후기 내용       |
+
+#### Request 예시
+
+### Response
+
+- 성공(200)
+
+```json
+```
+
+### 판매자 후기 수정
+
+- 사용자는 자신이 작성한 판매자 후기를 수정할 수 있다.
+
+### URL
+
+- `PUT /api/sale-reviews/seller/{sale-review-id}`
+
+### Request
+
+| param       | type | required | description   |
+|-------------|------|----------|---------------|
+| content     | body | true     | 후기 내용       |
+
+#### Request 예시
+
+### Response
+
+- 성공(200)
+
+```json
+```
+
+### 판매자 후기 삭제
+
+- 사용자는 자신이 작성한 판매자 후기를 삭제할 수 있다.
+
+### URL
+
+- `DELETE /api/sale-reviews/seller/{sale-review-id}`
+
+### Request
+
+#### Request 예시
+
+### Response
+
+- 성공(200)
+
+```json
+```
+
+### 구매자 후기 등록
+
+- 거래 완료한 판매자에 대한 구매자 후기를 남길 수 있다.
+
+### URL
+
+- `POST /api/sale-reviews/buyer`
+
+### Request
+
+| param       | type | required | description   |
+|-------------|------|----------|---------------|
+| seller_id   | body | true     | 판매자 ID       |
+| buyer_id    | body | true     | 구매자 ID       |
+| content     | body | true     | 후기 내용       |
+
+#### Request 예시
+
+### Response
+
+- 성공(200)
+
+```json
+```
+
+### 구매자 후기 수정
+
+- 사용자는 자신이 작성한 구매자 후기를 수정할 수 있다.
+
+### URL
+
+- `PUT /api/sale-reviews/buyer/{sale-review-id}`
+
+### Request
+
+| param       | type | required | description   |
+|-------------|------|----------|---------------|
+| content     | body | true     | 후기 내용       |
+
+#### Request 예시
+
+### Response
+
+- 성공(200)
+
+```json
+```
+
+### 구매자 후기 삭제
+
+- 사용자는 자신이 작성한 구매자 후기를 삭제할 수 있다.
+
+### URL
+
+- `DELETE /api/sale-reviews/buyer/{sale-review-id}`
+
+### Request
+
+#### Request 예시
+
+### Response
+
+- 성공(200)
+
+```json
+```
