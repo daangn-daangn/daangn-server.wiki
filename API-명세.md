@@ -88,6 +88,28 @@
 
 ---
 
+## Health Check
+
+- `회원 인증이 필요하지 않은 API`
+- 서버 상태 체크 API
+
+### URL
+
+- `GET /api/hcheck`
+
+### Request
+
+#### Request 예시
+
+### Response
+
+- 성공(200)
+
+```json
+{
+}
+```
+
 ## Login
 
 - `회원 인증이 필요하지 않은 API`
