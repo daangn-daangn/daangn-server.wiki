@@ -104,9 +104,11 @@
 ### Response
 
 - 성공(200)
+  - 현재 `timestamp`를 리턴한다.
 
 ```json
 {
+    "response": 1650430789815
 }
 ```
 
