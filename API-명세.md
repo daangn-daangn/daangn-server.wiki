@@ -4,7 +4,8 @@
     - [API 사용시 유의점](#api-사용시-유의점)
     - [Request header 형식](#request-header-형식)
     - [Response body 형식](#response-body-형식)
-    - [페이징 처리](#response-body-형식)
+    - [페이징 처리](#페이징-처리)
+    - [중요사항](#중요사항)
 
 | 대분류         | 기능             | method | URI                                       |
 |----------------|------------------|--------|-------------------------------------------|
@@ -75,13 +76,15 @@
 
 ### 페이징 처리
 
-- 페이징 옵션이 필요한 경우 `page`, `size`를 추가 paramter로 전달한다.
+- 페이징 옵션이 필요한 경우 `page`, `size`를 추가 Query paramter로 전달한다.
 
 #### Request 예시
 
 - `/api/clubs?page=2&size=2`
 
-### 중요: 아래의 API 문서에서 표현할 Response 항목은 실제 응답의 response 부분만을 표기(success, error는 표기하지 않음)
+### 중요사항
+
+- 아래 API 문서에서 표현할 Response 항목은 실제 응답의 `response` 부분만을 표기한다. (success, error는 표기하지 않음)
 
 ---
 
