@@ -24,8 +24,6 @@
 |                | [구매자 후기 삭제](#구매자-후기-삭제) | DELETE | /api/sale-reviews/buyer/{sale-review-id}  |
 
 
----
-
 ## 공통사항
 
 ### API 사용시 유의점
