@@ -266,25 +266,6 @@
 ```json
 ```
 
-### 구매자 후기 조회
-
-- 사용자의 구매자 후기를 조회할 수 있다.
-
-### URL
-
-- `GET /api/sale-reviews/buyer/{user-id}`
-
-### Request
-
-#### Request 예시
-
-### Response
-
-- 성공(200)
-
-```json
-```
-
 ### 판매자 후기 등록
 
 - 거래 완료한 구매자에 대한 판매자 후기를 남길 수 있다.
@@ -340,6 +321,25 @@
 ### URL
 
 - `DELETE /api/sale-reviews/seller/{sale-review-id}`
+
+### Request
+
+#### Request 예시
+
+### Response
+
+- 성공(200)
+
+```json
+```
+
+### 구매자 후기 조회
+
+- 사용자의 구매자 후기를 조회할 수 있다.
+
+### URL
+
+- `GET /api/sale-reviews/buyer/{user-id}`
 
 ### Request
 
