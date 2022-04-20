@@ -1,5 +1,5 @@
 ## Index
-
+서버 상태 체크
 1. [공통사항](#공통사항)
     - [API 사용시 유의점](#api-사용시-유의점)
     - [Request header 형식](#request-header-형식)
@@ -9,6 +9,7 @@
 
 | 대분류         | 기능             | method | URI                                       |
 |----------------|------------------|--------|-------------------------------------------|
+| 서버 상태 체크    | [Health Check](#health-check)| GET   | /api/hcheck                          |
 | 인증 관련      | [로그인](#login)           | POST   | /api/auth/login                           |
 |                | [로그아웃](#logout)         | POST   | /api/auth/logout                          |
 | 유저 관련      | [회원가입](#회원가입)         | POST   | /api/users/join                           |
