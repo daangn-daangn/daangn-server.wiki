@@ -1,5 +1,5 @@
 ## Index
-서버 상태 체크
+
 1. [공통사항](#공통사항)
     - [API 사용시 유의점](#api-사용시-유의점)
     - [Request header 형식](#request-header-형식)
