@@ -348,27 +348,31 @@
 
 ### 물품 등록
 
-- 사용자는 회원정보를 수정할 수 있다.
+- 사용자는 물품을 등록할 수 있다.
 
 ### URL
 
-- `PUT /api/users`
+- `POST /api/products`
 
 ### Request
 
-| param       | type | required | description   |
-|-------------|------|----------|---------------|
-| nickname    | body | true     | 닉네임        |
-| location    | body | true     | 지역 정보     |
-| profile_url | body | true     | 프로필 이미지 |
+| param       | type | required | description                 |
+|-------------|------|----------|-----------------------------|
+| category_id        | body | true     | 카테고리 id(ex.1,2,3,4,5) |
+| title              | body | true     | 판매글 제목       |
+| name               | body | true     | 물품명                 |
+| price              | body | true     | 가격 |
+| description        | body | true     | 물품 설명 |
 
 #### Request 예시
 
 ```json
 {
-    "nickname": "테스트 닉네임",
-    "location": "서울시 강동구",
-    "profile_url": "abcde"
+    "category_id": 1,
+    "title": "맥북 팝니다",
+    "name": "맥북",
+    "price": 9999,
+    "description": "미중고 맥북 팝니다"
 }
 ```
 
@@ -378,6 +382,9 @@
 
 ```json
 {
+    "success": true,
+    "response": 13,
+    "error": null
 }
 ```
 
