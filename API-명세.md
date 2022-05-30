@@ -272,26 +272,25 @@
 
 ### 물품 조회(회원 전용)
 
-- `회원 인증이 필요하지 않은 API`
-- 사용자는 회원가입을 할 수 있다.
+- 사용자는 물품 목록을 조회할 수 있다.
 
 ### URL
 
-- `POST /api/users/join`
+- `GET /api/products`
+- `GET /api/clubs?title=맥북`
+- `GET /api/clubs?category=3`
+- `GET /api/clubs?category=1,2,3`
+- `GET /api/clubs?title=맥북&category=5`
+- `GET /api/clubs?title=맥북&category=1,2,5`
 
 ### Request
 
-| param        | type | required | description                    |
-|--------------|------|----------|--------------------------------|
-| access_token | body | true     | 카카오 로그인 API access_token |
-
-#### Request 예시
-
-```json
-{
-    "access_token": "yz6123kepyF2qasdfkar1234dGvQ321HrSasdfx0I2341PDZYigqe_04E40w"
-}
-```
+| param    | type         | required | description                                         |
+|----------|--------------|----------|-----------------------------------------------------|
+| title    | query string | false    | 판매글 제목                                            |
+| category | query string | false    | 카테고리 id(ex.1,2,3,4,5)                         |
+|          |              |          | e.g. 카테고리 1건 조회 시 - category=1              |
+|          |              |          | e.g. 카테고리 2건 이상 조회 시 - category=1,2,3,4,5 |
 
 ### Response
 
