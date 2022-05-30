@@ -277,11 +277,11 @@
 ### URL
 
 - `GET /api/products`
-- `GET /api/clubs?title=맥북`
-- `GET /api/clubs?category=3`
-- `GET /api/clubs?category=1,2,3`
-- `GET /api/clubs?title=맥북&category=5`
-- `GET /api/clubs?title=맥북&category=1,2,5`
+- `GET /api/products?title=맥북`
+- `GET /api/products?category=3`
+- `GET /api/products?category=1,2,3`
+- `GET /api/products?title=맥북&category=5`
+- `GET /api/products?title=맥북&category=1,2,5`
 
 ### Request
 
