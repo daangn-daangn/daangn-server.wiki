@@ -398,19 +398,23 @@
 
 ### Request
 
-| param       | type | required | description   |
-|-------------|------|----------|---------------|
-| nickname    | body | true     | 닉네임        |
-| location    | body | true     | 지역 정보     |
-| profile_url | body | true     | 프로필 이미지 |
+| param       | type | required | description                 |
+|-------------|------|----------|-----------------------------|
+| category_id        | body | true     | 카테고리 id(ex.1,2,3,4,5) |
+| title              | body | true     | 판매글 제목       |
+| name               | body | true     | 물품명                 |
+| price              | body | true     | 가격 |
+| description        | body | true     | 물품 설명 |
 
 #### Request 예시
 
 ```json
 {
-    "nickname": "테스트 닉네임",
-    "location": "서울시 강동구",
-    "profile_url": "abcde"
+    "category_id": 1,
+    "title": "맥북 팝니다",
+    "name": "맥북",
+    "price": 9999,
+    "description": "미중고 맥북 팝니다"
 }
 ```
 
@@ -420,6 +424,20 @@
 
 ```json
 {
+}
+```
+
+- 실패(401)
+  - 판매자가 아닌 사용자가 물품 수정을 하려는 경우
+
+```json
+{
+    "success": false,
+    "response": null,
+    "error": {
+        "message": "Authentication error (cause: 물품 수정은 판매자만 가능합니다.)",
+        "status": 401
+    }
 }
 ```
 
