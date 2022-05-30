@@ -544,6 +544,37 @@
 
 ### 찜한 상품 목록 조회
 
+### URL
+
+- `GET /api/favorite-products`
+
+### Response
+
+- 성공(200)
+
+```json
+[
+    {
+        "title": "mockProduct 팝니다2",
+        "location": "노원구 상계동",
+        "price": 20000,
+        "image_url": null,
+        "favorite_count": 4,
+        "chatting_count": 0,
+        "created_at": "2022-05-31T08:10:54.361287"
+    },
+    {
+        "title": "mockProduct 팝니다1",
+        "location": "노원구 상계동",
+        "price": 10000,
+        "image_url": null,
+        "favorite_count": 5,
+        "chatting_count": 4,
+        "created_at": "2022-05-31T08:10:54.355857"
+    }
+]
+```
+
 ### 찜하기 등록
 
 - 사용자는 원하는 물품을 찜할 수 있다.
