@@ -14,6 +14,8 @@
 |                | [로그아웃](#logout)         | POST   | /api/auth/logout                          |
 | 유저 관련      | [회원가입](#회원가입)         | POST   | /api/users/join                           |
 |                | [회원정보 수정](#회원정보-수정)    | PUT    | /api/users                                |
+| 물품 관련      | [회원가입](#회원가입)         | POST   | /api/users/join                           |
+|                | [회원정보 수정](#회원정보-수정)    | PUT    | /api/users                                |
 | 거래 후기 관련 | [전체 후기 조회](#전체-후기-조회)   | GET    | /api/sale-reviews/user/{user-id}          |
 |                | [판매자 후기 조회](#판매자-후기-조회) | GET    | /api/sale-reviews/seller/{user-id}        |
 |                | [판매자 후기 등록](#판매자-후기-등록) | POST   | /api/sale-reviews/seller                  |
