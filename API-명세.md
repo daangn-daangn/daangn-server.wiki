@@ -297,11 +297,53 @@
 - 성공(200)
 
 ```json
-{
-    "id": 1,
-    "oauth_id": 2172631965,
-    "profile_url": "http://k.kakaocdn.net/dn/64fac/btryDjlyt8p/QFcrbqBCShUTP5e7KQ6Pf1/img_640x640.jpg"
-}
+[
+    {
+        "title": "mockProduct 팝니다12",
+        "location": "노원구 상계동",
+        "price": 170000,
+        "image_url": null,
+        "favorite_count": 0,
+        "chatting_count": 0,
+        "created_at": "2022-05-31T05:01:26.660024"
+    },
+    {
+        "title": "mockProduct 팝니다11",
+        "location": "노원구 상계동",
+        "price": 160000,
+        "image_url": null,
+        "favorite_count": 0,
+        "chatting_count": 0,
+        "created_at": "2022-05-31T05:01:26.659081"
+    },
+    {
+        "title": "mockProduct 팝니다10",
+        "location": "노원구 상계동",
+        "price": 150000,
+        "image_url": null,
+        "favorite_count": 0,
+        "chatting_count": 0,
+        "created_at": "2022-05-31T05:01:26.658115"
+    },
+    {
+        "title": "mockProduct 팝니다9",
+        "location": "노원구 상계동",
+        "price": 140000,
+        "image_url": null,
+        "favorite_count": 0,
+        "chatting_count": 0,
+        "created_at": "2022-05-31T05:01:26.656675"
+    },
+    {
+        "title": "mockProduct 팝니다8",
+        "location": "노원구 상계동",
+        "price": 130000,
+        "image_url": null,
+        "favorite_count": 0,
+        "chatting_count": 0,
+        "created_at": "2022-05-31T05:01:26.655541"
+    }
+]
 ```
 
 ### 물품 등록
