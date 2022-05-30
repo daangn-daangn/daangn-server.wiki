@@ -382,9 +382,7 @@
 
 ```json
 {
-    "success": true,
-    "response": 13,
-    "error": null
+    "product_id": 13
 }
 ```
 
