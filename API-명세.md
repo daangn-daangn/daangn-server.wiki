@@ -451,28 +451,25 @@
 
 ### Request
 
-| param       | type | required | description   |
-|-------------|------|----------|---------------|
-| nickname    | body | true     | 닉네임        |
-| location    | body | true     | 지역 정보     |
-| profile_url | body | true     | 프로필 이미지 |
-
-#### Request 예시
-
-```json
-{
-    "nickname": "테스트 닉네임",
-    "location": "서울시 강동구",
-    "profile_url": "abcde"
-}
-```
+- None
 
 ### Response
 
 - 성공(200)
 
 ```json
+```
+
+- 실패(401)
+
+```json
 {
+    "success": false,
+    "response": null,
+    "error": {
+        "message": "Authentication error (cause: 물품 삭제는 판매자만 가능합니다.)",
+        "status": 401
+    }
 }
 ```
 
