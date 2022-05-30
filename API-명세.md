@@ -270,7 +270,7 @@
 
 ## Product
 
-### 물품 조회
+### 물품 조회(회원 전용)
 
 - `회원 인증이 필요하지 않은 API`
 - 사용자는 회원가입을 할 수 있다.
@@ -305,13 +305,118 @@
 }
 ```
 
-### 회원정보 수정
+### 물품 등록
 
 - 사용자는 회원정보를 수정할 수 있다.
 
 ### URL
 
 - `PUT /api/users`
+
+### Request
+
+| param       | type | required | description   |
+|-------------|------|----------|---------------|
+| nickname    | body | true     | 닉네임        |
+| location    | body | true     | 지역 정보     |
+| profile_url | body | true     | 프로필 이미지 |
+
+#### Request 예시
+
+```json
+{
+    "nickname": "테스트 닉네임",
+    "location": "서울시 강동구",
+    "profile_url": "abcde"
+}
+```
+
+### Response
+
+- 성공(200)
+
+```json
+{
+}
+```
+
+### 물품 수정
+
+- 판매자는 물품 정보를 수정할 수 있다.
+
+### URL
+
+- `PUT /api/products/{productId}`
+
+### Request
+
+| param       | type | required | description   |
+|-------------|------|----------|---------------|
+| nickname    | body | true     | 닉네임        |
+| location    | body | true     | 지역 정보     |
+| profile_url | body | true     | 프로필 이미지 |
+
+#### Request 예시
+
+```json
+{
+    "nickname": "테스트 닉네임",
+    "location": "서울시 강동구",
+    "profile_url": "abcde"
+}
+```
+
+### Response
+
+- 성공(200)
+
+```json
+{
+}
+```
+
+### 물품 삭제
+
+- 판매자는 물품 정보를 삭제할 수 있다.
+
+### URL
+
+- `DELETE /api/products/{productId}`
+
+### Request
+
+| param       | type | required | description   |
+|-------------|------|----------|---------------|
+| nickname    | body | true     | 닉네임        |
+| location    | body | true     | 지역 정보     |
+| profile_url | body | true     | 프로필 이미지 |
+
+#### Request 예시
+
+```json
+{
+    "nickname": "테스트 닉네임",
+    "location": "서울시 강동구",
+    "profile_url": "abcde"
+}
+```
+
+### Response
+
+- 성공(200)
+
+```json
+{
+}
+```
+
+### 물품 판매 완료 처리
+
+- 판매자는 등록한 물품을 판매 완료 상태로 바꿀 수 있다.
+
+### URL
+
+- `PUT /api/products/sold-out/{productId}`
 
 ### Request
 
