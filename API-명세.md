@@ -540,6 +540,76 @@
 
 ---
 
+## FavoriteProduct
+
+### 찜한 상품 목록 조회
+
+### 찜하기 등록
+
+- 사용자는 원하는 물품을 찜할 수 있다.
+
+### URL
+
+- `POST /api/favorite-products`
+
+### Request
+
+| param       | type | required | description                 |
+|-------------|------|----------|-----------------------------|
+| product_id        | body | true     | 물품 id |
+
+#### Request 예시
+
+```json
+{
+    "product_id": 1
+}
+```
+
+### Response
+
+- 성공(200)
+
+```json
+{
+    "favorite_id": 8
+}
+```
+
+### 찜하기 삭제
+
+- 사용자는 자신이 찜한 물품을 삭제할 수 있다.
+
+### URL
+
+- `DELETE /api/favorite-products/{favoriteId}`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+```
+
+- 실패(401)
+
+```json
+{
+    "success": false,
+    "response": null,
+    "error": {
+        "message": "Authentication error (cause: 물품 삭제는 판매자만 가능합니다.)",
+        "status": 401
+    }
+}
+```
+
+---
+
 ## SaleReview
 
 ### 전체 후기 조회
