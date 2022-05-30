@@ -14,6 +14,8 @@
 |                | [로그아웃](#logout)         | POST   | /api/auth/logout                          |
 | 유저 관련      | [회원가입](#회원가입)         | POST   | /api/users/join                           |
 |                | [회원정보 수정](#회원정보-수정)    | PUT    | /api/users                                |
+| 카테고리 관련      | [카테고리 목록 조회](#회원가입)         | GET   | /api/categories                         |
+|                | [카테고리 한 건 조회](#회원정보-수정)    | GET    | /api/categories/{id}                          |
 | 물품 관련      | [물품 리스트 조회(회원 전용)](#물품-리스트-조회회원-전용)         | GET   | /api/products                           |
 |                | [물품 상세 정보 조회(TO DO)](#물품-상세-정보-조회)    |    |                                 |
 |                | [물품 등록](#물품-등록)    | POST    | /api/products                                |
