@@ -14,8 +14,11 @@
 |                | [로그아웃](#logout)         | POST   | /api/auth/logout                          |
 | 유저 관련      | [회원가입](#회원가입)         | POST   | /api/users/join                           |
 |                | [회원정보 수정](#회원정보-수정)    | PUT    | /api/users                                |
-| 물품 관련      | [물품조회](#회원가입)         | POST   | /api/users/join                           |
-|                | [회원정보 수정](#회원정보-수정)    | PUT    | /api/users                                |
+| 물품 관련      | [물품 조회(회원 전용)](#회원가입)         | GET   | /api/products                           |
+|                | [물품 등록](#회원정보-수정)    | POST    | /api/products                                |
+|                | [물품 수정](#회원정보-수정)    | PUT    | /api/products/{productId}                    |
+|                | [물품 삭제](#회원정보-수정)    | DELETE    | /api/products/{productId}                    |
+|                | [물품 판매 완료 처리](#회원정보-수정)    | PUT    | /api/products/sold-out/{productId}     |
 | 거래 후기 관련 | [전체 후기 조회](#전체-후기-조회)   | GET    | /api/sale-reviews/user/{user-id}          |
 |                | [판매자 후기 조회](#판매자-후기-조회) | GET    | /api/sale-reviews/seller/{user-id}        |
 |                | [판매자 후기 등록](#판매자-후기-등록) | POST   | /api/sale-reviews/seller                  |
