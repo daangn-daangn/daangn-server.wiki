@@ -548,6 +548,10 @@
 
 - `GET /api/favorite-products`
 
+### Request
+
+- None
+
 ### Response
 
 - 성공(200)
