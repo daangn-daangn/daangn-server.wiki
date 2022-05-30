@@ -485,17 +485,13 @@
 
 | param       | type | required | description   |
 |-------------|------|----------|---------------|
-| nickname    | body | true     | 닉네임        |
-| location    | body | true     | 지역 정보     |
-| profile_url | body | true     | 프로필 이미지 |
+| buyer_id    | body | true     | 구매자 user_id  |
 
 #### Request 예시
 
 ```json
 {
-    "nickname": "테스트 닉네임",
-    "location": "서울시 강동구",
-    "profile_url": "abcde"
+    "buyer_id": 1
 }
 ```
 
@@ -505,6 +501,34 @@
 
 ```json
 {
+}
+```
+
+- 실패(401)
+  - 판매자가 아닌 경우
+
+```json
+{
+    "success": false,
+    "response": null,
+    "error": {
+        "message": "Authentication error (cause: 물품 판매 완료 처리는 판매자만 가능합니다.)",
+        "status": 401
+    }
+}
+```
+
+- 실패(404)
+  - 구매자가 존재하지 않는 경우
+
+```json
+{
+    "success": false,
+    "response": null,
+    "error": {
+        "message": "Could not found 'User' with query values (userId = 100)",
+        "status": 404
+    }
 }
 ```
 
