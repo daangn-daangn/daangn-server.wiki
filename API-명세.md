@@ -154,7 +154,7 @@
     "nickname": "너구리",
     "location": "서울",
     "profile_url": "http://k.kakaocdn.net/dn/dpk9l1/btqmGhA2lKL/Oz0wDuJn1YV2DIn92f6DVK/img_110x110.jpg",
-    "manner": 0.0
+    "manner": 36.5
 }
 ```
 
