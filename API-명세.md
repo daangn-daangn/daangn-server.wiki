@@ -14,7 +14,7 @@
 |                | [로그아웃](#logout)         | POST   | /api/auth/logout                          |
 | 유저 관련      | [회원가입](#회원가입)         | POST   | /api/users/join                           |
 |                | [회원정보 수정](#회원정보-수정)    | PUT    | /api/users                                |
-| 물품 관련      | [회원가입](#회원가입)         | POST   | /api/users/join                           |
+| 물품 관련      | [물품조회](#회원가입)         | POST   | /api/users/join                           |
 |                | [회원정보 수정](#회원정보-수정)    | PUT    | /api/users                                |
 | 거래 후기 관련 | [전체 후기 조회](#전체-후기-조회)   | GET    | /api/sale-reviews/user/{user-id}          |
 |                | [판매자 후기 조회](#판매자-후기-조회) | GET    | /api/sale-reviews/seller/{user-id}        |
@@ -194,6 +194,80 @@
 ## User
 
 ### 회원가입
+
+- `회원 인증이 필요하지 않은 API`
+- 사용자는 회원가입을 할 수 있다.
+
+### URL
+
+- `POST /api/users/join`
+
+### Request
+
+| param        | type | required | description                    |
+|--------------|------|----------|--------------------------------|
+| access_token | body | true     | 카카오 로그인 API access_token |
+
+#### Request 예시
+
+```json
+{
+    "access_token": "yz6123kepyF2qasdfkar1234dGvQ321HrSasdfx0I2341PDZYigqe_04E40w"
+}
+```
+
+### Response
+
+- 성공(200)
+
+```json
+{
+    "id": 1,
+    "oauth_id": 2172631965,
+    "profile_url": "http://k.kakaocdn.net/dn/64fac/btryDjlyt8p/QFcrbqBCShUTP5e7KQ6Pf1/img_640x640.jpg"
+}
+```
+
+### 회원정보 수정
+
+- 사용자는 회원정보를 수정할 수 있다.
+
+### URL
+
+- `PUT /api/users`
+
+### Request
+
+| param       | type | required | description   |
+|-------------|------|----------|---------------|
+| nickname    | body | true     | 닉네임        |
+| location    | body | true     | 지역 정보     |
+| profile_url | body | true     | 프로필 이미지 |
+
+#### Request 예시
+
+```json
+{
+    "nickname": "테스트 닉네임",
+    "location": "서울시 강동구",
+    "profile_url": "abcde"
+}
+```
+
+### Response
+
+- 성공(200)
+
+```json
+{
+}
+```
+
+---
+
+## Product
+
+### 물품 조회
 
 - `회원 인증이 필요하지 않은 API`
 - 사용자는 회원가입을 할 수 있다.
