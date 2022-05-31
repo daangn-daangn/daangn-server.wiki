@@ -14,6 +14,7 @@
 |                | [로그아웃](#logout)         | POST   | /api/auth/logout                          |
 | 유저 관련      | [회원가입](#회원가입)         | POST   | /api/users/join                           |
 |                | [회원정보 수정](#회원정보-수정)    | PUT    | /api/users                                |
+|                | [닉네임 중복 체크](#회원정보-수정)    | GET    | /api/users/nickname                                |
 | 카테고리 관련      | [카테고리 목록 조회](#카테고리-목록-조회)         | GET   | /api/categories                         |
 |                | [카테고리 한 건 조회](#카테고리-한-건-조회)    | GET    | /api/categories/{id}                          |
 | 물품 관련        | [물품 리스트 조회(회원 전용)](#물품-리스트-조회회원-전용)         | GET   | /api/products                           |
@@ -271,6 +272,40 @@
 ```json
 {
 }
+```
+
+### 닉네임 중복 체크 
+
+- 사용중인 닉네임 여부를 확인할 수 있다.
+
+### URL
+
+- `GET /api/users/nickname`
+
+### Request
+
+| param    | type         | required | description                                         |
+|----------|--------------|----------|-----------------------------------------------------|
+| name    | query string | true    | 중복 여부를 확인할 닉네임                                   |
+
+### Request 예시
+
+- `GET /api/users/nickname?name=테스트닉네임1`
+
+### Response
+
+- 성공(200) 
+  - 존재하지 않는 닉네임인 경우
+
+```json
+true
+```
+
+- 성공(200)
+  - 이미 존재하는 닉네임인 경우
+ 
+```json
+false
 ```
 
 ---
