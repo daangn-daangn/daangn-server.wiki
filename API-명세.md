@@ -356,6 +356,20 @@ false
 }
 ```
 
+- 실패(401)
+  - 자기 자신의 매너평가하는 경우
+
+```json
+{
+    "success": false,
+    "response": null,
+    "error": {
+        "message": "Authentication error (cause: 자기 자신은 매너평가를 할 수 없습니다.)",
+        "status": 401
+    }
+}
+```
+
 ---
 
 ## Category
