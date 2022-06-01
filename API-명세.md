@@ -18,7 +18,7 @@
 | 카테고리 관련      | [카테고리 목록 조회](#카테고리-목록-조회)         | GET   | /api/categories                         |
 |                | [카테고리 한 건 조회](#카테고리-한-건-조회)    | GET    | /api/categories/{id}                          |
 | 물품 관련        | [물품 리스트 조회(회원 전용)](#물품-리스트-조회회원-전용)         | GET   | /api/products                           |
-|                | [물품 리스트 조회(비회원 전용)(TO DO)](#물품-리스트-조회비회원-전용)    | GET    | /api/non-member/products          |
+|                | [물품 리스트 조회(비회원 전용)](#물품-리스트-조회비회원-전용)    | GET    | /api/non-member/products          |
 |                | [물품 상세 정보 조회(TO DO)](#물품-상세-정보-조회)    |    |                                 |
 |                | [물품 등록](#물품-등록)    | POST    | /api/products                                |
 |                | [물품 수정](#물품-수정)    | PUT    | /api/products/{productId}                    |
@@ -524,16 +524,17 @@ false
 
 ### 물품 리스트 조회(비회원 전용)
 
-- 사용자는 물품 목록을 조회할 수 있다.
+- 비회원인 사용자도 물품 목록을 조회할 수 있다.
+  - 비회원으로 조회하는 경우 사용자의 위치 정보에 관계없이 최신 등록된 물품부터 보여준다.
 
 ### URL
 
-- `GET /api/products`
-- `GET /api/products?title=맥북`
-- `GET /api/products?category=3`
-- `GET /api/products?category=1,2,3`
-- `GET /api/products?title=맥북&category=5`
-- `GET /api/products?title=맥북&category=1,2,5`
+- `GET /api/non-member/products`
+- `GET /api/non-member/products?title=맥북`
+- `GET /api/non-member/products?category=3`
+- `GET /api/non-member/products?category=1,2,3`
+- `GET /api/non-member/products?title=맥북&category=5`
+- `GET /api/non-member/products?title=맥북&category=1,2,5`
 
 ### Request
 
