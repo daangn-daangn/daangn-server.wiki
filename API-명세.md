@@ -18,7 +18,7 @@
 |                | [닉네임 중복 체크](#닉네임-중복-체크)    | GET    | /api/users/nickname                                |
 | 매너 평가 관련    | [매너 평가](#닉네임-중복-체크)    | POST    | /api/users/nickname                                |
 | 카테고리 관련      | [카테고리 목록 조회](#카테고리-목록-조회)         | GET   | /api/categories                         |
-|                | [카테고리 한 건 조회](#카테고리-한-건-조회)    | GET    | /api/categories/{id}                          |
+|                | [카테고리 한 건 조회](#카테고리-한-건-조회)    | GET    | /api/categories/{category-id}                 |
 | 물품 관련        | [물품 리스트 조회(회원 전용)](#물품-리스트-조회회원-전용)         | GET   | /api/products                           |
 |                | [물품 리스트 조회(비회원 전용)](#물품-리스트-조회비회원-전용)    | GET    | /api/non-member/products          |
 |                | [물품 상세 정보 조회(TO DO)](#물품-상세-정보-조회)    | GET   | /api/products/{product-id}                 |
@@ -422,7 +422,7 @@ false
 
 ### URL
 
-- `GET /api/categories/{id}`
+- `GET /api/categories/{category-id}`
 
 ### Request
 
@@ -614,7 +614,7 @@ false
 
 ### URL
 
-- `GET /api/products/{productId}`
+- `GET /api/products/{product-id}`
 
 ### Request
 
@@ -677,7 +677,7 @@ false
 
 ### URL
 
-- `PUT /api/products/{productId}`
+- `PUT /api/products/{product-id}`
 
 ### Request
 
@@ -730,7 +730,7 @@ false
 
 ### URL
 
-- `DELETE /api/products/{productId}`
+- `DELETE /api/products/{product-id}`
 
 ### Request
 
@@ -762,7 +762,7 @@ false
 
 ### URL
 
-- `PUT /api/products/sold-out/{productId}`
+- `PUT /api/products/sold-out/{product-id}`
 
 ### Request
 
@@ -894,7 +894,7 @@ false
 
 ### URL
 
-- `DELETE /api/favorite-products/{favoriteId}`
+- `DELETE /api/favorite-products/{favorite-id}`
 
 ### Request
 
