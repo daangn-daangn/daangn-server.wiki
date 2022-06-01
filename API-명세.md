@@ -609,6 +609,25 @@ false
 
 - 사용자는 물품 한 건에 대한 상세 정보를 조회할 수 있다.
 
+### URL
+
+- `GET /api/products/{productId}`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+{
+    "product_id": 13
+}
+```
+
+
 ### 물품 등록
 
 - 사용자는 물품을 등록할 수 있다.
