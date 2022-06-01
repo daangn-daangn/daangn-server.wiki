@@ -16,7 +16,7 @@
 |                | [회원정보 조회(TO-DO)](#회원정보-조회)    | GET    | /api/users/{user-id}                           |
 |                | [회원정보 수정](#회원정보-수정)    | PUT    | /api/users                                |
 |                | [닉네임 중복 체크](#닉네임-중복-체크)    | GET    | /api/users/nickname                                |
-| 매너 평가 관련    | [매너 평가(TO-DO)](#닉네임-중복-체크)    | POST    |                                 |
+| 매너 평가 관련    | [매너 평가(TO-DO)](#닉네임-중복-체크)    | POST    | /api/users/manner                              |
 | 카테고리 관련      | [카테고리 목록 조회](#카테고리-목록-조회)         | GET   | /api/categories                         |
 |                | [카테고리 한 건 조회](#카테고리-한-건-조회)    | GET    | /api/categories/{category-id}                 |
 | 물품 관련        | [물품 리스트 조회(회원 전용)](#물품-리스트-조회회원-전용)         | GET   | /api/products                           |
@@ -312,7 +312,7 @@ false
 ```
 
 - 실패(400)
-  - name 쿼리 스트리을 입력하지 않는 경우
+  - name 쿼리 스트링을 입력하지 않는 경우
 
 ```json
 {
@@ -322,6 +322,37 @@ false
         "message": "Required request parameter 'name' for method parameter type String is not present",
         "status": 400
     }
+}
+```
+
+### 매너평가 하기
+
+### URL
+
+- `POST /api/users/manner`
+
+### Request
+
+| param       | type | required | description                 |
+|-------------|------|----------|-----------------------------|
+| user_id     | body | true     | 유저 id |
+| score       | body | true     | 매너점수 (0 ~ 100점)  |
+
+#### Request 예시
+
+```json
+{
+    "user_id": 1,
+    "score": 100
+}
+```
+
+### Response
+
+- 성공(200)
+
+```json
+{
 }
 ```
 
