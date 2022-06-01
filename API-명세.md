@@ -13,20 +13,22 @@
 | 인증 관련      | [로그인](#login)           | POST   | /api/auth/login                           |
 |                | [로그아웃](#logout)         | POST   | /api/auth/logout                          |
 | 유저 관련      | [회원가입](#회원가입)         | POST   | /api/users/join                           |
+|                | [회원정보 조회(TO-DO)](#회원정보-조회)    | GET    | /api/users/{user-id}                           |
 |                | [회원정보 수정](#회원정보-수정)    | PUT    | /api/users                                |
 |                | [닉네임 중복 체크](#닉네임-중복-체크)    | GET    | /api/users/nickname                                |
+| 매너 평가 관련    | [매너 평가](#닉네임-중복-체크)    | POST    | /api/users/nickname                                |
 | 카테고리 관련      | [카테고리 목록 조회](#카테고리-목록-조회)         | GET   | /api/categories                         |
 |                | [카테고리 한 건 조회](#카테고리-한-건-조회)    | GET    | /api/categories/{id}                          |
 | 물품 관련        | [물품 리스트 조회(회원 전용)](#물품-리스트-조회회원-전용)         | GET   | /api/products                           |
 |                | [물품 리스트 조회(비회원 전용)](#물품-리스트-조회비회원-전용)    | GET    | /api/non-member/products          |
-|                | [물품 상세 정보 조회(TO DO)](#물품-상세-정보-조회)    | GET   | /api/products/{productId}                 |
+|                | [물품 상세 정보 조회(TO DO)](#물품-상세-정보-조회)    | GET   | /api/products/{product-id}                 |
 |                | [물품 등록](#물품-등록)    | POST    | /api/products                                |
-|                | [물품 수정](#물품-수정)    | PUT    | /api/products/{productId}                    |
-|                | [물품 삭제](#물품-삭제)    | DELETE    | /api/products/{productId}                    |
-|                | [물품 판매 완료 처리](#물품-판매-완료-처리)    | PUT    | /api/products/sold-out/{productId}     |
+|                | [물품 수정](#물품-수정)    | PUT    | /api/products/{product-id}                    |
+|                | [물품 삭제](#물품-삭제)    | DELETE    | /api/products/{product-id}                    |
+|                | [물품 판매 완료 처리](#물품-판매-완료-처리)    | PUT    | /api/products/sold-out/{product-id}     |
 | 찜하기 관련      | [찜한 상품 목록 조회](#찜한-상품-목록-조회)           | GET   | /api/favorite-products                           |
 |                | [찜하기 등록](#찜하기-등록)         | POST   | /api/favorite-products                          |
-|                | [찜하기 삭제](#찜하기-삭제)         | DELETE   | /api/favorite-products/{favoriteId}                          |
+|                | [찜하기 삭제](#찜하기-삭제)         | DELETE   | /api/favorite-products/{favorite-id}                        |
 | 거래 후기 관련 | [전체 후기 조회](#전체-후기-조회)   | GET    | /api/sale-reviews/user/{user-id}          |
 |                | [판매자 후기 조회](#판매자-후기-조회) | GET    | /api/sale-reviews/seller/{user-id}        |
 |                | [판매자 후기 등록](#판매자-후기-등록) | POST   | /api/sale-reviews/seller                  |
