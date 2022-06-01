@@ -18,7 +18,7 @@
 | 카테고리 관련      | [카테고리 목록 조회](#카테고리-목록-조회)         | GET   | /api/categories                         |
 |                | [카테고리 한 건 조회](#카테고리-한-건-조회)    | GET    | /api/categories/{id}                          |
 | 물품 관련        | [물품 리스트 조회(회원 전용)](#물품-리스트-조회회원-전용)         | GET   | /api/products                           |
-|                | [물품 리스트 조회(비회원 전용)(TO DO)](#물품-리스트-조회비회원-전용)    |    |                                 |
+|                | [물품 리스트 조회(비회원 전용)(TO DO)](#물품-리스트-조회비회원-전용)    | GET    | /api/non-member/products          |
 |                | [물품 상세 정보 조회(TO DO)](#물품-상세-정보-조회)    |    |                                 |
 |                | [물품 등록](#물품-등록)    | POST    | /api/products                                |
 |                | [물품 수정](#물품-수정)    | PUT    | /api/products/{productId}                    |
@@ -525,6 +525,83 @@ false
 ### 물품 리스트 조회(비회원 전용)
 
 - 사용자는 물품 목록을 조회할 수 있다.
+
+### URL
+
+- `GET /api/products`
+- `GET /api/products?title=맥북`
+- `GET /api/products?category=3`
+- `GET /api/products?category=1,2,3`
+- `GET /api/products?title=맥북&category=5`
+- `GET /api/products?title=맥북&category=1,2,5`
+
+### Request
+
+| param    | type         | required | description                                         |
+|----------|--------------|----------|-----------------------------------------------------|
+| title    | query string | false    | 판매글 제목                                            |
+| category | query string | false    | 카테고리 id(ex.1,2,3,4,5)                         |
+|          |              |          | e.g. 카테고리 1건 조회 시 - category=1              |
+|          |              |          | e.g. 카테고리 2건 이상 조회 시 - category=1,2,3,4,5 |
+
+### Response
+
+- 성공(200)
+
+```json
+[
+    {
+        "product_id": 12,
+        "title": "mockProduct 팝니다12",
+        "location": "노원구 상계동",
+        "price": 170000,
+        "image_url": null,
+        "favorite_count": 0,
+        "chatting_count": 0,
+        "created_at": "2022-05-31T05:01:26.660024"
+    },
+    {
+        "product_id": 11,
+        "title": "mockProduct 팝니다11",
+        "location": "노원구 상계동",
+        "price": 160000,
+        "image_url": null,
+        "favorite_count": 0,
+        "chatting_count": 0,
+        "created_at": "2022-05-31T05:01:26.659081"
+    },
+    {
+        "product_id": 10,
+        "title": "mockProduct 팝니다10",
+        "location": "노원구 상계동",
+        "price": 150000,
+        "image_url": null,
+        "favorite_count": 0,
+        "chatting_count": 0,
+        "created_at": "2022-05-31T05:01:26.658115"
+    },
+    {
+        "product_id": 9,
+        "title": "mockProduct 팝니다9",
+        "location": "노원구 상계동",
+        "price": 140000,
+        "image_url": null,
+        "favorite_count": 0,
+        "chatting_count": 0,
+        "created_at": "2022-05-31T05:01:26.656675"
+    },
+    {
+        "product_id": 8,
+        "title": "mockProduct 팝니다8",
+        "location": "노원구 상계동",
+        "price": 130000,
+        "image_url": null,
+        "favorite_count": 0,
+        "chatting_count": 0,
+        "created_at": "2022-05-31T05:01:26.655541"
+    }
+]
+```
 
 ### 물품 상세 정보 조회
 
