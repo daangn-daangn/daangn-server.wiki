@@ -13,7 +13,7 @@
 | 인증 관련      | [로그인](#login)           | POST   | /api/auth/login                           |
 |                | [로그아웃](#logout)         | POST   | /api/auth/logout                          |
 | 유저 관련      | [회원가입](#회원가입)         | POST   | /api/users/join                           |
-|                | [회원정보 조회(TO-DO)](#회원정보-조회)    | GET    | /api/users/{user-id}                           |
+|                | [회원정보 조회](#회원정보-조회)    | GET    | /api/users/{user-id}                           |
 |                | [회원정보 수정](#회원정보-수정)    | PUT    | /api/users                                |
 |                | [닉네임 중복 체크](#닉네임-중복-체크)    | GET    | /api/users/nickname                                |
 | 매너평가 관련    | [매너평가 하기](#매너평가-하기)    | POST    | /api/users/manner                              |
@@ -238,6 +238,47 @@
     "id": 1,
     "oauth_id": 2172631965,
     "profile_url": "http://k.kakaocdn.net/dn/64fac/btryDjlyt8p/QFcrbqBCShUTP5e7KQ6Pf1/img_640x640.jpg"
+}
+```
+
+### 회원정보 조회
+
+- 회원 정보를 조회할 수 있다.
+
+### URL
+
+- `GET /api/users/{user-id}`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+{
+    "id": 6,
+    "oauth_id": 12,
+    "nickname": "테스트닉네임1",
+    "location": "노원구 상계동",
+    "profile_url": "http://k.kakaocdn.net/dn/dpk9l1/btqmGhA2lKL/Oz0wDuJn1YV2DIn92f6DVK/img_110x110.jpg",
+    "manner": 36.5
+}
+```
+
+- 실패(404)
+  - 존재하지 않는 회원을 조회하는 경우
+
+```json
+{
+    "success": false,
+    "response": null,
+    "error": {
+        "message": "Could not found 'User' with query values (userId = 7)",
+        "status": 404
+    }
 }
 ```
 
