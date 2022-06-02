@@ -548,15 +548,25 @@ false
 - `GET /api/products?category=1,2,3`
 - `GET /api/products?title=맥북&category=5`
 - `GET /api/products?title=맥북&category=1,2,5`
+- `GET /api/products?min-price=120000`
+- `GET /api/products?min-price=120000&max-price=null`
+- `GET /api/products?title=맥북&category=1,2,5&min-price=120000`
+- `GET /api/products?title=맥북&category=1,2,5&min-price=120000&max-price=null`
+- `GET /api/products?title=맥북&category=1,2,5&max-price=150000`
+- `GET /api/products?title=맥북&category=1,2,5&min-price=null&max-price=150000`
+- `GET /api/products?title=맥북&category=1,2,5&min-price=null&max-price=null`
+- `GET /api/products?title=맥북&category=1,2,5&min-price=120000&max-price=160000`
 
 ### Request
 
-| param    | type         | required | description                                         |
-|----------|--------------|----------|-----------------------------------------------------|
-| title    | query string | false    | 판매글 제목                                            |
-| category | query string | false    | 카테고리 id(ex.1,2,3,4,5)                         |
-|          |              |          | e.g. 카테고리 1건 조회 시 - category=1              |
-|          |              |          | e.g. 카테고리 2건 이상 조회 시 - category=1,2,3,4,5 |
+| param     | type         | required | description                                         |
+|-----------|--------------|----------|-----------------------------------------------------|
+| title     | query string | false    | 판매글 제목                                            |
+| category  | query string | false    | 카테고리 id(ex.1,2,3,4,5)                         |
+|           |              |          | e.g. 카테고리 1건 조회 시 - category=1              |
+|           |              |          | e.g. 카테고리 2건 이상 조회 시 - category=1,2,3,4,5 |
+| min-price | query string | false    | 최소 가격                                          |
+| max-price | query string | false    | 최대 가격                                          |
 
 ### Response
 
@@ -631,15 +641,25 @@ false
 - `GET /api/non-member/products?category=1,2,3`
 - `GET /api/non-member/products?title=맥북&category=5`
 - `GET /api/non-member/products?title=맥북&category=1,2,5`
+- `GET /api/non-member/products?min-price=120000`
+- `GET /api/non-member/products?min-price=120000&max-price=null`
+- `GET /api/non-member/products?title=맥북&category=1,2,5&min-price=120000`
+- `GET /api/non-member/products?title=맥북&category=1,2,5&min-price=120000&max-price=null`
+- `GET /api/non-member/products?title=맥북&category=1,2,5&max-price=150000`
+- `GET /api/non-member/products?title=맥북&category=1,2,5&min-price=null&max-price=150000`
+- `GET /api/non-member/products?title=맥북&category=1,2,5&min-price=null&max-price=null`
+- `GET /api/non-member/products?title=맥북&category=1,2,5&min-price=120000&max-price=160000`
 
 ### Request
 
-| param    | type         | required | description                                         |
-|----------|--------------|----------|-----------------------------------------------------|
-| title    | query string | false    | 판매글 제목                                            |
-| category | query string | false    | 카테고리 id(ex.1,2,3,4,5)                         |
-|          |              |          | e.g. 카테고리 1건 조회 시 - category=1              |
-|          |              |          | e.g. 카테고리 2건 이상 조회 시 - category=1,2,3,4,5 |
+| param     | type         | required | description                                         |
+|-----------|--------------|----------|-----------------------------------------------------|
+| title     | query string | false    | 판매글 제목                                            |
+| category  | query string | false    | 카테고리 id(ex.1,2,3,4,5)                         |
+|           |              |          | e.g. 카테고리 1건 조회 시 - category=1              |
+|           |              |          | e.g. 카테고리 2건 이상 조회 시 - category=1,2,3,4,5 |
+| min-price | query string | false    | 최소 가격                                          |
+| max-price | query string | false    | 최대 가격                                          |
 
 ### Response
 
