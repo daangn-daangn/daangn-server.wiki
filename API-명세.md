@@ -565,7 +565,7 @@ false
 ```json
 [
     {
-        "product_id": 12,
+        "id": 12,
         "title": "mockProduct 팝니다12",
         "location": "노원구 상계동",
         "price": 170000,
@@ -575,7 +575,7 @@ false
         "created_at": "2022-05-31T05:01:26.660024"
     },
     {
-        "product_id": 11,
+        "id": 11,
         "title": "mockProduct 팝니다11",
         "location": "노원구 상계동",
         "price": 160000,
@@ -585,7 +585,7 @@ false
         "created_at": "2022-05-31T05:01:26.659081"
     },
     {
-        "product_id": 10,
+        "id": 10,
         "title": "mockProduct 팝니다10",
         "location": "노원구 상계동",
         "price": 150000,
@@ -595,7 +595,7 @@ false
         "created_at": "2022-05-31T05:01:26.658115"
     },
     {
-        "product_id": 9,
+        "id": 9,
         "title": "mockProduct 팝니다9",
         "location": "노원구 상계동",
         "price": 140000,
@@ -605,7 +605,7 @@ false
         "created_at": "2022-05-31T05:01:26.656675"
     },
     {
-        "product_id": 8,
+        "id": 8,
         "title": "mockProduct 팝니다8",
         "location": "노원구 상계동",
         "price": 130000,
@@ -648,7 +648,7 @@ false
 ```json
 [
     {
-        "product_id": 12,
+        "id": 12,
         "title": "mockProduct 팝니다12",
         "location": "노원구 상계동",
         "price": 170000,
@@ -658,7 +658,7 @@ false
         "created_at": "2022-05-31T05:01:26.660024"
     },
     {
-        "product_id": 11,
+        "id": 11,
         "title": "mockProduct 팝니다11",
         "location": "노원구 상계동",
         "price": 160000,
@@ -668,7 +668,7 @@ false
         "created_at": "2022-05-31T05:01:26.659081"
     },
     {
-        "product_id": 10,
+        "id": 10,
         "title": "mockProduct 팝니다10",
         "location": "노원구 상계동",
         "price": 150000,
@@ -678,7 +678,7 @@ false
         "created_at": "2022-05-31T05:01:26.658115"
     },
     {
-        "product_id": 9,
+        "id": 9,
         "title": "mockProduct 팝니다9",
         "location": "노원구 상계동",
         "price": 140000,
@@ -688,7 +688,7 @@ false
         "created_at": "2022-05-31T05:01:26.656675"
     },
     {
-        "product_id": 8,
+        "id": 8,
         "title": "mockProduct 팝니다8",
         "location": "노원구 상계동",
         "price": 130000,
