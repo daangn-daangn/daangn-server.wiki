@@ -21,7 +21,7 @@
 |                | [카테고리 한 건 조회](#카테고리-한-건-조회)    | GET    | /api/categories/{category-id}                 |
 | 물품 관련        | [물품 리스트 조회(회원 전용)](#물품-리스트-조회회원-전용)         | GET   | /api/products                           |
 |                | [물품 리스트 조회(비회원 전용)](#물품-리스트-조회비회원-전용)    | GET    | /api/non-member/products          |
-|                | [물품 상세 정보 조회(TO DO)](#물품-상세-정보-조회)    | GET   | /api/products/{product-id}                 |
+|                | [물품 상세 정보 조회](#물품-상세-정보-조회)    | GET   | /api/products/{product-id}                 |
 |                | [물품 등록](#물품-등록)    | POST    | /api/products                                |
 |                | [물품 수정](#물품-수정)    | PUT    | /api/products/{product-id}                    |
 |                | [물품 삭제](#물품-삭제)    | DELETE    | /api/products/{product-id}                    |
@@ -739,13 +739,48 @@
 ### Response
 
 - 성공(200)
+  - productImage가 존재하지 않는 경우
 
 ```json
 {
-    "product_id": 13
+    "id": 1,
+    "seller": "테스트닉네임1",
+    "buyer": null,
+    "category_id": 1,
+    "name": "mockProduct1",
+    "price": 10000,
+    "title": "mockProduct 팝니다1",
+    "description": "mockProduct1 description",
+    "location": "노원구 상계동",
+    "product_state": "판매중",
+    "thumb_nail_image": null,
+    "product_images": []
 }
 ```
 
+- 성공(200)
+  - productImage가 존재하는 경우
+
+```json
+{
+    "id": 3,
+    "seller": "테스트닉네임1",
+    "buyer": null,
+    "category_id": 3,
+    "name": "mockProduct3",
+    "price": 30000,
+    "title": "mockProduct 팝니다3",
+    "description": "mockProduct3 description",
+    "location": "노원구 상계동",
+    "product_state": "판매중",
+    "thumb_nail_image": "test001.jpg",
+    "product_images": [
+        "test001.jpg",
+        "test002.jpeg",
+        "test003.png"
+    ]
+}
+```
 
 ### 물품 등록
 
