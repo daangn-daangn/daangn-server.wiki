@@ -802,6 +802,8 @@
 
 #### Request 예시
 
+- 이미지 없이 등록하는 경우
+
 ```json
 {
     "category_id": 1,
@@ -812,13 +814,42 @@
 }
 ```
 
+- 이미지와 함께 등록하는 경우
+
+```json
+{
+    "category_id": 1,
+    "title": "맥북 팝니다",
+    "name": "맥북",
+    "price": 9999,
+    "description": "미중고 맥북 팝니다",
+    "product_image_urls": ["test001.png","test002.png","test003.png"]
+}
+```
+
+
 ### Response
 
+- 이미지 없이 등록하는 경우
 - 성공(200)
 
 ```json
 {
     "product_id": 13
+}
+```
+
+- 이미지와 함께 등록하는 경우
+- 성공(200)
+
+```json
+{
+    "product_id": 13,
+    "product_images": [
+            "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/e01f24b1-553f-4bc9-961d-15eb7401c5bctest001.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220604T152514Z&X-Amz-SignedHeaders=host%3Bx-amz-acl&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220604%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=4e4b7b3842e77e1be1fbee295d667585062ffac5ccbabf4ae9f2eee9b6c494aa",
+            "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/00baf529-caf1-452d-b4a8-e1b74d1b92fftest002.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220604T152514Z&X-Amz-SignedHeaders=host%3Bx-amz-acl&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220604%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=53ff5c401770ae502b81e40ae86546709f14488ec29b4d36b19eb3a3c5c79ff1",
+            "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/9362e993-f1fb-4e3f-b2dc-3630bc521b8dtest003.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220604T152514Z&X-Amz-SignedHeaders=host%3Bx-amz-acl&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220604%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=b16df75d1313d13398652cce6e84db2ee804a24028764b76cabe3d2e3a3f19f5"
+        ]
 }
 ```
 
