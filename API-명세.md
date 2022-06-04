@@ -748,7 +748,7 @@
         "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/7f10531b-bff3-4ac0-b185-4e89f820c764test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220604T155911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220604%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=3fa60b260e7b6696b48ad2688a04b9fbbd44682d8f15a530df34be817446178f",
         "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/5363b1ea-b4da-40bc-aa39-482d65f48cc4test002.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220604T155911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220604%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=316ccd7b305bf609e2bace758e9d16a25205c081dc0bf7ecd831a879483fd9a9",
         "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/4022b8fc-cf2a-49d0-8e8d-83a1f0181474test003.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220604T155911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220604%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=57fbf0e52e407d4b4725983df350db6f4887815058404db98390fd2d24f85789"
-        ]
+    ]
 }
 ```
 
