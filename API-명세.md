@@ -836,7 +836,8 @@
 
 ```json
 {
-    "product_id": 13
+    "product_id": 13,
+    "product_images": []
 }
 ```
 
