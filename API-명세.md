@@ -789,11 +789,11 @@
 ```json
 {
     "category_id": 1,
-    "title": "맥북 팝니다",
-    "name": "맥북",
+    "title": "그램 팝니다",
+    "name": "그램",
     "price": 9999,
-    "description": "미중고 맥북 팝니다",
-    "product_image_urls": ["test001.png","test002.jpeg","test003.jpg"]
+    "description": "미중고 그램 팝니다",
+    "product_images": ["test001.jpg","test001.png","test003.jpeg"]
 }
 ```
 
