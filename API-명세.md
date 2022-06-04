@@ -579,54 +579,24 @@
 ```json
 [
     {
+        "id": 14,
+        "title": "그램 팝니다",
+        "location": "서울시 강동구",
+        "price": 9999,
+        "image_url": null,
+        "favorite_count": 3,
+        "chatting_count": 2,
+        "created_at": "2022-06-05T00:56:13.273674"
+    },
+    {
         "id": 13,
         "title": "맥북 팝니다",
         "location": "서울시 강동구",
         "price": 9999,
-        "image_url": "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/7f10531b-bff3-4ac0-b185-4e89f820c764test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220604T154942Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220604%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=f93df49c793bbeed65d99a5938da1235001f3023ca49f1c5cca04704e6ea12b8",
+        "image_url": "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/7f10531b-bff3-4ac0-b185-4e89f820c764test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220604T155616Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220604%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=c9ead73ed5a3b41cb536148ff0f3a5f048ab68298368c2a43c7edd75ba0e887d",
         "favorite_count": 0,
         "chatting_count": 0,
         "created_at": "2022-06-05T00:49:31.365339"
-    },
-    {
-        "id": 12,
-        "title": "mockProduct 팝니다12",
-        "location": "노원구 상계동",
-        "price": 170000,
-        "image_url": null,
-        "favorite_count": 0,
-        "chatting_count": 0,
-        "created_at": "2022-06-05T00:49:00.616731"
-    },
-    {
-        "id": 11,
-        "title": "mockProduct 팝니다11",
-        "location": "노원구 상계동",
-        "price": 160000,
-        "image_url": null,
-        "favorite_count": 0,
-        "chatting_count": 0,
-        "created_at": "2022-06-05T00:49:00.615704"
-    },
-    {
-        "id": 10,
-        "title": "mockProduct 팝니다10",
-        "location": "노원구 상계동",
-        "price": 150000,
-        "image_url": null,
-        "favorite_count": 3,
-        "chatting_count": 0,
-        "created_at": "2022-06-05T00:49:00.614662"
-    },
-    {
-        "id": 9,
-        "title": "mockProduct 팝니다9",
-        "location": "노원구 상계동",
-        "price": 140000,
-        "image_url": null,
-        "favorite_count": 4,
-        "chatting_count": 8,
-        "created_at": "2022-06-05T00:49:00.61296"
     }
 ]
 ```
