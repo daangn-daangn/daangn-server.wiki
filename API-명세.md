@@ -5,6 +5,7 @@
     - [Request header 형식](#request-header-형식)
     - [Response body 형식](#response-body-형식)
     - [페이징 처리](#페이징-처리)
+    - [이미지 처리](#이미지-처리)
     - [중요사항](#중요사항)
 
 | 대분류         | 기능             | method | URI                                       |
@@ -96,6 +97,10 @@
 #### Request 예시
 
 - `/api/products?page=2&size=2`
+
+### 이미지 처리
+
+- 이미지 처리는
 
 ### 중요사항
 
