@@ -40,8 +40,8 @@
 |                | [구매자 후기 수정](#구매자-후기-수정) | PUT    | /api/sale-reviews/buyer/{sale-review-id}  |
 |                | [구매자 후기 삭제](#구매자-후기-삭제) | DELETE | /api/sale-reviews/buyer/{sale-review-id}  |
 | 채팅 관련 | [채팅방 생성(TODO)](#채팅방-생성)   | POST    | /chat/chatting-rooms          |
-|                | [채팅방 목록 조회(TODO)](#채팅방-목록-조회) | GET    | /chat/chatting-rooms/{user-id}        |
-|                | [채팅 메시지 조회(TODO)](#채팅-메시지-조회) | GET   | /chat/sale-reviews/seller                  |
+|                | [채팅방 목록 조회(TODO)](#채팅방-목록-조회) | GET    | /chat/chatting-rooms/users/{user-id}        |
+|                | [채팅방 조회(TODO)](#채팅-메시지-조회) | GET   | /chat/chatting-rooms/{room-id}             |
 
 
 ## 공통사항
@@ -1324,5 +1324,5 @@
 ```
 
 ### 채팅방 목록 조회
-### 채팅 메시지 조회
+### 채팅방 조회
 
