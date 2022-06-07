@@ -39,7 +39,7 @@
 |                | [구매자 후기 등록](#구매자-후기-등록) | POST   | /api/sale-reviews/buyer                   |
 |                | [구매자 후기 수정](#구매자-후기-수정) | PUT    | /api/sale-reviews/buyer/{sale-review-id}  |
 |                | [구매자 후기 삭제](#구매자-후기-삭제) | DELETE | /api/sale-reviews/buyer/{sale-review-id}  |
-| 채팅 관련 | [채팅 생성(TODO)](#)   | POST    | /chat/chatting-rooms          |
+| 채팅 관련 | [채팅방 생성(TODO)](#)   | POST    | /chat/chatting-rooms          |
 |                | [채팅방 목록 조회(TODO)](#) | GET    | /chat/chatting-rooms/{user-id}        |
 |                | [채팅 메시지 조회(TODO)](#) | GET   | /chat/sale-reviews/seller                  |
 
@@ -1284,3 +1284,12 @@
 
 ```json
 ```
+
+---
+
+## Chat
+
+### 채팅방 생성
+### 채팅방 목록 조회
+### 채팅 메시지 조회
+
