@@ -1319,7 +1319,7 @@
 
 ```json
 {
-    "favorite_id": 8
+    "room_id": "629ef37c749fd216b8f11d22"
 }
 ```
 
