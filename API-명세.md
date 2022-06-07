@@ -1290,6 +1290,39 @@
 ## Chat
 
 ### 채팅방 생성
+
+- 사용자는 원하는 물품에 대해 채팅방을 생성할 수 있다.
+
+### URL
+
+- `POST /chat/chatting-rooms`
+
+### Request
+
+| param       | type | required | description                 |
+|-------------|------|----------|-----------------------------|
+| product_id        | body | true     | 물품 id |
+| user_ids        | body Array | true     | 구매자 ID와 판매자 ID (순서는 상관 X, 단 Array size는 2만 허용) |
+
+#### Request 예시
+
+```json
+{
+    "product_id": 5,
+    "user_ids": [1,2]
+}
+```
+
+### Response
+
+- 성공(200)
+
+```json
+{
+    "favorite_id": 8
+}
+```
+
 ### 채팅방 목록 조회
 ### 채팅 메시지 조회
 
