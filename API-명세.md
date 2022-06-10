@@ -740,7 +740,10 @@
     "location": "노원구 상계동",
     "product_state": "판매중",
     "thumb_nail_image": null,
-    "product_images": []
+    "product_images": [],
+    "favorite_count": 4,
+    "chatting_count": 5,
+    "created_at": "2022-06-11T07:09:40.744419"
 }
 ```
 
