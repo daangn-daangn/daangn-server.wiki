@@ -39,10 +39,10 @@
 |                | [구매자 후기 등록](#구매자-후기-등록) | POST   | /api/sale-reviews/buyer                   |
 |                | [구매자 후기 수정](#구매자-후기-수정) | PUT    | /api/sale-reviews/buyer/{sale-review-id}  |
 |                | [구매자 후기 삭제](#구매자-후기-삭제) | DELETE | /api/sale-reviews/buyer/{sale-review-id}  |
-| 채팅 관련 | [채팅방 생성(TODO)](#채팅방-생성)   | POST    | /chat/chatting-rooms          |
+| 채팅 관련 | [채팅방 생성](#채팅방-생성)   | POST    | /chat/chatting-rooms          |
 |                | [채팅방 목록 조회(TODO)](#채팅방-목록-조회) | GET    | /chat/chatting-rooms        |
-|                | [채팅방 메시지 목록 조회(TODO)](#채팅방-메시지-목록-조회) | GET   | /chat/messages             |
-|                | [채팅메시지 보내기(TODO)](#채팅메시지-보내기) | POST   | /chat/messages             |
+|                | [채팅방 메시지 목록 조회](#채팅방-메시지-목록-조회) | GET   | /chat/messages             |
+|                | [채팅메시지 보내기](#채팅메시지-보내기) | POST   | /chat/messages             |
 
 
 ## 공통사항
