@@ -41,7 +41,8 @@
 |                | [구매자 후기 삭제](#구매자-후기-삭제) | DELETE | /api/sale-reviews/buyer/{sale-review-id}  |
 | 채팅 관련 | [채팅방 생성(TODO)](#채팅방-생성)   | POST    | /chat/chatting-rooms          |
 |                | [채팅방 목록 조회(TODO)](#채팅방-목록-조회) | GET    | /chat/chatting-rooms        |
-|                | [채팅방 조회(TODO)](#채팅방-조회) | GET   | /chat/chatting-rooms/{room-id}             |
+|                | [채팅방 메시지 목록 조회(TODO)](#채팅방-메시지-목록-조회) | GET   | /chat/messages             |
+|                | [채팅메시지 보내기(TODO)](#채팅메시지-보내기) | POST   | /chat/messages             |
 
 
 ## 공통사항
@@ -1324,5 +1325,75 @@
 ```
 
 ### 채팅방 목록 조회
-### 채팅방 조회
 
+
+### 채팅방 메시지 목록 조회
+
+- 특정 채팅방 내 메시지들을 조회할 수 있다.
+  - 채팅방 내 메시지들은 id를 기준으로 내림차순 조회 
+  - 메시지는 15개씩 가져옴
+
+### URL
+
+- `GET /chat/messages?room_id=62a040c660c94648d2115371`
+- `GET /chat/messages?room_id=62a040c660c94648d2115371&page=2`
+
+### Request
+
+| param     | type         | required | description                                         |
+|-----------|--------------|----------|-----------------------------------------------------|
+| room_id     | query string | true    | 채팅방 ID                                            |
+
+
+### Response
+
+- 성공(200)
+
+```json
+[
+{
+    "sender_id": 1,
+    "message": "안녕하세요11",
+    "created_at": "2022-06-10T10:15:46.628"
+},
+{
+    "sender_id": 1,
+    "message": "안녕하세요10",
+    "created_at": "2022-06-10T10:15:46.627"
+},
+{
+    "sender_id": 2,
+    "message": "안녕하세요9",
+    "created_at": "2022-06-10T10:15:46.626"
+},
+{
+    "sender_id": 2,
+    "message": "안녕하세요8",
+    "created_at": "2022-06-10T10:15:46.624"
+},
+{
+    "sender_id": 2,
+    "message": "안녕하세요7",
+    "created_at": "2022-06-10T10:15:46.623"
+}
+]
+```
+
+
+
+### 채팅메시지 보내기
+
+- 채팅 메시지를 보낼 수 있다.
+
+### URL
+
+- `POST /chat/messages`
+
+### Request
+
+| param       | type | required | description   |
+|-------------|------|----------|---------------|
+| room_id   | body | true     | 채팅룸 ID       |
+| sender_id    | body | true     | 송신자 ID       |
+| message_type     | body | true     | 메시지 타입       |
+| message     | body | true     | 메시지 내용       |
