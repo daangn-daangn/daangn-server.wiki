@@ -1304,7 +1304,7 @@
 
 | param       | type | required | description   |
 |-------------|------|----------|---------------|
-| seller_id   | body | true     | 판매자 ID       |
+| product_id  | body | true     | 물품 ID       |
 | buyer_id    | body | true     | 구매자 ID       |
 | content     | body | true     | 후기 내용       |
 
@@ -1390,8 +1390,8 @@
 
 | param       | type | required | description   |
 |-------------|------|----------|---------------|
+| product_id  | body | true     | 물품 ID       |
 | seller_id   | body | true     | 판매자 ID       |
-| buyer_id    | body | true     | 구매자 ID       |
 | content     | body | true     | 후기 내용       |
 
 #### Request 예시
