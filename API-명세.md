@@ -18,6 +18,7 @@
 |                | [회원정보 수정](#회원정보-수정)    | PUT    | /api/users                                |
 |                | [닉네임 중복 체크](#닉네임-중복-체크)    | GET    | /api/users/nickname                                |
 | 매너평가 관련    | [매너평가 하기](#매너평가-하기)    | POST    | /api/users/manner                              |
+|                | [매너평가 조회](#매너평가-조회)    | GET    | /api/users/manner/{user-id}                           |
 | 카테고리 관련      | [카테고리 목록 조회](#카테고리-목록-조회)         | GET   | /api/categories                         |
 |                | [카테고리 한 건 조회](#카테고리-한-건-조회)    | GET    | /api/categories/{category-id}                 |
 | 물품 관련        | [물품 리스트 조회(회원 전용)](#물품-리스트-조회회원-전용)         | GET   | /api/products                           |
@@ -436,6 +437,69 @@
     }
 }
 ```
+
+### 매너평가 조회
+
+- 사용자의 매너평가 정보를 조회할 수 있다.
+
+### URL
+
+- `GET /api/users/manner/{user-id}`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+{
+    {
+        "score": -5,
+        "score_count": 2
+    },
+    {
+        "score": -4,
+        "score_count": 1
+    },
+    {
+        "score": -3,
+        "score_count": 1
+    },
+    {
+        "score": -2,
+        "score_count": 1
+    },
+    {
+        "score": -1,
+        "score_count": 1
+    },
+    {
+        "score": 1,
+        "score_count": 1
+    },
+    {
+        "score": 2,
+        "score_count": 1
+    },
+    {
+        "score": 3,
+        "score_count": 1
+    },
+    {
+        "score": 4,
+        "score_count": 1
+    },
+    {
+        "score": 5,
+        "score_count": 2
+    }
+}
+```
+
+
 
 ---
 
