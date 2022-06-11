@@ -28,8 +28,8 @@
 |                | [물품 수정](#물품-수정)    | PUT    | /api/products/{product-id}                    |
 |                | [물품 삭제](#물품-삭제)    | DELETE    | /api/products/{product-id}                    |
 |                | [물품 거래 완료 처리](#물품-거래-완료-처리)    | PUT    | /api/products/sold-out/{product-id}     |
-|                | [물품 판매 내역 조회(TODO)](#물품-판매-내역-조회)    | GET    | /api/products/sales-history     |
-|                | [물품 구매 내역 조회(TODO)](#물품-구매-내역-조회)    | GET    | /api/products/purchase-history     |
+|                | [물품 판매 내역 조회](#물품-판매-내역-조회)    | GET    | /api/products/sales-history     |
+|                | [물품 구매 내역 조회](#물품-구매-내역-조회)    | GET    | /api/products/purchase-history     |
 | 찜하기 관련      | [찜한 상품 목록 조회](#찜한-상품-목록-조회)           | GET   | /api/favorite-products                           |
 |                | [찜하기 등록](#찜하기-등록)         | POST   | /api/favorite-products                          |
 |                | [찜하기 삭제](#찜하기-삭제)         | DELETE   | /api/favorite-products/{favorite-id}                        |
