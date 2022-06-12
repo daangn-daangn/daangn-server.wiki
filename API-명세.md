@@ -28,7 +28,6 @@
 |                | [물품 수정](#물품-수정)    | PUT    | /api/products/{product-id}                    |
 |                | [물품 삭제](#물품-삭제)    | DELETE    | /api/products/{product-id}                    |
 |                | [물품 상태 변경](#물품-상태-변경)    | PUT    | /api/products/state/{product-id}                    |
-|                | [물품 거래 완료 처리](#물품-거래-완료-처리)    | PUT    | /api/products/sold-out/{product-id}     |
 |                | [물품 판매 내역 조회](#물품-판매-내역-조회)    | GET    | /api/products/sales-history     |
 |                | [물품 구매 내역 조회](#물품-구매-내역-조회)    | GET    | /api/products/purchase-history     |
 | 찜하기 관련      | [찜한 상품 목록 조회](#찜한-상품-목록-조회)           | GET   | /api/favorite-products                           |
@@ -1046,65 +1045,6 @@
 
 - 실패(401)
   - 판매자가 아닌 사용자가 물품 상태를 변경하려는 경우
-
-### 물품 거래 완료 처리
-
-- 판매자는 등록한 물품을 거래 완료 상태로 바꿀 수 있다.
-
-### URL
-
-- `PUT /api/products/sold-out/{product-id}`
-
-### Request
-
-| param       | type | required | description   |
-|-------------|------|----------|---------------|
-| buyer_id    | body | true     | 구매자 user_id  |
-
-#### Request 예시
-
-```json
-{
-    "buyer_id": 1
-}
-```
-
-### Response
-
-- 성공(200)
-
-```json
-{
-}
-```
-
-- 실패(401)
-  - 판매자가 아닌 경우
-
-```json
-{
-    "success": false,
-    "response": null,
-    "error": {
-        "message": "Authentication error (cause: 물품 판매 완료 처리는 판매자만 가능합니다.)",
-        "status": 401
-    }
-}
-```
-
-- 실패(404)
-  - 구매자가 존재하지 않는 경우
-
-```json
-{
-    "success": false,
-    "response": null,
-    "error": {
-        "message": "Could not found 'User' with query values (userId = 100)",
-        "status": 404
-    }
-}
-```
 
 ### 물품 판매 내역 조회
 
