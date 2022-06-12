@@ -27,6 +27,7 @@
 |                | [물품 등록](#물품-등록)    | POST    | /api/products                                |
 |                | [물품 수정](#물품-수정)    | PUT    | /api/products/{product-id}                    |
 |                | [물품 삭제](#물품-삭제)    | DELETE    | /api/products/{product-id}                    |
+|                | [물품 상태 변경](#물품-상태-변경)    | PUT    | /api/products/state/{product-id}                    |
 |                | [물품 거래 완료 처리](#물품-거래-완료-처리)    | PUT    | /api/products/sold-out/{product-id}     |
 |                | [물품 판매 내역 조회](#물품-판매-내역-조회)    | GET    | /api/products/sales-history     |
 |                | [물품 구매 내역 조회](#물품-구매-내역-조회)    | GET    | /api/products/purchase-history     |
@@ -999,6 +1000,49 @@
     }
 }
 ```
+
+### 물품 상태 변경
+
+- 판매자는 물품 상태를 변경할 수 있다.
+
+### URL
+
+- `PUT /api/products/state/{product-id}`
+
+### Request
+
+| param       | type | required | description                 |
+|-------------|------|----------|-----------------------------|
+| state       | body | true     | 물품상태 (ex.1-판매중,2-거래완료,3-예약중) |
+| buyer_id    | body | false    | 구매자 user_id  |
+
+#### Request 예시
+
+```json
+{
+    "buyer_id": 1
+}
+```
+
+```json
+{
+    "buyer_id": 1
+}
+```
+
+### Response
+
+- 성공(200)
+
+```json
+{
+}
+```
+
+- 실패(401)
+  - 판매자가 아닌 사용자가 물품 상태를 변경하려는 경우
+
+
 
 ### 물품 거래 완료 처리
 
