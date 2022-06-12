@@ -28,6 +28,7 @@
 |                | [물품 수정](#물품-수정)    | PUT    | /api/products/{product-id}                    |
 |                | [물품 삭제](#물품-삭제)    | DELETE    | /api/products/{product-id}                    |
 |                | [물품 상태 변경](#물품-상태-변경)    | PUT    | /api/products/state/{product-id}                    |
+|                | [물품 끌어올리기](#물품-끌어올리기)    | PUT    | /api/products/refreshment/{product-id}                    |
 |                | [물품 판매 내역 조회](#물품-판매-내역-조회)    | GET    | /api/products/sales-history     |
 |                | [물품 구매 내역 조회](#물품-구매-내역-조회)    | GET    | /api/products/purchase-history     |
 | 찜하기 관련      | [찜한 상품 목록 조회](#찜한-상품-목록-조회)           | GET   | /api/favorite-products                           |
@@ -1040,6 +1041,40 @@
 
 ```json
 {
+}
+```
+
+- 실패(401)
+  - 판매자가 아닌 사용자가 물품 상태를 변경하려는 경우
+
+### 물품 끌어올리기
+
+- 판매자는 물품 끌어올리기를 사용할 수 있다.
+
+### URL
+
+- `PUT /api/products/refreshment/{product-id}`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+{
+}
+```
+
+- 실패(400)
+  - 5회 이상 물품 끌어올리기를 사용하는 경우
+
+```json
+{
+    "message": "새로 고침은 5회이상 할 수 없습니다.",
+    "status": 400
 }
 ```
 
