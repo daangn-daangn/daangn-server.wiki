@@ -43,8 +43,8 @@
 |                | [구매자 후기 등록](#구매자-후기-등록) | POST   | /api/sale-reviews/buyer                   |
 |                | [구매자 후기 수정](#구매자-후기-수정) | PUT    | /api/sale-reviews/buyer/{sale-review-id}  |
 |                | [구매자 후기 삭제](#구매자-후기-삭제) | DELETE | /api/sale-reviews/buyer/{sale-review-id}  |
-| 채팅 관련 | [채팅방 생성](#채팅방-생성)   | POST    | /chat/chat-rooms          |
-|                | [채팅방 목록 조회(TODO)](#채팅방-목록-조회) | GET    | /chat/chat-rooms        |
+| 채팅 관련 | [채팅방 생성](#채팅방-생성)   | POST    | /api/chat-rooms          |
+|                | [채팅방 목록 조회(TODO)](#채팅방-목록-조회) | GET    | /api/chat-rooms        |
 |                | [채팅메시지 보내기](#채팅메시지-보내기) | POST   | /chat/messages             |
 |                | [채팅방 메시지 목록 조회](#채팅방-메시지-목록-조회) | GET   | /chat/messages             |
 
@@ -1479,7 +1479,7 @@
 
 ### URL
 
-- `POST /chat/chatting-rooms`
+- `POST /api/chat-rooms`
 
 ### Request
 
@@ -1508,6 +1508,8 @@
 ```
 
 ### 채팅방 목록 조회
+
+
 
 ### 채팅메시지 보내기
 
