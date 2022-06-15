@@ -1622,6 +1622,34 @@
 
 - 사용자는 채팅방 상세 정보를 조회할 수 있다.
 
+### URL
+
+- `GET /api/chat-rooms/{chat-room-id}`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+{
+    "chat_room_id": "62a980eb794e3f5281741e76",
+    "participant_id": 1,
+    "participant_nickname": "테스트닉네임1",
+    "participant_manner": 36.5,
+    "participant_image": null,
+    "product_id": 1,
+    "product_image": null,
+    "product_price": 10000,
+    "product_title": "mockProduct 팝니다1",
+    "product_name": "mockProduct1",
+    "product_state": "판매중"
+}
+```
+
 ### 채팅메시지 보내기
 
 - 채팅 메시지를 보낼 수 있다.
