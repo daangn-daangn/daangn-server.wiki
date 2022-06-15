@@ -1158,6 +1158,7 @@
         "image_url": null,
         "favorite_count": 3,
         "chatting_count": 2,
+        "has_review": true,
         "created_at": "2022-06-05T00:56:13.273674"
     },
     {
@@ -1168,6 +1169,7 @@
         "image_url": "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/7f10531b-bff3-4ac0-b185-4e89f820c764test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220604T155616Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220604%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=c9ead73ed5a3b41cb536148ff0f3a5f048ab68298368c2a43c7edd75ba0e887d",
         "favorite_count": 0,
         "chatting_count": 0,
+        "has_review": false,
         "created_at": "2022-06-05T00:49:31.365339"
     }
 ]
