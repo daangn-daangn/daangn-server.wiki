@@ -1537,11 +1537,24 @@
 | product_image | 물품 이미지 | 
 | last_chat | 현재 채팅방에 있는 가장 최신 메시지 | 
 | not_read_chat_count | 현재 사용자가 읽지 않은 메시지 갯수 | 
-| last_read_message_size | 현재 사용자가 읽었던 총 메시지 갯수 (필요 없을 시 삭제 예정) | 
+| page_offset | '채팅방 메시지 목록 조회 API' 사용 시 페이징 시작하는 위치. 위로 스크롤 할 때 마다 page_offset - page_size로 offset를 변경하며 재요청하면 된다. | 
+| page_size | 한 번에 채팅 메시지 불러오는 갯수 | 
 | updated_at | 채팅방 수정 일시 | 
 
 ```json
 [
+    {
+        "chat_room_id": "62a992369d47a67cf5aaca76",
+        "participant": "테스트닉네임1",
+        "participant_image": null,
+        "location": "노원구 상계동",
+        "product_image": null,
+        "last_chat": null,
+        "not_read_chat_count": 0,
+        "page_offset": 0,
+        "page_size": 10,
+        "updated_at": "2022-06-15T17:03:02.402"
+    },
     {
         "chat_room_id": "62a980ec794e3f5281741e82",
         "participant": "테스트닉네임5",
@@ -1550,7 +1563,8 @@
         "product_image": null,
         "last_chat": "메시지 + 9",
         "not_read_chat_count": 10,
-        "last_read_message_size": 0,
+        "page_offset": 0,
+        "page_size": 10,
         "updated_at": "2022-06-15T15:49:16.074"
     },
     {
@@ -1561,7 +1575,8 @@
         "product_image": null,
         "last_chat": null,
         "not_read_chat_count": 0,
-        "last_read_message_size": 0,
+        "page_offset": 0,
+        "page_size": 10,
         "updated_at": "2022-06-15T15:49:16.041"
     },
     {
@@ -1569,10 +1584,11 @@
         "participant": "테스트닉네임3",
         "participant_image": null,
         "location": "노원구 상계동",
-        "product_image": "https://project-club-bucket.s3.ap-northeast-2.amazonaws.com/product-image/5d329b04-ca13-4f0c-bdc9-4af74c457d55test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220615T070255Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220615%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=3e1e188f0f6cc9382f00cd025625168c8c4852f8458bea093d44527c109ce13d",
+        "product_image": "https://project-club-bucket.s3.ap-northeast-2.amazonaws.com/product-image/5d329b04-ca13-4f0c-bdc9-4af74c457d55test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220615T105303Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220615%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=8705ef1e02d6326eb5dbaf57ea1a2b78e3f94158838b5a8b670a5cbe3c77d719",
         "last_chat": null,
         "not_read_chat_count": 0,
-        "last_read_message_size": 0,
+        "page_offset": 0,
+        "page_size": 10,
         "updated_at": "2022-06-15T15:49:16.008"
     },
     {
@@ -1583,7 +1599,8 @@
         "product_image": null,
         "last_chat": null,
         "not_read_chat_count": 0,
-        "last_read_message_size": 0,
+        "page_offset": 0,
+        "page_size": 10,
         "updated_at": "2022-06-15T15:49:15.977"
     },
     {
@@ -1594,7 +1611,8 @@
         "product_image": null,
         "last_chat": null,
         "not_read_chat_count": 0,
-        "last_read_message_size": 0,
+        "page_offset": 0,
+        "page_size": 10,
         "updated_at": "2022-06-15T15:49:15.904"
     }
 ]
