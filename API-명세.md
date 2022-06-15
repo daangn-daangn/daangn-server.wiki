@@ -1635,12 +1635,14 @@
 | message_type     | body | true     | 메시지 타입       |
 | message     | body | true     | 메시지 내용       |
 
+#### Request 예시
+
 ```json
 {
     "room_id": "62a86f4bd09bb815d929ab54",
     "sender_id":3,
     "message_type":1,
-    "message":"테스트 메시지 입니둥3"
+    "message":"테스트 메시지 입니다"
 }
 ```
 
