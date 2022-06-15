@@ -1639,19 +1639,22 @@
 
 - 특정 채팅방 내 메시지들을 조회할 수 있다.
   - 채팅방 내 메시지들은 id를 기준으로 내림차순 조회 
-  - 메시지는 15개씩 가져옴
+  - 메시지는 10개씩 가져옴
 
 ### URL
 
-- `GET /chat/messages?room_id=62a040c660c94648d2115371`
-- `GET /chat/messages?room_id=62a040c660c94648d2115371&page=2`
+- `GET /chat/messages?room_id=62a040c660c94648d2115371&page=50`
+- `GET /chat/messages?room_id=62a040c660c94648d2115371&page=40`
+- `GET /chat/messages?room_id=62a040c660c94648d2115371&page=30`
+- `GET /chat/messages?room_id=62a040c660c94648d2115371&page=20`
+- `GET /chat/messages?room_id=62a040c660c94648d2115371&page=10`
 
 ### Request
 
 | param     | type         | required | description                                         |
 |-----------|--------------|----------|-----------------------------------------------------|
-| room_id     | query string | true    | 채팅방 ID                                            |
-
+| room_id   | query string | true    | 채팅방 ID                                            |
+| page      | query string | true    | 채팅방 내 최신 메시지부터 가져오기 위한 offset. 채팅방 목록 조회 API 결과값 중에 `page_offset`를 초기값으로 사용하면 된다. |
 
 ### Response
 
