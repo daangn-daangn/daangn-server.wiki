@@ -1495,7 +1495,7 @@
 ```json
 {
     "product_id": 5,
-    "other_user_id": 2
+    "other_user_id": 1
 }
 ```
 
@@ -1505,7 +1505,7 @@
 
 ```json
 {
-    "room_id": "629ef37c749fd216b8f11d22"
+    "room_id": "62a992369d47a67cf5aaca76"
 }
 ```
 
