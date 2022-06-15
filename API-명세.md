@@ -1532,12 +1532,12 @@
 |--------------|-------------|
 | chat_room_id | 채팅룸 ID | 
 | participant | 채팅 상대방 닉네임 | 
-| participant_image | 채팅 상대방 프로필 URL (존재하지 않을 시 null) | 
+| participant_image | 채팅 상대방 프로필 이미지 URL (존재하지 않을 시 null) | 
 | location | 채팅 상대방이 사는 주소 | 
-| product_image | 물품 이미지 | 
+| product_image | 물품 이미지 URL (존재하지 않을 시 null) | 
 | last_chat | 현재 채팅방에 있는 가장 최신 메시지 | 
 | not_read_chat_count | 현재 사용자가 읽지 않은 메시지 갯수 | 
-| page_offset | '채팅방 메시지 목록 조회 API' 사용 시 페이징 시작하는 위치. 위로 스크롤 할 때 마다 page_offset - page_size로 offset를 변경하며 재요청하면 된다. | 
+| page_offset | '채팅방 메시지 목록 조회 API' 사용 시 페이징 시작하는 위치. 위로 스크롤 할 때 마다 `page_offset - page_size`로 offset을 변경하며 재요청하면 된다. | 
 | page_size | 한 번에 채팅 메시지 불러오는 갯수 | 
 | updated_at | 채팅방 수정 일시 | 
 
