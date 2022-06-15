@@ -1655,6 +1655,33 @@
 
 - 채팅방을 나간 상대방을 다시 초대할 수 있다.
 
+### URL
+
+- `PUT /api/chat-rooms/invitation/{chat-room-id}`
+
+### Request
+
+| param       | type | required | description   |
+|-------------|------|----------|---------------|
+| user_id    | body | true     | 초대하려는 사용자 ID        |
+
+#### Request 예시
+
+```json
+{
+    "user_id": 1
+}
+```
+
+### Response
+
+- 성공(200)
+
+```json
+{
+}
+```
+
 ### 채팅방 나가기
 
 - 채팅방을 나갈 수 있다.
