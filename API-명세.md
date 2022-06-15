@@ -1657,7 +1657,7 @@
 
 ### URL
 
-- `PUT /api/chat-rooms/invitation/{chat-room-id}`
+- `PUT /chat/chat-rooms/invitation/{chat-room-id}`
 
 ### Request
 
@@ -1685,6 +1685,21 @@
 ### 채팅방 나가기
 
 - 채팅방을 나갈 수 있다.
+
+- `PUT /chat/chat-rooms/exit/{chat-room-id}`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+{
+}
+```
 
 ### 채팅메시지 보내기
 
