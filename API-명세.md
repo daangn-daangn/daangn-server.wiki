@@ -1511,7 +1511,80 @@
 
 ### 채팅방 목록 조회
 
+- 사용자는 자신이 참여중인 채팅방 목록을 조회할 수 있다.
+- 페이징 가능 / 최대 5개까지 조회
 
+### URL
+
+- `GET /api/chat-rooms`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+[
+    {
+        "chat_room_id": "62a980ec794e3f5281741e82",
+        "participant": "테스트닉네임5",
+        "participant_image": null,
+        "location": "노원구 상계동",
+        "product_image": null,
+        "last_chat": "메시지 + 9",
+        "not_read_chat_count": 10,
+        "last_read_message_size": 0,
+        "updated_at": "2022-06-15T15:49:16.074"
+    },
+    {
+        "chat_room_id": "62a980ec794e3f5281741e7f",
+        "participant": "테스트닉네임4",
+        "participant_image": null,
+        "location": "노원구 상계동",
+        "product_image": null,
+        "last_chat": null,
+        "not_read_chat_count": 0,
+        "last_read_message_size": 0,
+        "updated_at": "2022-06-15T15:49:16.041"
+    },
+    {
+        "chat_room_id": "62a980ec794e3f5281741e7c",
+        "participant": "테스트닉네임3",
+        "participant_image": null,
+        "location": "노원구 상계동",
+        "product_image": "https://project-club-bucket.s3.ap-northeast-2.amazonaws.com/product-image/5d329b04-ca13-4f0c-bdc9-4af74c457d55test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220615T070255Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220615%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=3e1e188f0f6cc9382f00cd025625168c8c4852f8458bea093d44527c109ce13d",
+        "last_chat": null,
+        "not_read_chat_count": 0,
+        "last_read_message_size": 0,
+        "updated_at": "2022-06-15T15:49:16.008"
+    },
+    {
+        "chat_room_id": "62a980eb794e3f5281741e79",
+        "participant": "테스트닉네임2",
+        "participant_image": null,
+        "location": "노원구 상계동",
+        "product_image": null,
+        "last_chat": null,
+        "not_read_chat_count": 0,
+        "last_read_message_size": 0,
+        "updated_at": "2022-06-15T15:49:15.977"
+    },
+    {
+        "chat_room_id": "62a980eb794e3f5281741e76",
+        "participant": "테스트닉네임1",
+        "participant_image": null,
+        "location": "노원구 상계동",
+        "product_image": null,
+        "last_chat": null,
+        "not_read_chat_count": 0,
+        "last_read_message_size": 0,
+        "updated_at": "2022-06-15T15:49:15.904"
+    }
+]
+```
 
 ### 채팅메시지 보내기
 
