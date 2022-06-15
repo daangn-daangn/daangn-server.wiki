@@ -46,8 +46,8 @@
 | 채팅 관련 | [채팅방 생성](#채팅방-생성)   | POST    | /api/chat-rooms          |
 |                | [채팅방 목록 조회](#채팅방-목록-조회) | GET    | /api/chat-rooms        |
 |                | [채팅방 상세 정보 조회](#채팅방-상세-정보-조회) | GET    | /api/chat-rooms/{chat-room-id}        |
-|                | [채팅방 초대하기](#채팅방-초대하기) | PUT    | /api/chat-rooms/invitation/{chat-room-id}         |
-|                | [채팅방 나가기(TODO)](#채팅방-나가기) | PUT    |         |
+|                | [채팅방 초대하기](#채팅방-초대하기) | PUT    | /chat/chat-rooms/invitation/{chat-room-id}         |
+|                | [채팅방 나가기(TODO)](#채팅방-나가기) | PUT    | /chat/chat-rooms/exit/{chat-room-id}        |
 |                | [채팅메시지 보내기](#채팅메시지-보내기) | POST   | /chat/messages             |
 |                | [채팅방 메시지 목록 조회](#채팅방-메시지-목록-조회) | GET   | /chat/messages             |
 |                | [읽은 메시지 갯수 갱신](#읽은-메시지-갯수-갱신) | PUT    | /chat/messages/read-size         |
