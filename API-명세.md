@@ -47,10 +47,9 @@
 |                | [채팅방 목록 조회](#채팅방-목록-조회) | GET    | /api/chat-rooms        |
 |                | [채팅방 상세 정보 조회(TODO)](#채팅방-상세-정보-조회) | GET    | /api/chat-rooms/{chat-room-id}        |
 |                | [채팅방 나가기(TODO)](#채팅방-목록-조회) | PUT    |         |
-|                | [읽은 메시지 갯수 갱신(TODO)](#채팅방-목록-조회) | PUT    | /chat/messages/read-size         |
 |                | [채팅메시지 보내기](#채팅메시지-보내기) | POST   | /chat/messages             |
 |                | [채팅방 메시지 목록 조회](#채팅방-메시지-목록-조회) | GET   | /chat/messages             |
-
+|                | [읽은 메시지 갯수 갱신(TODO)](#읽은-메시지-갯수-갱신) | PUT    | /chat/messages/read-size         |
 
 
 ## 공통사항
@@ -1702,4 +1701,36 @@
     "created_at": "2022-06-10T10:15:46.623"
 }
 ]
+```
+
+### 읽은 메시지 갯수 갱신
+
+- 사용자는 채팅방 내에서 자신이 읽은 메시지 갯수를 수정할 수 있다.
+  - ex. 채팅방 화면을 끄는 경우 자신이 읽은 메시지 갯수 갱신 
+
+### URL
+
+- `PUT /chat/messages/read-size`
+
+### Request
+
+| param       | type | required | description   |
+|-------------|------|----------|---------------|
+| room_id    | body | true     | 채팅룸ID        |
+
+#### Request 예시
+
+```json
+{
+    "room_id": "62a980eb794e3f5281741e76"
+}
+```
+
+### Response
+
+- 성공(200)
+
+```json
+{
+}
 ```
