@@ -44,7 +44,7 @@
 |                | [구매자 후기 수정](#구매자-후기-수정) | PUT    | /api/sale-reviews/buyer/{sale-review-id}  |
 |                | [구매자 후기 삭제](#구매자-후기-삭제) | DELETE | /api/sale-reviews/buyer/{sale-review-id}  |
 | 채팅 관련 | [채팅방 생성](#채팅방-생성)   | POST    | /api/chat-rooms          |
-|                | [채팅방 목록 조회(TODO)](#채팅방-목록-조회) | GET    | /api/chat-rooms        |
+|                | [채팅방 목록 조회](#채팅방-목록-조회) | GET    | /api/chat-rooms        |
 |                | [채팅방 나가기(TODO)](#채팅방-목록-조회) | PUT    |         |
 |                | [읽은 메시지 갯수 갱신(TODO)](#채팅방-목록-조회) | PUT    |         |
 |                | [채팅메시지 보내기](#채팅메시지-보내기) | POST   | /chat/messages             |
@@ -1530,7 +1530,7 @@
 
 | field_name   | description |
 |--------------|-------------|
-| chat_room_id | body | 
+| chat_room_id | 채팅룸 ID | 
 | participant | 채팅 상대방 닉네임 | 
 | participant_image | 채팅 상대방 프로필 URL (존재하지 않을 시 null) | 
 | location | 채팅 상대방이 사는 주소 | 
