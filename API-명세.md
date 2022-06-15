@@ -1488,14 +1488,14 @@
 | param       | type | required | description                 |
 |-------------|------|----------|-----------------------------|
 | product_id        | body | true     | 물품 id |
-| user_ids        | body Array | true     | 구매자 ID와 판매자 ID (순서는 상관 X, 단 Array size는 2만 허용) |
+| other_user_id        | body | true     | 상대방 ID |
 
 #### Request 예시
 
 ```json
 {
     "product_id": 5,
-    "user_ids": [1,2]
+    "other_user_id": 2
 }
 ```
 
