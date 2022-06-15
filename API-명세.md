@@ -1636,6 +1636,23 @@
 
 - 성공(200)
 
+#### Response 필드 설명
+
+| field_name   | description |
+|--------------|-------------|
+| chat_room_id | 채팅룸 ID | 
+| participant_id | 채팅 상대방(이하 상대방) ID | 
+| participant_nickname | 상대방 닉네임 | 
+| participant_manner | 상대방 매너온도 | 
+| participant_image | 상대방 프로필 이미지 URL (존재하지 않을 시 null) | 
+| out | 상대방이 현재 채팅방을 나갔는지 여부 | 
+| product_id | 물품 ID | 
+| product_image | 물품 이미지 URL (존재하지 않을 시 null) | 
+| product_price | 물품 가격 | 
+| product_title | 물품 제목 | 
+| product_name | 물품 이름 | 
+| product_state | 물품 상태 | 
+
 ```json
 {
     "chat_room_id": "62a980eb794e3f5281741e76",
@@ -1643,6 +1660,7 @@
     "participant_nickname": "테스트닉네임1",
     "participant_manner": 36.5,
     "participant_image": null,
+    "out": false,
     "product_id": 1,
     "product_image": null,
     "product_price": 10000,
