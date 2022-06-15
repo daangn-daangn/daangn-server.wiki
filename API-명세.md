@@ -1526,6 +1526,20 @@
 
 - 성공(200)
 
+#### Response 필드 설명
+
+| field_name   | description |
+|--------------|-------------|
+| chat_room_id | body | 
+| participant | 채팅 상대방 닉네임 | 
+| participant_image | 채팅 상대방 프로필 URL (존재하지 않을 시 null) | 
+| location | 채팅 상대방이 사는 주소 | 
+| product_image | 물품 이미지 | 
+| last_chat | 현재 채팅방에 있는 가장 최신 메시지 | 
+| not_read_chat_count | 현재 사용자가 읽지 않은 메시지 갯수 | 
+| last_read_message_size | 현재 사용자가 읽었던 총 메시지 갯수 (필요 없을 시 삭제 예정) | 
+| updated_at | 채팅방 수정 일시 | 
+
 ```json
 [
     {
