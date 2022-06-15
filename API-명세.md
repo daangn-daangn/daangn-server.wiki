@@ -1668,6 +1668,7 @@
 |-------------|------|----------|---------------|
 | room_id   | body | true     | 채팅룸 ID       |
 | sender_id    | body | true     | 송신자 ID       |
+| receiver_id    | body | true     | 수신자 ID       |
 | message_type     | body | true     | 메시지 타입       |
 | message     | body | true     | 메시지 내용       |
 
@@ -1675,8 +1676,9 @@
 
 ```json
 {
-    "room_id": "62a86f4bd09bb815d929ab54",
-    "sender_id":3,
+    "room_id": "62aa118d9de1944f4671f808",
+    "sender_id":6,
+    "receiver_id": 1,
     "message_type":1,
     "message":"테스트 메시지 입니다"
 }
