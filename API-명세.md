@@ -47,7 +47,7 @@
 |                | [채팅방 목록 조회](#채팅방-목록-조회) | GET    | /api/chat-rooms        |
 |                | [채팅방 상세 정보 조회(TODO)](#채팅방-상세-정보-조회) | GET    | /api/chat-rooms/{chat-room-id}        |
 |                | [채팅방 나가기(TODO)](#채팅방-목록-조회) | PUT    |         |
-|                | [읽은 메시지 갯수 갱신(TODO)](#채팅방-목록-조회) | PUT    |         |
+|                | [읽은 메시지 갯수 갱신(TODO)](#채팅방-목록-조회) | PUT    | /chat/messages/read-size         |
 |                | [채팅메시지 보내기](#채팅메시지-보내기) | POST   | /chat/messages             |
 |                | [채팅방 메시지 목록 조회](#채팅방-메시지-목록-조회) | GET   | /chat/messages             |
 
