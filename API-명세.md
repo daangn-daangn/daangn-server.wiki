@@ -10,7 +10,7 @@
 
 | 대분류         | 기능             | method | URI                                       |
 |----------------|------------------|--------|-------------------------------------------|
-| 서버 상태 체크    | [서버 상태 체크](#서버-상태-체크)| GET   | /api/hcheck                          |
+| 서버 상태 체크    | [서버 상태 체크](#서버-상태-체크)| GET   | /api/health, /chat/health            |
 | 인증 관련      | [로그인](#login)           | POST   | /api/auth/login                           |
 |                | [로그아웃](#logout)         | POST   | /api/auth/logout                          |
 | 유저 관련      | [회원가입](#회원가입)         | POST   | /api/users/join                           |
@@ -137,7 +137,8 @@
 
 ### URL
 
-- `GET /api/hcheck`
+- API 서버: `GET /api/health`
+- CHAT 서버: `GET /chat/health`
 
 ### Request
 
