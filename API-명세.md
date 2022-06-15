@@ -49,7 +49,7 @@
 |                | [채팅방 나가기(TODO)](#채팅방-목록-조회) | PUT    |         |
 |                | [채팅메시지 보내기](#채팅메시지-보내기) | POST   | /chat/messages             |
 |                | [채팅방 메시지 목록 조회](#채팅방-메시지-목록-조회) | GET   | /chat/messages             |
-|                | [읽은 메시지 갯수 갱신(TODO)](#읽은-메시지-갯수-갱신) | PUT    | /chat/messages/read-size         |
+|                | [읽은 메시지 갯수 갱신](#읽은-메시지-갯수-갱신) | PUT    | /chat/messages/read-size         |
 
 
 ## 공통사항
