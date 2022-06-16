@@ -4,3 +4,4 @@
 - presigned-url S3 적용 완료해놓기
 - test server 띄워놓기
 - 통합 테스트 전부 단위 테스트로 변경
+- DTO 검증 완료해놓기
