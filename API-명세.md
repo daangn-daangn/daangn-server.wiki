@@ -1356,6 +1356,42 @@
 - 성공(200)
 
 ```json
+{
+    "id": 1,
+    "reviewer_id": 1,
+    "reviewer": "테스트닉네임1",
+    "profile_url": null,
+    "location": "노원구 상계동",
+    "content": "테스트 리뷰1",
+    "created_at": "2022-06-17T12:25:23.642332"
+},
+{
+    "id": 2,
+    "reviewer_id": 1,
+    "reviewer": "테스트닉네임1",
+    "profile_url": null,
+    "location": "노원구 상계동",
+    "content": "테스트 리뷰2",
+    "created_at": "2022-06-17T12:25:23.648425"
+},
+{
+    "id": 3,
+    "reviewer_id": 1,
+    "reviewer": "테스트닉네임1",
+    "profile_url": null,
+    "location": "노원구 상계동",
+    "content": "테스트 리뷰3",
+    "created_at": "2022-06-17T12:25:23.651897"
+},
+{
+    "id": 4,
+    "reviewer_id": 1,
+    "reviewer": "테스트닉네임1",
+    "profile_url": null,
+    "location": "노원구 상계동",
+    "content": "테스트 리뷰4",
+    "created_at": "2022-06-17T12:25:23.655004"
+}
 ```
 
 ### 판매자 후기 조회
