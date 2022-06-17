@@ -299,12 +299,9 @@
 
 ```json
 {
-    "success": false,
-    "response": null,
-    "error": {
-        "message": "Could not found 'User' with query values (userId = 7)",
-        "status": 404
-    }
+    "message": "Could not found 'User' with query values (userId = 10)",
+    "status": 404,
+    "invalid_fields": null
 }
 ```
 
