@@ -1448,6 +1448,16 @@
 }
 ```
 
+- 실패(403)
+
+```json
+{
+    "message": "Authority error (cause: 올바른 요청이 아닙니다. 실제 판매자와 구매자만 리뷰를 남길 수 있습니다.)",
+    "status": 403,
+    "invalid_fields": null
+}
+```
+
 ### 판매자 후기 수정
 
 - 사용자는 자신이 작성한 판매자 후기를 수정할 수 있다.
@@ -1540,6 +1550,16 @@
 {
     "message": "리뷰를 남기는 사용자는 주소와 닉네임이 필수입니다.",
     "status": 400,
+    "invalid_fields": null
+}
+```
+
+- 실패(403)
+
+```json
+{
+    "message": "Authority error (cause: 올바른 요청이 아닙니다. 실제 판매자와 구매자만 리뷰를 남길 수 있습니다.)",
+    "status": 403,
     "invalid_fields": null
 }
 ```
