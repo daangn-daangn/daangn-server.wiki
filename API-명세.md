@@ -1996,6 +1996,30 @@
 }
 ```
 
+- 실패(400)
+  - 자신이 참여하고 있지 않은 채팅방에 대해 API를 호출하는 경우
+  - 채팅방에 참여하고 있지 않던 상대방을 초대하는 경우 
+
+```json
+{
+    "message": "자기 자신은 초대할 수 없습니다.",
+    "status": 400,
+    "invalid_fields": null
+}
+```
+
+- 실패(404)
+  - 자신이 참여하고 있지 않은 채팅방에 대해 API를 호출하는 경우
+  - 채팅방에 참여하고 있지 않던 상대방을 초대하는 경우 
+
+```json
+{
+    "message": "Could not found 'Participant' with query values (chatRoomId = 62acb376b43dab4bc9b04ad4, userId = 6)",
+    "status": 404,
+    "invalid_fields": null
+}
+```
+
 ### 채팅방 나가기
 
 - 채팅방을 나갈 수 있다.
