@@ -421,17 +421,6 @@
 }
 ```
 
-- 실패(400)
-  - name 쿼리 스트링을 입력하지 않는 경우
-
-```json
-{
-    "message": "Required request parameter 'name' for method parameter type String is not present",
-    "status": 400,
-    "invalid_fields": null
-}
-```
-
 ### 매너평가 하기
 
 ### URL
