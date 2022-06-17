@@ -1640,9 +1640,13 @@
 ```
 
 - 실패(400)
-  - 자신이 받은 리뷰가 아닌데 숨기기 API를 호출한 경우
 
 ```json
+{
+    "message": "Authority error (cause: 리뷰를 받은 사람만 받은 리뷰를 숨길 수 있습니다.)",
+    "status": 403,
+    "invalid_fields": null
+}
 ```
 
 ---
