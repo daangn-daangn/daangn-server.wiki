@@ -379,7 +379,7 @@
 
 ```json
 {
-  "result": true
+    "result": true
 }
 ```
 
@@ -388,7 +388,7 @@
  
 ```json
 {
-  "result": false
+    "result": false
 }
 ```
 
@@ -397,12 +397,9 @@
 
 ```json
 {
-    "success": false,
-    "response": null,
-    "error": {
-        "message": "Required request parameter 'name' for method parameter type String is not present",
-        "status": 400
-    }
+    "message": "Required request parameter 'name' for method parameter type String is not present",
+    "status": 400,
+    "invalid_fields": null
 }
 ```
 
