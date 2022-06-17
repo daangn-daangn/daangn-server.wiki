@@ -4,6 +4,7 @@
     - [API 사용시 유의점](#api-사용시-유의점)
     - [Request header 형식](#request-header-형식)
     - [Response body 형식](#response-body-형식)
+    - [공통 예외 처리]()
     - [페이징 처리](#페이징-처리)
     - [이미지 처리](#이미지-처리)
     - [중요사항](#중요사항)
