@@ -889,6 +889,7 @@
 | name               | body | true     | 물품명                 |
 | price              | body | true     | 가격 |
 | description        | body | true     | 물품 설명 |
+| product_images        | body | false     | 업로드 하고자 하는 파일명(확장자는 png, jpeg, jpg만 가능, 최대 업로드 갯수는 10개) |
 
 #### Request 예시
 
