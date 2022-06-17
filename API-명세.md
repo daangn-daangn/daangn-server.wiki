@@ -1467,11 +1467,22 @@
 
 #### Request 예시
 
+```json
+{
+    "product_id": 13,
+    "buyer_id": 1,
+    "content": "판매자 후기입니다."
+}
+```
+
 ### Response
 
 - 성공(200)
 
 ```json
+{
+    "sale_review_id": 1
+}
 ```
 
 - 실패(400)
@@ -1509,6 +1520,12 @@
 | content     | body | true     | 후기 내용       |
 
 #### Request 예시
+
+```json
+{
+    "content": "판매자 후기 수정입니다."
+}
+```
 
 ### Response
 
