@@ -468,7 +468,6 @@
 ```
 
 - 실패(403)
-  - 자기 자신을 매너평가하는 경우
 
 ```json
 {
@@ -1952,6 +1951,17 @@
     "product_title": "mockProduct 팝니다1",
     "product_name": "mockProduct1",
     "product_state": "판매중"
+}
+```
+
+- 실패(400)
+  - 자신이 참여하고 있지 않은 채팅방을 조회하는 경우
+
+```json
+{
+    "message": "채팅방에 존재하지 않는 userId 입니다.",
+    "status": 400,
+    "invalid_fields": null
 }
 ```
 
