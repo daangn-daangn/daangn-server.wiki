@@ -108,7 +108,26 @@
 
 - API 명세와 관련없는 공통된 사항들을 정의합니다.
 
-#### 요청한 데이터가 존재하지 않는 경우
+#### 요청 parameter가 올바르지 않은 경우(400)
+
+- Request 명세에서 `required가 true`인 필드(request body나 request param)를 넣지 않은 경우입니다.
+- 아래와 같은 형태로 `400` 응답으로 내려줍니다.
+- API 명세에서 `'요청 parameter가 올바르지 않은 경우'는 별도의 실패 케이스로 정의하지 않습니다.`
+
+- 실패(400)
+
+```json
+{
+    "message": "Bad request exception occurred",
+    "status": 400,
+    "invalid_fields": {
+        "nickname": "nickname 값은 필수입니다.",
+        "location": "location 값은 필수입니다."
+    }
+}
+```
+
+#### 요청한 데이터가 존재하지 않는 경우(404)
 
 - 아래와 같은 형태로 `404` 응답으로 내려줍니다.
 - API 명세에서 `'요청한 데이터가 존재하지 않는 경우'는 별도의 실패 케이스로 정의하지 않습니다.`
@@ -319,17 +338,6 @@
 }
 ```
 
-- 실패(404)
-  - 존재하지 않는 회원을 조회하는 경우
-
-```json
-{
-    "message": "Could not found 'User' with query values (userId = 10)",
-    "status": 404,
-    "invalid_fields": null
-}
-```
-
 ### 회원정보 수정
 
 - 사용자는 회원정보를 수정할 수 있다.
@@ -362,19 +370,6 @@
 
 ```json
 {
-}
-```
-
-- 실패(400)
-
-```json
-{
-    "message": "Bad request exception occurred",
-    "status": 400,
-    "invalid_fields": {
-        "nickname": "nickname 값은 필수입니다.",
-        "location": "location 값은 필수입니다."
-    }
 }
 ```
 
