@@ -1028,16 +1028,13 @@
 ```json
 ```
 
-- 실패(401)
+- 실패(403)
 
 ```json
 {
-    "success": false,
-    "response": null,
-    "error": {
-        "message": "Authentication error (cause: 물품 삭제는 판매자만 가능합니다.)",
-        "status": 401
-    }
+    "message": "Authority error (cause: 물품 삭제는 판매자만 가능합니다.)",
+    "status": 403,
+    "invalid_fields": null
 }
 ```
 
