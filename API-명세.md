@@ -1349,7 +1349,7 @@
 
 ### Request
 
-#### Request 예시
+- None
 
 ### Response
 
@@ -1404,7 +1404,7 @@
 
 ### Request
 
-#### Request 예시
+- None
 
 ### Response
 
@@ -1491,7 +1491,7 @@
 
 ### Request
 
-#### Request 예시
+- None
 
 ### Response
 
@@ -1510,7 +1510,7 @@
 
 ### Request
 
-#### Request 예시
+- None
 
 ### Response
 
@@ -1614,7 +1614,7 @@
 
 ### Request
 
-#### Request 예시
+- None
 
 ### Response
 
