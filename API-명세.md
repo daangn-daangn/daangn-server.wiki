@@ -360,7 +360,7 @@
 |-------------|------|----------|---------------|
 | nickname    | body | true     | 닉네임        |
 | location    | body | true     | 지역 정보     |
-| profile_url | body | false     | 프로필 이미지 |
+| profile_url | body | true     | 프로필 이미지 |
 
 #### Request 예시
 
