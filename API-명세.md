@@ -112,9 +112,8 @@
 
 - Request 명세에서 `required가 true`인 필드(request body나 request param)를 넣지 않은 경우입니다.
 - 아래와 같은 형태로 `400` 응답으로 내려줍니다.
+  - 유효하지 조건의 모든 request 필드가 `invalid_fields`에 있습니다.
 - API 명세에서 `'요청 parameter가 올바르지 않은 경우'는 별도의 실패 케이스로 정의하지 않습니다.`
-
-- 실패(400)
 
 ```json
 {
