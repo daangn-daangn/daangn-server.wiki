@@ -1330,12 +1330,9 @@
 
 ```json
 {
-    "success": false,
-    "response": null,
-    "error": {
-        "message": "Authentication error (cause: 찜하기를 누른 본인만 찜하기를 삭제할 수 있습니다.)",
-        "status": 401
-    }
+    "message": "Authority error (cause: 찜하기를 누른 본인만 찜하기를 삭제할 수 있습니다.)",
+    "status": 403,
+    "invalid_fields": null
 }
 ```
 
