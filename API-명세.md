@@ -2166,3 +2166,14 @@
 {
 }
 ```
+
+- 실패(404)
+  - 자신이 참여하고 있지 않은 채팅방에 대해 API를 호출하는 경우
+
+```json
+{
+    "message": "Could not found 'Participant' with query values (id = 62acb376b43dab4bc9b04ad4, userId = 6)",
+    "status": 404,
+    "invalid_fields": null
+}
+```
