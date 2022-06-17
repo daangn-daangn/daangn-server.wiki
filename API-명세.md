@@ -1537,11 +1537,22 @@
 
 #### Request 예시
 
+```json
+{
+  "product_id": 3,
+  "seller_id": 1,
+  "content": "구매자 후기"
+}
+```
+
 ### Response
 
 - 성공(200)
 
 ```json
+{
+    "sale_review_id": 5
+}
 ```
 
 - 실패(400)
