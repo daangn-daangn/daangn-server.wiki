@@ -998,17 +998,14 @@
 }
 ```
 
-- 실패(401)
+- 실패(403)
   - 판매자가 아닌 사용자가 물품 수정을 하려는 경우
 
 ```json
 {
-    "success": false,
-    "response": null,
-    "error": {
-        "message": "Authentication error (cause: 물품 수정은 판매자만 가능합니다.)",
-        "status": 401
-    }
+    "message": "Authority error (cause: 물품 수정은 판매자만 가능합니다.)",
+    "status": 403,
+    "invalid_fields": null
 }
 ```
 
