@@ -455,29 +455,6 @@
 }
 ```
 
-- 실패(400)
-  - 매너평가 점수로 -5~5 범위의 값을 입력하지 않은 경우
-
-```json
-{
-    "message": "Bad request exception occurred",
-    "status": 400,
-    "invalid_fields": {
-        "score": "-5 이상이어야 합니다"
-    }
-}
-```
-
-```json
-{
-    "message": "Bad request exception occurred",
-    "status": 400,
-    "invalid_fields": {
-        "score": "5 이하여야 합니다"
-    }
-}
-```
-
 - 실패(401)
   - 자기 자신을 매너평가하는 경우
 
@@ -560,7 +537,6 @@
     "score_count": 0
 }
 ```
-
 
 ---
 
