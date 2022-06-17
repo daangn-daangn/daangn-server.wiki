@@ -420,14 +420,14 @@
 | param       | type | required | description                 |
 |-------------|------|----------|-----------------------------|
 | user_id     | body | true     | 유저 id |
-| score       | body | true     | 매너점수 (0 ~ 100점)  |
+| score       | body | true     | 매너점수 (-5~5 사이의 정수)  |
 
 #### Request 예시
 
 ```json
 {
     "user_id": 1,
-    "score": 100
+    "score": 5
 }
 ```
 
@@ -441,9 +441,26 @@
 ```
 
 - 실패(400)
-  - 매너평가 점수로 0~100 범위의 값을 입력하지 않은 경우
+  - 매너평가 점수로 -5~5 범위의 값을 입력하지 않은 경우
 
 ```json
+{
+    "message": "Bad request exception occurred",
+    "status": 400,
+    "invalid_fields": {
+        "score": "-5 이상이어야 합니다"
+    }
+}
+```
+
+```json
+{
+    "message": "Bad request exception occurred",
+    "status": 400,
+    "invalid_fields": {
+        "score": "5 이하여야 합니다"
+    }
+}
 ```
 
 - 실패(401)
@@ -451,12 +468,9 @@
 
 ```json
 {
-    "success": false,
-    "response": null,
-    "error": {
-        "message": "Authentication error (cause: 자기 자신은 매너평가를 할 수 없습니다.)",
-        "status": 401
-    }
+    "message": "Authority error (cause: 자기 자신은 매너평가를 할 수 없습니다.)",
+    "status": 403,
+    "invalid_fields": null
 }
 ```
 
