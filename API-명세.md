@@ -924,9 +924,9 @@
 
 ### Response
 
-#### 이미지 없이 등록하는 경우
-
 - 성공(200)
+
+이미지 없이 등록하는 경우
 
 ```json
 {
@@ -935,9 +935,7 @@
 }
 ```
 
-#### 이미지와 함께 등록하는 경우
-
-- 성공(200)
+이미지와 함께 등록하는 경우
 
 ```json
 {
@@ -947,6 +945,17 @@
         "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/00baf529-caf1-452d-b4a8-e1b74d1b92fftest002.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220604T152514Z&X-Amz-SignedHeaders=host%3Bx-amz-acl&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220604%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=53ff5c401770ae502b81e40ae86546709f14488ec29b4d36b19eb3a3c5c79ff1",
         "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/9362e993-f1fb-4e3f-b2dc-3630bc521b8dtest003.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220604T152514Z&X-Amz-SignedHeaders=host%3Bx-amz-acl&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220604%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=b16df75d1313d13398652cce6e84db2ee804a24028764b76cabe3d2e3a3f19f5"
     ]
+}
+```
+
+- 실패(400)
+  - 사용자가 자신의 위치를 등록하지 않고 물품을 등록한 경우
+
+```json
+{
+    "message": "판매자의 주소 정보는 필수입니다.",
+    "status": 400,
+    "invalid_fields": null
 }
 ```
 
