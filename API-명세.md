@@ -1081,8 +1081,26 @@
 }
 ```
 
-- 실패(401)
-  - 판매자가 아닌 사용자가 물품 상태를 변경하려는 경우
+- 실패(400)
+  - 물품상태를 '거래완료'로 바꿀 때 `buyerId`를 입력하지 않은 경우
+
+```json
+{
+    "message": "buyerId 값은 필수입니다.",
+    "status": 400,
+    "invalid_fields": null
+}
+```
+
+- 실패(403)
+
+```json
+{
+    "message": "Authority error (cause: 물품 상태 변경은 판매자만 가능합니다.)",
+    "status": 403,
+    "invalid_fields": null
+}
+```
 
 ### 물품 끌어올리기
 
@@ -1112,12 +1130,20 @@
 ```json
 {
     "message": "새로 고침은 5회이상 할 수 없습니다.",
-    "status": 400
+    "status": 400,
+    "invalid_fields": null
 }
 ```
 
-- 실패(401)
-  - 판매자가 아닌 사용자가 물품 상태를 변경하려는 경우
+- 실패(403)
+
+```json
+{
+    "message": "Authority error (cause: 물품 끌어올리기는 판매자만 가능합니다.)",
+    "status": 403,
+    "invalid_fields": null
+}
+```
 
 ### 물품 판매 내역 조회
 
