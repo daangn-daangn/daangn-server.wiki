@@ -78,7 +78,7 @@
     ---|---|---
     success|boolean|응답성공시 true, 실패시 false
     response|Object|요청에 대응하는 결과 / 응답실패시 null
-    error|Object|응답실패시 실패원인 및 HTTP에러코드 / 응답성공시 null
+    error|Object|응답실패시 실패원인 및 HTTP에러코드와 잘못된 요청 필드 리스트 / 응답성공시 null
 - 데이터 예시 (성공 응답)
     ```json
     {
@@ -97,7 +97,8 @@
         "response": null,
         "error": {
             "message": "에러 내용",
-            "status": 500 
+            "status": 500,
+            "invalid_fields": null
         }
     }
     ```
