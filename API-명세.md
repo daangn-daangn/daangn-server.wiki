@@ -338,10 +338,10 @@
 ```json
 {
     "id": 6,
-    "oauth_id": 12,
-    "nickname": "테스트닉네임1",
-    "location": "노원구 상계동",
-    "profile_url": "http://k.kakaocdn.net/dn/dpk9l1/btqmGhA2lKL/Oz0wDuJn1YV2DIn92f6DVK/img_110x110.jpg",
+    "oauth_id": 2172631965,
+    "nickname": "테스트 닉네임",
+    "location": "서울시 강동구",
+    "profile_url": "https://BUCKET.com/profile-image/92a0d23d-6f1e-427c-8e7e-82629d3d08c7img_110x110.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220617T084453Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220617%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=6c9a5ad2a9472b3d8beb6b953f42fe4546a2032a6e74354d402255b147d84faa",
     "manner": 36.5
 }
 ```
