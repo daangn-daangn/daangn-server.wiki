@@ -103,6 +103,29 @@
     ```
     - error.status 는 HTTP status code 이고 항상 500으로 고정되어 있는것이 아니라 에러 종류에 따라 바뀔 수 있음
 
+### 공통 예외 처리
+
+- API 명세와 관련없는 공통된 사항들을 정의합니다.
+
+#### 요청한 데이터가 존재하지 않는 경우
+
+- 아래와 같은 형태로 `404` 응답으로 내려줍니다.
+- API 명세에서 `'요청한 데이터가 존재하지 않는 경우'는 별도의 실패 케이스로 정의하지 않습니다.`
+
+```json
+"error": {
+    "message": "Could not found 'User' with query values (userId = 10)",
+    "status": 404,
+    "invalid_fields": null
+}
+
+"error": {
+    "message": "Could not found 'ProductQueryDto' with query values (productId = 100)",
+    "status": 404,
+    "invalid_fields": null
+}
+```
+
 ### 페이징 처리
 
 - 페이징 옵션이 필요한 경우 `page`, `size`를 추가 Query paramter로 전달한다.
