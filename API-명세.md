@@ -238,10 +238,10 @@
 
 ```json
 {
-    "api_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJvYXV0aElkIjoyMTcyNjMxOTY1LCJyb2xlcyI6WyJST0xFX1VTRVIiXSwiaXNzIjoiZGFhbmduLXNlcnZlciIsIm5pY2tuYW1lIjoi7IiY6rOg67mk7IqkIiwibG9jYXRpb24iOiLshJzsmrgiLCJpZCI6MSwibWFubmVyIjowLjAsImV4cCI6MTY0ODUzOTQ5MywiaWF0IjoxNjQ4NTMyMjkzLCJlbWFpbCI6Im11ZmZpbjAyQGhhbm1haWwubmV0In0.J7noU5NzlKtAkebCFIvIXGaPaUFOvZhx2PD4XvNi8a9g4uzvSgia8Vs34neD8HNVfVfpM_KLY0IcBHsUJeVQvA",
-    "nickname": "너구리",
-    "location": "서울",
-    "profile_url": "http://k.kakaocdn.net/dn/dpk9l1/btqmGhA2lKL/Oz0wDuJn1YV2DIn92f6DVK/img_110x110.jpg",
+    "api_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJvYXV0aElkIjoyMTcyNjMxOTY1LCJyb2xlcyI6WyJST0xFX1VTRVIiXSwiaXNzIjoiZGFhbmduLXNlcnZlciIsImlkIjo2LCJtYW5uZXIiOjM2LjUsImV4cCI6MTY1NTQ2MjM1MCwiaWF0IjoxNjU1NDU1MTUwfQ.1Vo1JK6vCVvxQDHGtVq7_pRK69MrsiKIF4wUrpK5wiYRE95kPu9zGbzxkr1utNR_-hSER-AV8bJ7v37RIPt2xw",
+    "nickname": null,
+    "location": null,
+    "profile_url": "https://BUCKET.com/profile-image/http%3A//k.kakaocdn.net/dn/dpk9l1/btqmGhA2lKL/Oz0wDuJn1YV2DIn92f6DVK/img_110x110.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220617T083910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220617%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=bd5b1a1dccbae33f02577b16e1bb83e2870be2af9e16b0be43f79e4ecd7eec00",
     "manner": 36.5
 }
 ```
