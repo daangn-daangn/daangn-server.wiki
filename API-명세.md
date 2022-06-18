@@ -2006,14 +2006,14 @@
 }
 ```
 
-- 실패(404)
+- 실패(403)
   - 자신이 참여하고 있지 않은 채팅방에 대해 API를 호출하는 경우
   - 채팅방에 참여하고 있지 않던 상대방을 초대하는 경우 
 
 ```json
 {
-    "message": "Could not found 'Participant' with query values (chatRoomId = 62acb376b43dab4bc9b04ad4, userId = 6)",
-    "status": 404,
+    "message": "Authority error (cause: 채팅방 참여자만 채팅방에 초대할 수 있습니다.)",
+    "status": 403,
     "invalid_fields": null
 }
 ```
