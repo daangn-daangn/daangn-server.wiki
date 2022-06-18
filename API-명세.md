@@ -1959,7 +1959,7 @@
 
 ```json
 {
-    "message": "채팅방 참여자만 채팅방 상세 정보를 조회할 수 있습니다.",
+    "message": "Authority error (cause: 채팅방 참여자만 채팅방 상세 정보를 조회할 수 있습니다.)",
     "status": 403,
     "invalid_fields": null
 }
