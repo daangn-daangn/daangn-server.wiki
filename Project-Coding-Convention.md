@@ -3,7 +3,7 @@
 1. Service Layer 인터페이스 정의해서 사용하기
 1. 컨트롤러, DTO 클래스 명명법
     - 패키지: controller/product/api
-        - `ProductController.java`
+        - `ProductApiController.java`
     - 패키지: controller/product/dto
         - `ProductRequest.java`
             - CreateRequest
