@@ -15,7 +15,7 @@
             - DetailResponse
 1. CRUD 메소드 원칙(`서비스 클래스` 기준)
     - 생성: `create`
-    - 조회: `get`, `find`
+    - 조회: `get`
     - 수정: `update`
     - 삭제: `delete`
 1. 컨트롤러 레이어의 역할
