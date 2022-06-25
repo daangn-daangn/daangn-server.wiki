@@ -1783,6 +1783,12 @@
 
 #### Response 필드 설명
 
+- `product_id`, `seller_id`, `sale_review_id`는 자신이 사용되지 않는 알림 유형인 경우 `null`이다.
+  - 알림 유형이 0인 경우, `seller_id`, `sale_review_id`는 null
+  - 알림 유형이 1인 경우, `seller_id`, `sale_review_id`는 null
+  - 알림 유형이 2인 경우, `sale_review_id`만 null
+  - 알림 유형이 3인 경우, `product_id`, `seller_id`는 null
+
 | field_name   | description |
 |--------------|-------------|
 | id | 알림 ID | 
