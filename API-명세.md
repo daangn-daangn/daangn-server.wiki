@@ -47,8 +47,8 @@
 |                | [구매자 후기 수정](#구매자-후기-수정) | PUT    | /api/sale-reviews/buyer/{sale-review-id}  |
 |                | [구매자 후기 삭제](#구매자-후기-삭제) | DELETE | /api/sale-reviews/buyer/{sale-review-id}  |
 |                | [받은 후기 숨기기](#받은-후기-숨기기) | PUT | /api/sale-reviews/hide/{sale-review-id}  |
-| 알림 관련 | [안 읽은 알림 목록 조회](#안 읽은 알림 목록 조회)   | GET    | /api/notifications          |
-|                | [알림 읽음 처리](#알림 읽음 처리) | PUT | /api/notifications/{notification-id}  |
+| 알림 관련        | [안 읽은 알림 목록 조회](#안-읽은-알림-목록-조회)   | GET    | /api/notifications          |
+|                | [알림 읽음 처리](#알림-읽음-처리) | PUT | /api/notifications/{notification-id}  |
 | 채팅 관련 | [채팅방 생성](#채팅방-생성)   | POST    | /api/chat-rooms          |
 |                | [채팅방 목록 조회](#채팅방-목록-조회) | GET    | /api/chat-rooms        |
 |                | [채팅방 상세 정보 조회](#채팅방-상세-정보-조회) | GET    | /api/chat-rooms/{chat-room-id}        |
