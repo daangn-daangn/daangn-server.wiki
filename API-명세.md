@@ -1818,11 +1818,35 @@
 
 ### 알림 읽음 처리
 
-- 사용자는 자신이 읽지 않은 알림을 '읽음' 상태로 바꿀 수 있다.
+- 사용자는 '읽지 않음' 상태였던 알림을 '읽음' 상태로 바꿀 수 있다.
 
 ### URL
 
 - `PUT /api/notifications/{notification-id}`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+{
+}
+```
+
+- 실패(403)
+  - 자신이 받은 알림이 아닌데 읽음 처리를 시도한 경우
+
+```json
+{
+    "message": "Authority error (cause: 본인이 받은 알림만 읽음 처리할 수 있습니다.)",
+    "status": 403,
+    "invalid_fields": null
+}
+```
 
 ---
 
