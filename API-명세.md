@@ -47,6 +47,8 @@
 |                | [구매자 후기 수정](#구매자-후기-수정) | PUT    | /api/sale-reviews/buyer/{sale-review-id}  |
 |                | [구매자 후기 삭제](#구매자-후기-삭제) | DELETE | /api/sale-reviews/buyer/{sale-review-id}  |
 |                | [받은 후기 숨기기](#받은-후기-숨기기) | PUT | /api/sale-reviews/hide/{sale-review-id}  |
+| 알림 관련 | [안 읽은 알림 목록 조회](#안 읽은 알림 목록 조회)   | GET    | /api/notifications          |
+|                | [알림 읽음 처리](#알림 읽음 처리) | PUT | /api/notifications/{notification-id}  |
 | 채팅 관련 | [채팅방 생성](#채팅방-생성)   | POST    | /api/chat-rooms          |
 |                | [채팅방 목록 조회](#채팅방-목록-조회) | GET    | /api/chat-rooms        |
 |                | [채팅방 상세 정보 조회](#채팅방-상세-정보-조회) | GET    | /api/chat-rooms/{chat-room-id}        |
@@ -1758,6 +1760,69 @@
     "invalid_fields": null
 }
 ```
+
+---
+
+## Notification
+
+### 안 읽은 알림 목록 조회
+
+- 사용자는 자신이 읽지 않은 알림 목록을 조회할 수 있다.
+
+### URL
+
+- `GET /api/notifications`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+{
+    "id": 4,
+    "noti_code": 1,
+    "noti_type": "찜한 상품의 가격이 낮아진 경우",
+    "product_id": 2,
+    "seller_id": null,
+    "sale_review_id": null
+},
+{
+    "id": 3,
+    "noti_code": 0,
+    "noti_type": "찜한 상품이 거래 완료된 경우",
+    "product_id": 2,
+    "seller_id": null,
+    "sale_review_id": null
+},
+{
+    "id": 2,
+    "noti_code": 3,
+    "noti_type": "구매후기를 남긴 경우",
+    "product_id": null,
+    "seller_id": null,
+    "sale_review_id": 1
+},
+{
+    "id": 1,
+    "noti_code": 2,
+    "noti_type": "판매자가 판매완료로 상태를 변경한 경우",
+    "product_id": 1,
+    "seller_id": 6,
+    "sale_review_id": null
+}
+```
+
+### 알림 읽음 처리
+
+- 사용자는 자신이 읽지 않은 알림을 '읽음' 상태로 바꿀 수 있다.
+
+### URL
+
+- `PUT /api/notifications/{notification-id}`
 
 ---
 
