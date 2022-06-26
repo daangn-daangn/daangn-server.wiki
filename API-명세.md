@@ -54,6 +54,7 @@
 |                | [채팅방 상세 정보 조회](#채팅방-상세-정보-조회) | GET    | /api/chat-rooms/{chat-room-id}        |
 |                | [채팅방 초대하기](#채팅방-초대하기) | PUT    | /chat/chat-rooms/invitation/{chat-room-id}         |
 |                | [채팅방 나가기](#채팅방-나가기) | PUT    | /chat/chat-rooms/exit/{chat-room-id}        |
+|                | [채팅이미지 생성](#채팅이미지-생성) | POST    | /chat/messages/images        |
 |                | [채팅메시지 보내기](#채팅메시지-보내기) | POST   | /chat/messages             |
 |                | [채팅방 메시지 목록 조회](#채팅방-메시지-목록-조회) | GET   | /chat/messages             |
 |                | [읽은 메시지 갯수 갱신](#읽은-메시지-갯수-갱신) | PUT    | /chat/messages/read-size         |
@@ -2157,6 +2158,59 @@
     "invalid_fields": null
 }
 ```
+
+### 채팅이미지 생성
+
+- 채팅방에 메시지를 보낼 이미지에 대한 `presigned-url`을 미리 생성할 수 있다.
+
+### URL
+
+- `POST /chat/messages/images`
+
+### Request
+
+| param       | type | required | description   |
+|-------------|------|----------|---------------|
+| img_files   | body | true     | 등록하고자 하는 이미지 파일명 배열. 최대 10개만 가능 .png, .jpeg, .jpg로 끝나는 데이터만 가능   |
+
+#### Request 예시
+
+### Response
+
+- 성공(200)
+
+```json
+{
+    "origin_name": "test1.jpg",
+    "image_name": "15785614-e0e9-4d4f-97aa-9a09abb05a6dtest1.jpg",
+    "presigned_url": "https://project-club-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/15785614-e0e9-4d4f-97aa-9a09abb05a6dtest1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220626T084527Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220626%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=20efb322e9ae20ccc939afd1f9e18352266b1d449d7b123b1c16ad84f5f0c924"
+},
+{
+    "origin_name": "test2.png",
+    "image_name": "9bda2650-8928-4ea1-bf8f-7e17e6412f64test2.png",
+    "presigned_url": "https://project-club-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/9bda2650-8928-4ea1-bf8f-7e17e6412f64test2.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220626T084527Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220626%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=93ed08a46193cd5b79aab72d130bf14795b4774145136bb2ceb20f01817f0925"
+},
+{
+    "origin_name": "test3.jpg",
+    "image_name": "9ccf6567-f491-433f-97e4-69cb0a5f5a8atest3.jpg",
+    "presigned_url": "https://project-club-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/9ccf6567-f491-433f-97e4-69cb0a5f5a8atest3.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220626T084527Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220626%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=ffb57aa75280c04e78d3ca0006e2e16cda7babfc00a2ca143506b52cacd342fb"
+},
+{
+    "origin_name": "하이.jpg",
+    "image_name": "fa23c269-d12f-46dc-9832-aed32bd88b0e하이.jpg",
+    "presigned_url": "https://project-club-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/fa23c269-d12f-46dc-9832-aed32bd88b0e%ED%95%98%EC%9D%B4.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220626T084527Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220626%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=ae9d5c9f449d52d79c9b1bbfec49440e463bd24b141be316cd650753fc2fd41d"
+},
+{
+    "origin_name": "바이.png",
+    "image_name": "6d9c09b1-5feb-4d91-ab70-d41ac63c2383바이.png",
+    "presigned_url": "https://project-club-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/6d9c09b1-5feb-4d91-ab70-d41ac63c2383%EB%B0%94%EC%9D%B4.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220626T084527Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220626%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=7e989666ef6c07ca086b121fdda7aaa34435ddc0b3d773a3ac8ae419ff913d04"
+}
+```
+
+- 실패(400)
+  - 올바르지 않은 데이터 형식 (좌표,이미지 메시지만 해당)
+
+
 
 ### 채팅메시지 보내기
 
