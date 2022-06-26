@@ -2340,31 +2340,54 @@ json key 값 설명
 
 ```json
 [
-{
-    "sender_id": 1,
-    "message": "안녕하세요11",
-    "created_at": "2022-06-10T10:15:46.628"
-},
-{
-    "sender_id": 1,
-    "message": "안녕하세요10",
-    "created_at": "2022-06-10T10:15:46.627"
-},
-{
-    "sender_id": 2,
-    "message": "안녕하세요9",
-    "created_at": "2022-06-10T10:15:46.626"
-},
-{
-    "sender_id": 2,
-    "message": "안녕하세요8",
-    "created_at": "2022-06-10T10:15:46.624"
-},
-{
-    "sender_id": 2,
-    "message": "안녕하세요7",
-    "created_at": "2022-06-10T10:15:46.623"
-}
+    {
+        "sender_id": 6,
+        "message_type": 2,
+        "message": "1123,2123",
+        "created_at": "2022-06-26T19:34:20.184"
+    },
+    {
+        "sender_id": 6,
+        "message_type": 2,
+        "message": "1,2",
+        "created_at": "2022-06-26T19:34:10.542"
+    },
+    {
+        "sender_id": 6,
+        "message_type": 3,
+        "message": "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/8487debe-7fdc-440c-8211-e71917d619e9test1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220626T110650Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220626%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=f1157f1e7517a18a69b7236c2012948c865eb06ab849848394a090739e399edb",
+        "created_at": "2022-06-26T19:33:18.672"
+    },
+    {
+        "sender_id": 6,
+        "message_type": 3,
+        "message": "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/8487debe-7fdc-440c-8211-e71917d619e9test1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220626T110650Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220626%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=f1157f1e7517a18a69b7236c2012948c865eb06ab849848394a090739e399edb",
+        "created_at": "2022-06-26T19:12:06.702"
+    },
+    {
+        "sender_id": 6,
+        "message_type": 3,
+        "message": "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/8487debe-7fdc-440c-8211-e71917d619e9test1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220626T110650Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220626%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=f1157f1e7517a18a69b7236c2012948c865eb06ab849848394a090739e399edb",
+        "created_at": "2022-06-26T18:37:41.458"
+    },
+    {
+        "sender_id": 1,
+        "message_type": 1,
+        "message": "테스트3 메시지 입니다3",
+        "created_at": "2022-06-26T18:33:12.247"
+    },
+    {
+        "sender_id": 1,
+        "message_type": 1,
+        "message": "테스트2 메시지 입니다2",
+        "created_at": "2022-06-26T18:33:06.91"
+    },
+    {
+        "sender_id": 1,
+        "message_type": 1,
+        "message": "테스트 메시지 입니다",
+        "created_at": "2022-06-26T18:28:08.703"
+    }
 ]
 ```
 
