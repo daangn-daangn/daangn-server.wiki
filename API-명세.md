@@ -2316,6 +2316,7 @@ json key 값 설명
 - 특정 채팅방 내 메시지들을 조회할 수 있다.
   - 채팅방 내 메시지들은 DB에 저장된 index를 기준으로 내림차순 조회 
 - 페이징 사이즈: 10(메시지는 10개씩 가져옴)
+- 페이징 최솟값은 0(가장 예전데이터를 가지고 오고 싶은 경우)
 
 ### URL
 
@@ -2324,6 +2325,7 @@ json key 값 설명
 - `GET /chat/messages?room_id=62a040c660c94648d2115371&page=30`
 - `GET /chat/messages?room_id=62a040c660c94648d2115371&page=20`
 - `GET /chat/messages?room_id=62a040c660c94648d2115371&page=10`
+- `GET /chat/messages?room_id=62a040c660c94648d2115371&page=0`
 
 ### Request
 
