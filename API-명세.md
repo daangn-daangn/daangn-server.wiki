@@ -2178,6 +2178,9 @@
 
 #### Request 예시
 
+- 일반 메시지인 경우
+  - message_type: 1 
+
 ```json
 {
     "room_id": "62aa118d9de1944f4671f808",
@@ -2187,6 +2190,59 @@
     "message":"테스트 메시지 입니다"
 }
 ```
+
+- 좌표 데이터인 경우 (X,Y)
+  - message_type: 2 
+
+```json
+{
+    "room_id": "62b8266645dc3e3c3c4d9c31",
+    "sender_id":6,
+    "receiver_id": 1,
+    "message_type": 2,
+    "message":"1123,2123"
+}
+```
+
+- 이미지 데이터인 경우
+  - message_type: 3 
+
+```json
+{
+    "room_id": "62b8266645dc3e3c3c4d9c31",
+    "sender_id":6,
+    "receiver_id": 1,
+    "message_type": 3,
+    "message":"8487debe-7fdc-440c-8211-e71917d619e9test1.jpg"
+}
+```
+
+### Response
+
+- 성공(200)
+
+```json
+{
+}
+```
+
+- 실패(400)
+  - 올바르지 않은 데이터 형식 (좌표,이미지 메시지만 해당)
+
+```json
+{
+    "message": "java.lang.IllegalArgumentException: 올바른 이미지 데이터 형식이 아닙니다.",
+    "status": 400,
+    "invalid_fields": null
+}
+
+{
+    "message": "java.lang.IllegalArgumentException: 올바른 좌표 메시지 형식이 아닙니다.",
+    "status": 400,
+    "invalid_fields": null
+}
+```
+
 
 ### 채팅방 메시지 목록 조회
 
