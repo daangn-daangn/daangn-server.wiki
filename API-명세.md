@@ -2183,7 +2183,7 @@ json key 값 설명
 
 - origin_name: request body로 보냈던 파일명에 해당한다.
 - `image_name`
-  - 채팅 이미지 생성이후, 해당 이미지를 [채팅메시지 보내기 API](#채팅메시지-보내기)를 써서 채팅 메시지로 보낼 때 사용한다.
+  - presigned_url을 써서 `채팅 이미지 생성이후`, 이미지를 [채팅메시지 보내기 API](#채팅메시지-보내기)를 써서 채팅 메시지로 보낼 때 사용한다.
   - `image_name` 이 값을 사용해서 message_type은 `3`, message에 `image_name`을 넣으면 된다. 
 - presigned_url: 발급받은 이 값을 사용해서 해당 파일을 버킷 저장소에 등록하면 된다.
 
