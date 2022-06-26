@@ -2175,6 +2175,12 @@
 
 #### Request 예시
 
+```json
+{
+    "img_files": ["test1.jpg", "test2.png", "test3.jpg", "하이.jpg", "바이.png"]
+}
+```
+
 ### Response
 
 - 성공(200)
