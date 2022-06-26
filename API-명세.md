@@ -2173,8 +2173,13 @@
 | room_id   | body | true     | 채팅룸 ID       |
 | sender_id    | body | true     | 송신자 ID       |
 | receiver_id    | body | true     | 수신자 ID       |
-| message_type     | body | true     | 메시지 타입       |
+| message_type     | body | true     | 메시지 타입(1.일반메시지, 2.좌표 메시지, 3.이미지 메시지  |
 | message     | body | true     | 메시지 내용       |
+
+- message_type 보충 설명
+  - 일반 메시지: null, 공백문자, 빈 문자를 제외하고는 다른 제약 사항 X
+  - 좌표 메시지: `"X,Y"` 형태로 comma 하나를 기준으로 두 개의 좌표 값이 들어와야 햔다. 
+  - 이미지 메시지: `.png`, `.jpeg`, `.jpg`로 끝나는 데이터만 가능. 이전에 `채팅이미지 생성 API`를 통해 이미지를 presignedUrl에 등록하고 `image_name`으로 받은 값을 넣어줘야 한다.
 
 #### Request 예시
 
