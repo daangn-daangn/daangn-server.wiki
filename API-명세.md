@@ -2282,11 +2282,11 @@ json key 값 설명
 
 ```json
 {
-    "room_id": "62b8266645dc3e3c3c4d9c31",
+    "room_id": "62b96d2844b3907e8fb28a2d",
     "sender_id":6,
     "receiver_id": 1,
-    "message_type": 3,
-    "message":"8487debe-7fdc-440c-8211-e71917d619e9test1.jpg"
+    "message_type":3,
+    "img_files": ["c16de0a7-0c8c-44fb-a87e-8a7afe4fbb27test1.jpg","fc0a2cf6-2c88-4fae-bf1b-0f96481606dftest2.png","6b06d600-52a8-40f1-a328-4f6cb3df615dtest3.jpg","3d6e58d2-ff68-40e0-81f0-c5df4c2aeb37하이.jpg","21debba4-d5a5-4f4a-a9a9-4c17bbab4ce5바이.png"]
 }
 ```
 
