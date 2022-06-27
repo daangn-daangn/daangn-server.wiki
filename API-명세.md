@@ -2349,50 +2349,69 @@ json key 값 설명
     {
         "sender_id": 6,
         "message_type": 2,
-        "message": "1123,2123",
-        "created_at": "2022-06-26T19:34:20.184"
+        "message": "123, 456",
+        "img_urls": null,
+        "created_at": "2022-06-27T18:17:13.608"
     },
     {
         "sender_id": 6,
         "message_type": 2,
-        "message": "1,2",
-        "created_at": "2022-06-26T19:34:10.542"
+        "message": "123,456",
+        "img_urls": null,
+        "created_at": "2022-06-27T18:17:11.112"
     },
     {
         "sender_id": 6,
-        "message_type": 3,
-        "message": "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/8487debe-7fdc-440c-8211-e71917d619e9test1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220626T110650Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220626%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=f1157f1e7517a18a69b7236c2012948c865eb06ab849848394a090739e399edb",
-        "created_at": "2022-06-26T19:33:18.672"
-    },
-    {
-        "sender_id": 6,
-        "message_type": 3,
-        "message": "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/8487debe-7fdc-440c-8211-e71917d619e9test1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220626T110650Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220626%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=f1157f1e7517a18a69b7236c2012948c865eb06ab849848394a090739e399edb",
-        "created_at": "2022-06-26T19:12:06.702"
-    },
-    {
-        "sender_id": 6,
-        "message_type": 3,
-        "message": "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/8487debe-7fdc-440c-8211-e71917d619e9test1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220626T110650Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220626%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=f1157f1e7517a18a69b7236c2012948c865eb06ab849848394a090739e399edb",
-        "created_at": "2022-06-26T18:37:41.458"
-    },
-    {
-        "sender_id": 1,
         "message_type": 1,
-        "message": "테스트3 메시지 입니다3",
-        "created_at": "2022-06-26T18:33:12.247"
+        "message": "normal message normal message normal message normal message normal message",
+        "img_urls": null,
+        "created_at": "2022-06-27T18:09:41.338"
     },
     {
-        "sender_id": 1,
-        "message_type": 1,
-        "message": "테스트2 메시지 입니다2",
-        "created_at": "2022-06-26T18:33:06.91"
+        "sender_id": 6,
+        "message_type": 3,
+        "message": null,
+        "img_urls": [
+            "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/c16de0a7-0c8c-44fb-a87e-8a7afe4fbb27test1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220627T091750Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220627%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=2f747a45f9746911dd6c4a5d89357b1e5eea89567fe00d06eb3b5af998cf9402",
+            "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/fc0a2cf6-2c88-4fae-bf1b-0f96481606dftest2.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220627T091750Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220627%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=ea45266547947eccefc1189891db66f4f5ba1a5e706f061b8eec11e2fc0321cc",
+            "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/6b06d600-52a8-40f1-a328-4f6cb3df615dtest3.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220627T091750Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220627%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=011c1768a8a38df485be5af76ea59f5f672202040392fde31df27fb7fbefa024",
+            "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/3d6e58d2-ff68-40e0-81f0-c5df4c2aeb37%ED%95%98%EC%9D%B4.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220627T091750Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220627%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=2bc9a4bd7188ac34ab1a6960b26763f5398c88533f45d8666607c97152c52b9a",
+            "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/21debba4-d5a5-4f4a-a9a9-4c17bbab4ce5%EB%B0%94%EC%9D%B4.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220627T091750Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220627%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=e81f87f87383f29af6f51d69ffd951d93c76d9ee12e429a1871b71c65f21ad01"
+        ],
+        "created_at": "2022-06-27T18:01:31.25"
     },
     {
-        "sender_id": 1,
+        "sender_id": 6,
+        "message_type": 3,
+        "message": null,
+        "img_urls": [
+            "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/c16de0a7-0c8c-44fb-a87e-8a7afe4fbb27test1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220627T091750Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220627%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=2f747a45f9746911dd6c4a5d89357b1e5eea89567fe00d06eb3b5af998cf9402",
+            "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/fc0a2cf6-2c88-4fae-bf1b-0f96481606dftest2.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220627T091750Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220627%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=ea45266547947eccefc1189891db66f4f5ba1a5e706f061b8eec11e2fc0321cc",
+            "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/6b06d600-52a8-40f1-a328-4f6cb3df615dtest3.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220627T091750Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220627%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=011c1768a8a38df485be5af76ea59f5f672202040392fde31df27fb7fbefa024",
+            "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/3d6e58d2-ff68-40e0-81f0-c5df4c2aeb37%ED%95%98%EC%9D%B4.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220627T091750Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220627%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=2bc9a4bd7188ac34ab1a6960b26763f5398c88533f45d8666607c97152c52b9a",
+            "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/21debba4-d5a5-4f4a-a9a9-4c17bbab4ce5%EB%B0%94%EC%9D%B4.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220627T091750Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220627%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=e81f87f87383f29af6f51d69ffd951d93c76d9ee12e429a1871b71c65f21ad01"
+        ],
+        "created_at": "2022-06-27T18:00:54.63"
+    },
+    {
+        "sender_id": 6,
+        "message_type": 3,
+        "message": null,
+        "img_urls": [
+            "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/c16de0a7-0c8c-44fb-a87e-8a7afe4fbb27test1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220627T091750Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220627%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=2f747a45f9746911dd6c4a5d89357b1e5eea89567fe00d06eb3b5af998cf9402",
+            "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/fc0a2cf6-2c88-4fae-bf1b-0f96481606dftest2.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220627T091750Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220627%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=ea45266547947eccefc1189891db66f4f5ba1a5e706f061b8eec11e2fc0321cc",
+            "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/6b06d600-52a8-40f1-a328-4f6cb3df615dtest3.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220627T091750Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220627%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=011c1768a8a38df485be5af76ea59f5f672202040392fde31df27fb7fbefa024",
+            "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/3d6e58d2-ff68-40e0-81f0-c5df4c2aeb37%ED%95%98%EC%9D%B4.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220627T091750Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220627%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=2bc9a4bd7188ac34ab1a6960b26763f5398c88533f45d8666607c97152c52b9a",
+            "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/chat-image/21debba4-d5a5-4f4a-a9a9-4c17bbab4ce5%EB%B0%94%EC%9D%B4.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220627T091750Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220627%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=e81f87f87383f29af6f51d69ffd951d93c76d9ee12e429a1871b71c65f21ad01"
+        ],
+        "created_at": "2022-06-27T17:47:11.641"
+    },
+    {
+        "sender_id": 6,
         "message_type": 1,
         "message": "테스트 메시지 입니다",
-        "created_at": "2022-06-26T18:28:08.703"
+        "img_urls": null,
+        "created_at": "2022-06-27T17:43:40.243"
     }
 ]
 ```
