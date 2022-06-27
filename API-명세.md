@@ -2189,17 +2189,8 @@
 | image_name | presigned_url을 써서 `채팅 이미지 생성이후`, 이미지를 [채팅메시지 보내기 API](#채팅메시지-보내기)를 써서 채팅 메시지로 보낼 때 사용한다. | 
 | | `image_name` 이 값을 사용해서 message_type은 `3`, message에 `image_name`을 넣으면 된다. | 
 | presigned_url | 발급받은 이 값을 사용해서 해당 파일을 버킷 저장소에 등록하면 된다. | 
-| created_at | 메시지 생성일시 | 
 
 - 성공(200)
-
-json key 값 설명
-
-- origin_name: request body로 보냈던 파일명에 해당한다.
-- `image_name`
-  - presigned_url을 써서 `채팅 이미지 생성이후`, 이미지를 [채팅메시지 보내기 API](#채팅메시지-보내기)를 써서 채팅 메시지로 보낼 때 사용한다.
-  - `image_name` 이 값을 사용해서 message_type은 `3`, message에 `image_name`을 넣으면 된다. 
-- presigned_url: 발급받은 이 값을 사용해서 해당 파일을 버킷 저장소에 등록하면 된다.
 
 ```json
 {
@@ -2358,9 +2349,9 @@ json key 값 설명
 | field_name   | description |
 |--------------|-------------|
 | sender_id | 채팅 메시지를 보낸 유저 ID | 
-| message_type | 채팅방 메시지 타입(위의 타입과 일치) | 
-| message | 채팅방 메시지 타입1,2(일반 메시지, 좌표)인 경우에만 들어있는 필드. 이미지 타입일 때 null을 반환 | 
-| img_urls | 채팅방 메시지 타입3(이미지)인 경우에만 들어있는 필드. presigned-url이 배열로 들어있다. 다른 타입일 때 null을 반환 | 
+| message_type | 채팅메시지 타입. [채팅메시지 보내기 API](#채팅메시지-보내기)에 정의한 내용과 일치한다. | 
+| message | 채팅방 메시지 타입1,2(일반 메시지, 좌표 메시지)인 경우에만 들어있는 필드. 이미지 타입일 때 null을 반환 | 
+| img_urls | 채팅방 메시지 타입3(이미지 메시지)인 경우에만 들어있는 필드. 배열로 들어있고, 다른 타입일 때 null을 반환 | 
 | created_at | 메시지 생성일시 | 
 
 - 성공(200)
