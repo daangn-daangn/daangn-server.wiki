@@ -2242,12 +2242,15 @@ json key 값 설명
 | sender_id    | body | true     | 송신자 ID       |
 | receiver_id    | body | true     | 수신자 ID       |
 | message_type     | body | true     | 메시지 타입(1.일반메시지, 2.좌표 메시지, 3.이미지 메시지  |
-| message     | body | true     | 메시지 내용       |
+| message     | body | false     | 메시지 내용(메시지 타입 1,2인 경우에만 사용하는 필드)       |
+| img_files     | body(ARRAY) | false     | 전송할 이미지 리스트(메시지 타입 3인 경우에만 사용하는 필드)      |
 
 - message_type 보충 설명
   - 일반 메시지: null, 공백문자, 빈 문자를 제외하고는 다른 제약 사항 X
   - 좌표 메시지: `"X,Y"` 형태로 comma 하나를 기준으로 두 개의 좌표 값이 들어와야 햔다. 
   - 이미지 메시지: `.png`, `.jpeg`, `.jpg`로 끝나는 데이터만 가능. 이전에 [채팅이미지 생성 API](#채팅이미지-생성)를 통해 이미지를 presignedUrl에 등록하고 `image_name`으로 받은 값을 넣어줘야 한다.
+- message, img_files 보충 설명
+  - message, img_files 두 필드는 `동시에 사용할 수 없다`. 메시지 타입에 맞는 한 필드만 사용해야 한다.
 
 #### Request 예시
 
