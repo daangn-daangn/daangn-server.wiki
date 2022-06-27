@@ -2345,6 +2345,16 @@ json key 값 설명
 
 ### Response
 
+#### Response 필드 설명
+
+| field_name   | description |
+|--------------|-------------|
+| sender_id | 채팅 메시지를 보낸 유저 ID | 
+| message_type | 채팅방 메시지 타입(위의 타입과 일치) | 
+| message | 채팅방 메시지 타입1,2(일반 메시지, 좌표)인 경우에만 들어있는 필드. 이미지 타입일 때 null을 반환 | 
+| img_urls | 채팅방 메시지 타입3(이미지)인 경우에만 들어있는 필드. presigned-url이 배열로 들어있다. 다른 타입일 때 null을 반환 | 
+| created_at | 메시지 생성일시 | 
+
 - 성공(200)
 
 ```json
