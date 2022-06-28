@@ -47,7 +47,7 @@
 |                | [구매자 후기 수정](#구매자-후기-수정) | PUT    | /api/sale-reviews/buyer/{sale-review-id}  |
 |                | [구매자 후기 삭제](#구매자-후기-삭제) | DELETE | /api/sale-reviews/buyer/{sale-review-id}  |
 |                | [받은 후기 숨기기](#받은-후기-숨기기) | PUT | /api/sale-reviews/hide/{sale-review-id}  |
-| 알림 관련        | [안 읽은 알림 목록 조회](#안-읽은-알림-목록-조회)   | GET    | /api/notifications          |
+| 알림 관련        | [알림 목록 조회](#알림-목록-조회)   | GET    | /api/notifications          |
 |                | [알림 읽음 처리](#알림-읽음-처리) | PUT | /api/notifications/{notification-id}  |
 | 채팅 관련 | [채팅방 생성](#채팅방-생성)   | POST    | /api/chat-rooms          |
 |                | [채팅방 목록 조회](#채팅방-목록-조회) | GET    | /api/chat-rooms        |
@@ -1766,9 +1766,9 @@
 
 ## Notification
 
-### 안 읽은 알림 목록 조회
+### 알림 목록 조회
 
-- 사용자는 자신이 읽지 않은 알림 목록을 조회할 수 있다.
+- 사용자는 자신에게 온 알림 목록을 조회할 수 있다.
 
 ### URL
 
