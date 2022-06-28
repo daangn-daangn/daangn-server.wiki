@@ -1784,11 +1784,12 @@
 
 #### Response 필드 설명
 
-- `product_id`, `seller_id`, `sale_review_id`는 자신이 사용되지 않는 알림 유형인 경우 `null`이다.
-  - 알림 유형이 0인 경우, `seller_id`, `sale_review_id`는 null
-  - 알림 유형이 1인 경우, `seller_id`, `sale_review_id`는 null
-  - 알림 유형이 2인 경우, `sale_review_id`만 null
-  - 알림 유형이 3인 경우, `product_id`, `seller_id`는 null
+- 물품 관련 항목인 `product_id`, `price`, `title`, `thumb_nail_image`과 리뷰 남긴 사용자 항목인 `user_id`, `nickname`, `profile_url`은 동시에 나타나지 않는다. 한 쪽 필드가 채워져있는 경우 나머지 필드는 null
+  - 알림 유형이 0인 경우, `price`, `user_id`, `nickname`, `profile_url`이 null
+  - 알림 유형이 1인 경우, `user_id`, `nickname`, `profile_url`이 null
+  - 알림 유형이 2인 경우, `price`, `user_id`, `nickname`, `profile_url`이 null
+  - 알림 유형이 3인 경우, `product_id`, `price`, `title`, `thumb_nail_image`는 null
+- 추가로 알림 유형 0,1,2 중에 알림 유형 2에서만 `price` 항목을 사용한다.
 
 | field_name   | description |
 |--------------|-------------|
@@ -1796,8 +1797,14 @@
 | noti_code | 알림 유형에 해당하는 int 코드(0-찜한 상품이 거래 완료된 경우, 1-찜한 상품의 가격이 낮아진 경우, 2-판매자가 판매완료로 상태를 변경한 경우, 3-구매자가 구매후기를 남긴 경우) | 
 | noti_type | 위의 알림 유형 코드에 해당하는 String | 
 | product_id | 물품 id (알림 유형 0,1,2에서 사용된다.) | 
-| seller_id | 판매자 id (알림 유형 2에서 사용된다.) | 
-| sale_review_id | 리뷰 id (알림 유형 3에서 사용된다.) | 
+| price | 물품 가격 (알림 유형 1에서만 사용된다.) | 
+| title | 물품 판매글 제목 (알림 유형 0,1,2에서 사용된다.) | 
+| thumb_nail_image | 물품 썸네일 이미지 URL (알림 유형 0,1,2에서 사용된다.) | 
+| user_id | 리뷰를 남긴 사용자 ID (알림 유형 3에서 사용된다.) | 
+| nickname | 리뷰를 남긴 사용자의 닉네임 (알림 유형 3에서만 사용된다.) | 
+| profile_url | 사용자의 프로필에 해당하는 이미지 URL (알림 유형 3에서만 사용된다.) | 
+| created_at | 알림생성 일시 | 
+| view | 해당 알림 조회 여부를 나타낸다. | 
 
 ```json
 [
