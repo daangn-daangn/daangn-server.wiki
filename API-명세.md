@@ -1800,38 +1800,64 @@
 | sale_review_id | 리뷰 id (알림 유형 3에서 사용된다.) | 
 
 ```json
-{
-    "id": 4,
-    "noti_code": 1,
-    "noti_type": "찜한 상품의 가격이 낮아진 경우",
-    "product_id": 2,
-    "seller_id": null,
-    "sale_review_id": null
-},
-{
-    "id": 3,
-    "noti_code": 0,
-    "noti_type": "찜한 상품이 거래 완료된 경우",
-    "product_id": 2,
-    "seller_id": null,
-    "sale_review_id": null
-},
-{
-    "id": 2,
-    "noti_code": 3,
-    "noti_type": "구매후기를 남긴 경우",
-    "product_id": null,
-    "seller_id": null,
-    "sale_review_id": 1
-},
-{
-    "id": 1,
-    "noti_code": 2,
-    "noti_type": "판매자가 판매완료로 상태를 변경한 경우",
-    "product_id": 1,
-    "seller_id": 6,
-    "sale_review_id": null
-}
+[
+   {
+        "id": 5,
+        "noti_code": 3,
+        "noti_type": "구매후기를 남긴 경우",
+        "product_id": null,
+        "price": null,
+        "title": null,
+        "thumb_nail_image": null,
+        "user_id": 2,
+        "nickname": "테스트 닉네임1",
+        "profile_url": "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/profile-image/test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220628T075436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220628%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=cdb5b5d42ad3e2323efe94bb1b336932c06e2583cb38165a49a5c342521a1215",
+        "created_at": "2022-06-28T16:51:56.748767",
+        "view": true
+    },
+    {
+        "id": 3,
+        "noti_code": 2,
+        "noti_type": "판매자가 판매완료로 상태를 변경한 경우",
+        "product_id": 1,
+        "price": null,
+        "title": "mockProduct 팝니다3",
+        "thumb_nail_image": "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/product-image/82c55a67-400f-4bef-8066-ecb65cd86582test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220628T075436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220628%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=33dccbbc28f390025049ee10b697b28b11b8489f46154c52579d1a348f1fd312",
+        "user_id": null,
+        "nickname": null,
+        "profile_url": null,
+        "created_at": "2022-06-28T16:50:44.338378",
+        "view": true
+    },
+    {
+        "id": 2,
+        "noti_code": 0,
+        "noti_type": "찜한 상품이 거래 완료된 경우",
+        "product_id": 1,
+        "price": null,
+        "title": "mockProduct 팝니다3",
+        "thumb_nail_image": "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/product-image/82c55a67-400f-4bef-8066-ecb65cd86582test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220628T075436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220628%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=33dccbbc28f390025049ee10b697b28b11b8489f46154c52579d1a348f1fd312",
+        "user_id": null,
+        "nickname": null,
+        "profile_url": null,
+        "created_at": "2022-06-28T16:50:44.333321",
+        "view": false
+    },
+    {
+        "id": 1,
+        "noti_code": 1,
+        "noti_type": "찜한 상품의 가격이 낮아진 경우",
+        "product_id": 1,
+        "price": 20000,
+        "title": "mockProduct 팝니다3",
+        "thumb_nail_image": "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/product-image/82c55a67-400f-4bef-8066-ecb65cd86582test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220628T075436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220628%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=33dccbbc28f390025049ee10b697b28b11b8489f46154c52579d1a348f1fd312",
+        "user_id": null,
+        "nickname": null,
+        "profile_url": null,
+        "created_at": "2022-06-28T16:49:52.600271",
+        "view": false
+    }
+]
 ```
 
 ### 알림 읽음 처리
