@@ -49,6 +49,7 @@
 |                | [받은 후기 숨기기](#받은-후기-숨기기) | PUT | /api/sale-reviews/hide/{sale-review-id}  |
 | 알림 관련        | [알림 목록 조회](#알림-목록-조회)   | GET    | /api/notifications          |
 |                | [알림 읽음 처리](#알림-읽음-처리) | PUT | /api/notifications/{notification-id}  |
+|                | [알림 삭제 처리](#알림-삭제-처리) | DELETE | /api/notifications/{notification-id}  |
 | 채팅 관련 | [채팅방 생성](#채팅방-생성)   | POST    | /api/chat-rooms          |
 |                | [채팅방 목록 조회](#채팅방-목록-조회) | GET    | /api/chat-rooms        |
 |                | [채팅방 상세 정보 조회](#채팅방-상세-정보-조회) | GET    | /api/chat-rooms/{chat-room-id}        |
@@ -1905,6 +1906,38 @@
 ```json
 {
     "message": "Authority error (cause: 본인이 받은 알림만 읽음 처리할 수 있습니다.)",
+    "status": 403,
+    "invalid_fields": null
+}
+```
+
+### 알림 삭제 처리
+
+- 사용자는 자신이 받은 알림을 삭제할 수 있다.
+
+### URL
+
+- `DELETE /api/notifications/{notification-id}`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+{
+}
+```
+
+- 실패(403)
+  - 자신이 받은 알림이 아닌데 삭제 처리를 시도한 경우
+
+```json
+{
+    "message": "Authority error (cause: 본인이 받은 알림만 삭제할 수 있습니다.)",
     "status": 403,
     "invalid_fields": null
 }
