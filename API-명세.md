@@ -861,6 +861,7 @@
 {
     "id": 1,
     "seller": "테스트닉네임1",
+    "seller_id": 6,
     "buyer": null,
     "category_id": 1,
     "name": "mockProduct1",
@@ -885,6 +886,7 @@
 {
     "id": 13,
     "seller": "테스트 닉네임",
+    "seller_id": 6,
     "buyer": null,
     "category_id": 1,
     "name": "맥북",
