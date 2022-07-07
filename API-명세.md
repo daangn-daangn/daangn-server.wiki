@@ -918,7 +918,6 @@
 |-------------|------|----------|-----------------------------|
 | category_id        | body | true     | 카테고리 id(ex.1,2,3,4,5) |
 | title              | body | true     | 판매글 제목       |
-| name               | body | true     | 물품명                 |
 | price              | body | true     | 가격 |
 | description        | body | true     | 물품 설명 |
 | product_images        | body | false     | 업로드 하고자 하는 파일명(확장자는 png, jpeg, jpg만 가능, 최대 업로드 갯수는 10개) |
@@ -931,7 +930,6 @@
 {
     "category_id": 1,
     "title": "맥북 팝니다",
-    "name": "맥북",
     "price": 9999,
     "description": "미중고 맥북 팝니다"
 }
@@ -943,7 +941,6 @@
 {
     "category_id": 1,
     "title": "그램 팝니다",
-    "name": "그램",
     "price": 9999,
     "description": "미중고 그램 팝니다",
     "product_images": ["test001.jpg","test001.png","test003.jpeg"]
