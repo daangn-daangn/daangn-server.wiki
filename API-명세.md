@@ -873,7 +873,7 @@
     "product_images": [],
     "favorite_count": 4,
     "chatting_count": 5,
-    "is_favorite": false,
+    "is_favorite": true,
     "created_at": "2022-06-11T07:09:40.744419"
 }
 ```
@@ -901,7 +901,7 @@
     ],
     "favorite_count": 0,
     "chatting_count": 0,
-    "is_favorite": false,
+    "is_favorite": true,
     "created_at": "2022-06-11T07:09:40.796542"
 }
 ```
