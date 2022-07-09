@@ -870,6 +870,7 @@
     "description": "mockProduct1 description",
     "location": "노원구 상계동",
     "product_state": "판매중",
+    "view_count": 5,
     "thumb_nail_image": null,
     "product_images": [],
     "favorite_count": 4,
@@ -895,6 +896,7 @@
     "description": "미중고 맥북 팝니다",
     "location": "서울시 강동구",
     "product_state": "판매중",
+    "view_count": 5,
     "thumb_nail_image": "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/7f10531b-bff3-4ac0-b185-4e89f820c764test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220604T155911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220604%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=3fa60b260e7b6696b48ad2688a04b9fbbd44682d8f15a530df34be817446178f",
     "product_images": [
         "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/7f10531b-bff3-4ac0-b185-4e89f820c764test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220604T155911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220604%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=3fa60b260e7b6696b48ad2688a04b9fbbd44682d8f15a530df34be817446178f",
