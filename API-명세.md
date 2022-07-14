@@ -892,6 +892,34 @@
 }
 ```
 
+```json
+{
+    "id": 1,
+    "seller": {
+        "id": 1,
+        "name": "테스트닉네임2"
+    },
+    "buyer": {
+        "id": 3,
+        "name": "테스트닉네임4"
+    },
+    "category_id": 1,
+    "name": "mockProduct1",
+    "price": 10000,
+    "title": "mockProduct 팝니다1",
+    "description": "mockProduct1 description",
+    "location": "노원구 상계동",
+    "product_state": "판매중",
+    "view_count": 5,
+    "thumb_nail_image": null,
+    "product_images": [],
+    "favorite_count": 4,
+    "chatting_count": 5,
+    "is_favorite": true,
+    "created_at": "2022-06-11T07:09:40.744419"
+}
+```
+
 - 성공(200)
   - productImage가 존재하는 경우
 
