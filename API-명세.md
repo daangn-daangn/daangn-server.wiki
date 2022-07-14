@@ -870,8 +870,10 @@
 ```json
 {
     "id": 1,
-    "seller": "테스트닉네임1",
-    "seller_id": 6,
+    "seller": {
+        "id": 1,
+        "name": "테스트닉네임2"
+    },
     "buyer": null,
     "category_id": 1,
     "name": "mockProduct1",
