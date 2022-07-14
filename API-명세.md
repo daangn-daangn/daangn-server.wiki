@@ -53,6 +53,7 @@
 | 채팅 관련 | [채팅방 생성](#채팅방-생성)   | POST    | /api/chat-rooms          |
 |                | [채팅방 목록 조회](#채팅방-목록-조회) | GET    | /api/chat-rooms        |
 |                | [채팅방 상세 정보 조회](#채팅방-상세-정보-조회) | GET    | /api/chat-rooms/{chat-room-id}        |
+|                | [판매중인 상품에 대한 채팅방 참여자 목록 조회](#판매중인-상품에-대한-채팅방-참여자-목록-조회) | GET    | /api/chat-rooms/product/{product-id}        |
 |                | [채팅방 초대하기](#채팅방-초대하기) | PUT    | /chat/chat-rooms/invitation/{chat-room-id}         |
 |                | [채팅방 나가기](#채팅방-나가기) | PUT    | /chat/chat-rooms/exit/{chat-room-id}        |
 |                | [채팅이미지 생성](#채팅이미지-생성) | POST    | /chat/messages/images        |
@@ -2187,6 +2188,38 @@
 ```json
 {
     "message": "Authority error (cause: 채팅방 참여자만 채팅방 상세 정보를 조회할 수 있습니다.)",
+    "status": 403,
+    "invalid_fields": null
+}
+```
+
+### 판매중인 상품에 대한 채팅방 참여자 목록 조회
+
+- 자신이 판매중인 상품에 대해 채팅방에 참여중인 구매자 목록을 조회할 수 있다.
+
+### URL
+
+- `GET /api/chat-rooms/product/{product-id}`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+{
+}
+```
+
+- 실패(403)
+  - 자신이 참여하고 있지 않은 채팅방에 대해 API를 호출하는 경우
+
+```json
+{
+    "message": "Authority error (cause: 채팅방 참여자만 채팅방 나가기를 할 수 있습니다.)",
     "status": 403,
     "invalid_fields": null
 }
