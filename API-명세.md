@@ -2235,11 +2235,11 @@
 ```
 
 - 실패(403)
-  - 자신이 참여하고 있지 않은 채팅방에 대해 API를 호출하는 경우
+  - 자신이 판매중인 상품이 아닌 product에 대해 조회하는 경우
 
 ```json
 {
-    "message": "Authority error (cause: 채팅방 참여자만 채팅방 나가기를 할 수 있습니다.)",
+    "message": "Authority error (cause: 물품 판매자만 구매자 채팅방 목록을 조회할 수 있습니다.)",
     "status": 403,
     "invalid_fields": null
 }
