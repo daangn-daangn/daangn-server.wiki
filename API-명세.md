@@ -17,6 +17,7 @@
 | 인증 관련      | [로그인](#login)           | POST   | /api/auth/login                           |
 |                | [로그아웃](#logout)         | POST   | /api/auth/logout                          |
 | 유저 관련      | [회원가입](#회원가입)         | POST   | /api/users/join                           |
+|                | [회원정보 조회(자기 자신 정보 조회)](#회원정보-조회자기-자신-정보-조회)    | GET    | /api/users                          |
 |                | [회원정보 조회](#회원정보-조회)    | GET    | /api/users/{user-id}                           |
 |                | [회원정보 수정](#회원정보-수정)    | PUT    | /api/users                                |
 |                | [닉네임 중복 체크](#닉네임-중복-체크)    | GET    | /api/users/nickname                                |
@@ -336,6 +337,36 @@
     "message": "401 Unauthorized: \"{\"msg\":\"this access token does not exist\",\"code\":-401}\"",
     "status": 401,
     "invalid_fields": null
+}
+```
+
+### 회원정보 조회(자기 자신 정보 조회)
+
+- 로그인한 사용자는 자기 자신의 정보를 조회할 수 있다.
+- 유의사항
+  - 조회 대상인 사용자가 최초 가입 후 `회원정보 수정 API`를 통해 프로필 이미지를 등록하지 않으면 `유효하지 않은 presigned-url`이 발급된다.
+    - 해당 경로로 접근시 404 리턴(AWS 스펙)
+
+### URL
+
+- `GET /api/users`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
+{
+    "id": 6,
+    "oauth_id": 2172631965,
+    "nickname": "테스트 닉네임",
+    "location": "서울시 강동구",
+    "profile_url": "https://BUCKET.com/profile-image/92a0d23d-6f1e-427c-8e7e-82629d3d08c7img_110x110.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220617T084453Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220617%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=6c9a5ad2a9472b3d8beb6b953f42fe4546a2032a6e74354d402255b147d84faa",
+    "manner": 36.5
 }
 ```
 
