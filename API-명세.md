@@ -26,7 +26,6 @@
 | 카테고리 관련      | [카테고리 목록 조회](#카테고리-목록-조회)         | GET   | /api/categories                         |
 |                | [카테고리 한 건 조회](#카테고리-한-건-조회)    | GET    | /api/categories/{category-id}                 |
 | 물품 관련        | [물품 리스트 조회(회원 전용)](#물품-리스트-조회회원-전용)         | GET   | /api/products                           |
-|                | [물품 리스트 조회(비회원 전용)](#물품-리스트-조회비회원-전용)    | GET    | /api/non-member/products          |
 |                | [물품 상세 정보 조회](#물품-상세-정보-조회)    | GET   | /api/products/{product-id}                 |
 |                | [물품 등록](#물품-등록)    | POST    | /api/products                                |
 |                | [물품 수정](#물품-수정)    | PUT    | /api/products/{product-id}                    |
@@ -786,100 +785,6 @@
     "status": 400,
     "invalid_fields": null
 }
-```
-
-### 물품 리스트 조회(비회원 전용)
-
-- `회원 인증이 필요하지 않은 API`
-- 비회원인 사용자도 물품 목록을 조회할 수 있다.
-  - 비회원으로 조회하는 경우 사용자의 위치 정보에 관계없이 물품 목록만 최신 등록순으로 보여준다.
-- 페이징 사이즈: 5
-
-### URL
-
-- `GET /api/non-member/products`
-- `GET /api/non-member/products?title=맥북`
-- `GET /api/non-member/products?category=3`
-- `GET /api/non-member/products?category=1,2,3`
-- `GET /api/non-member/products?title=맥북&category=5`
-- `GET /api/non-member/products?title=맥북&category=1,2,5`
-- `GET /api/non-member/products?min-price=120000`
-- `GET /api/non-member/products?min-price=120000&max-price=null`
-- `GET /api/non-member/products?title=맥북&category=1,2,5&min-price=120000`
-- `GET /api/non-member/products?title=맥북&category=1,2,5&min-price=120000&max-price=null`
-- `GET /api/non-member/products?title=맥북&category=1,2,5&max-price=150000`
-- `GET /api/non-member/products?title=맥북&category=1,2,5&min-price=null&max-price=150000`
-- `GET /api/non-member/products?title=맥북&category=1,2,5&min-price=null&max-price=null`
-- `GET /api/non-member/products?title=맥북&category=1,2,5&min-price=120000&max-price=160000`
-
-### Request
-
-| param     | type         | required | description                                         |
-|-----------|--------------|----------|-----------------------------------------------------|
-| title     | query string | false    | 판매글 제목                                            |
-| category  | query string | false    | 카테고리 id(ex.1,2,3,4,5)                         |
-|           |              |          | e.g. 카테고리 1건 조회 시 - category=1              |
-|           |              |          | e.g. 카테고리 2건 이상 조회 시 - category=1,2,3,4,5 |
-| min-price | query string | false    | 최소 가격                                          |
-| max-price | query string | false    | 최대 가격                                          |
-
-### Response
-
-- 성공(200)
-
-```json
-[
-    {
-        "id": 13,
-        "title": "맥북 팝니다",
-        "location": "서울시 강동구",
-        "price": 9999,
-        "thumb_nail_image": "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/7f10531b-bff3-4ac0-b185-4e89f820c764test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220604T154942Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220604%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=f93df49c793bbeed65d99a5938da1235001f3023ca49f1c5cca04704e6ea12b8",
-        "favorite_count": 0,
-        "chatting_count": 0,
-        "created_at": "2022-06-05T00:49:31.365339"
-    },
-    {
-        "id": 12,
-        "title": "mockProduct 팝니다12",
-        "location": "노원구 상계동",
-        "price": 170000,
-        "thumb_nail_image": null,
-        "favorite_count": 0,
-        "chatting_count": 0,
-        "created_at": "2022-06-05T00:49:00.616731"
-    },
-    {
-        "id": 11,
-        "title": "mockProduct 팝니다11",
-        "location": "노원구 상계동",
-        "price": 160000,
-        "thumb_nail_image": null,
-        "favorite_count": 0,
-        "chatting_count": 0,
-        "created_at": "2022-06-05T00:49:00.615704"
-    },
-    {
-        "id": 10,
-        "title": "mockProduct 팝니다10",
-        "location": "노원구 상계동",
-        "price": 150000,
-        "thumb_nail_image": null,
-        "favorite_count": 3,
-        "chatting_count": 0,
-        "created_at": "2022-06-05T00:49:00.614662"
-    },
-    {
-        "id": 9,
-        "title": "mockProduct 팝니다9",
-        "location": "노원구 상계동",
-        "price": 140000,
-        "thumb_nail_image": null,
-        "favorite_count": 4,
-        "chatting_count": 8,
-        "created_at": "2022-06-05T00:49:00.61296"
-    }
-]
 ```
 
 ### 물품 상세 정보 조회
