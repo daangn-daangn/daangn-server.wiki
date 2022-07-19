@@ -37,6 +37,7 @@
 | 찜하기 관련      | [찜한 상품 목록 조회](#찜한-상품-목록-조회)           | GET   | /api/favorite-products                           |
 |                | [찜하기 등록](#찜하기-등록)         | POST   | /api/favorite-products                          |
 |                | [찜하기 삭제](#찜하기-삭제)         | DELETE   | /api/favorite-products/{favorite-id}                        |
+|                | [찜하기 삭제(물품 ID로)](#찜하기-삭제물품-id로)  | DELETE   | /api/favorite-products/products/{product-id}       |
 | 거래 후기 관련 | [전체 후기 조회](#전체-후기-조회)   | GET    | /api/sale-reviews/user/{user-id}          |
 |                | [판매자 후기 조회](#판매자-후기-조회) | GET    | /api/sale-reviews/seller/{user-id}        |
 |                | [판매자 후기 등록](#판매자-후기-등록) | POST   | /api/sale-reviews/seller                  |
@@ -1343,6 +1344,25 @@
     "status": 403,
     "invalid_fields": null
 }
+```
+
+### 찜하기 삭제(물품 ID로)
+
+- 사용자는 자신이 찜한 물품을 삭제할 수 있다.
+
+### URL
+
+- `DELETE /api/favorite-products/products/{product-id}`
+
+### Request
+
+- None
+
+### Response
+
+- 성공(200)
+
+```json
 ```
 
 ---
