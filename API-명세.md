@@ -414,7 +414,7 @@
 |-------------|------|----------|---------------|
 | nickname    | body | true     | 닉네임        |
 | location    | body | true     | 지역 정보     |
-| profile_url | body | true     | 프로필 이미지 |
+| profile_url | body | true     | 프로필 이미지(`"profile_image.jpg"` 문자열 고정으로 .png, .jpeg, .jpg 확장자만 가능) |
 
 #### Request 예시
 
@@ -422,13 +422,7 @@
 {
     "nickname": "테스트 닉네임",
     "location": "서울시 강동구",
-    "profile_url": "http://k.kakaocdn.net/dn/dpk9l1/btqmGhA2lKL/Oz0wDuJn1YV2DIn92f6DVK/img_110x110.jpg"
-}
-
-{
-    "nickname": "테스트 닉네임",
-    "location": "서울시 강동구",
-    "profile_url": "user-img.jpg"
+    "profile_url": "profile_image.jpg"
 }
 ```
 
@@ -438,8 +432,8 @@
 
 ```json
 {
-    "id": 6,
-    "profile_url": "https://BUCKET.com/profile-image/1a31fbe4-4961-498b-89af-ca5eb4fddb9cimg_110x110.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220617T082442Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220617%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=90277e98fddc660027bd5f6c14766b7be831403a62a9b8dcd6438791225b9015"
+    "id": 1,
+    "profile_url": "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/profile-image/1/profile_image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220722T051703Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220722%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=7972a45e169c474e4f918b7fc01e68f4f4760aa8fb118cad80987f1312a13c3d"
 }
 ```
 
