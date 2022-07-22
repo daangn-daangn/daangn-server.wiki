@@ -244,12 +244,26 @@
 
 - 성공(200)
 
+최초 로그인 시
+
 ```json
 {
     "api_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJvYXV0aElkIjoyMTcyNjMxOTY1LCJyb2xlcyI6WyJST0xFX1VTRVIiXSwiaXNzIjoiZGFhbmduLXNlcnZlciIsImlkIjo2LCJtYW5uZXIiOjM2LjUsImV4cCI6MTY1NTQ2MjM1MCwiaWF0IjoxNjU1NDU1MTUwfQ.1Vo1JK6vCVvxQDHGtVq7_pRK69MrsiKIF4wUrpK5wiYRE95kPu9zGbzxkr1utNR_-hSER-AV8bJ7v37RIPt2xw",
     "nickname": null,
     "location": null,
-    "profile_url": "https://BUCKET.com/profile-image/http%3A//k.kakaocdn.net/dn/dpk9l1/btqmGhA2lKL/Oz0wDuJn1YV2DIn92f6DVK/img_110x110.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220617T083910Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220617%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=bd5b1a1dccbae33f02577b16e1bb83e2870be2af9e16b0be43f79e4ecd7eec00",
+    "profile_url": null,
+    "manner": 36.5
+}
+```
+
+회원 정보 수정 후 로그인 시
+
+```json
+{
+    "api_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJvYXV0aElkIjoyMTcyNjMxOTY1LCJyb2xlcyI6WyJST0xFX1VTRVIiXSwiaXNzIjoiZGFhbmduLXNlcnZlciIsIm5pY2tuYW1lIjoi7YWM7Iqk7Yq4IOuLieuEpOyehCIsImxvY2F0aW9uIjoi7ISc7Jq47IucIOqwleuPmeq1rCIsImlkIjoxLCJtYW5uZXIiOjM2LjUsImV4cCI6MTY1ODQ3NDI5OCwiaWF0IjoxNjU4NDY3MDk4fQ.C66bFI6MpcUSpyIAShWcUQTyVCnW0exxSMZyZ9viGlZlQk4yQnVOqJxEEuEly_uFBzQ4RDOCrqvUDcARnesAIA",
+    "nickname": "테스트 닉네임",
+    "location": "서울시 강동구",
+    "profile_url": "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/profile-image/1/profile_image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220722T051818Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220722%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=d7e7247053ba7b6fb0a92f35e62b983beba6839679609c269ac0e0d16b2841f3",
     "manner": 36.5
 }
 ```
