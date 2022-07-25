@@ -1830,7 +1830,7 @@
 - 물품 관련 항목인 `product_id`, `price`, `title`, `thumb_nail_image`과 리뷰 남긴 사용자 항목인 `reviewer_id`, `nickname`, `profile_url`은 동시에 나타나지 않는다. 한 쪽 필드가 채워져있는 경우 나머지 필드는 null
   - 알림 유형이 0인 경우, `price`, `reviewer_id`, `nickname`, `profile_url`이 null
   - 알림 유형이 1인 경우, `reviewer_id`, `nickname`, `profile_url`이 null
-  - 알림 유형이 2인 경우, `price`이 null
+  - 알림 유형이 2인 경우, `price`가 null
   - 알림 유형이 3인 경우, `product_id`, `price`, `title`, `thumb_nail_image`는 null
 - 추가로 알림 유형 0,1,2 중에 알림 유형 2에서만 `price` 항목을 사용한다.
 
@@ -1843,9 +1843,9 @@
 | price | 물품 가격 (알림 유형 1에서만 사용된다.) | 
 | title | 물품 판매글 제목 (알림 유형 0,1,2에서 사용된다.) | 
 | thumb_nail_image | 물품 썸네일 이미지 URL (알림 유형 0,1,2에서 사용된다.) | 
-| reviewer_id | 리뷰를 남긴 사용자 ID (알림 유형 3에서만 사용된다.) | 
-| nickname | 리뷰를 남긴 사용자의 닉네임 (알림 유형 3에서만 사용된다.) | 
-| profile_url | 사용자의 프로필에 해당하는 이미지 URL (알림 유형 3에서만 사용된다.) | 
+| reviewer_id | 리뷰를 남긴 사용자 ID (알림 유형 2, 3에서 사용된다.) | 
+| nickname | 리뷰를 남긴 사용자의 닉네임 (알림 유형 2, 3에서 사용된다.) | 
+| profile_url | 사용자의 프로필에 해당하는 이미지 URL (알림 유형 2, 3에서 사용된다.) | 
 | created_at | 알림생성 일시 | 
 | view | 해당 알림 조회 여부를 나타낸다. | 
 
