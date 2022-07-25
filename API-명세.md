@@ -1393,6 +1393,10 @@
 
 - 성공(200)
 
+| param       | type | description   |
+|-------------|------|---------------|
+| review_type  | Integer | 리뷰 타입 (0: 판매자 후기, 1: 구매 후기) |
+
 ```json
 {
     "id": 4,
@@ -1401,6 +1405,7 @@
     "profile_url": null,
     "location": "노원구 상계동",
     "content": "테스트 리뷰4",
+    "review_type": 0,
     "created_at": "2022-06-17T14:29:35.481689"
 },
 {
@@ -1410,6 +1415,7 @@
     "profile_url": null,
     "location": "노원구 상계동",
     "content": "테스트 리뷰3",
+    "review_type": 1,
     "created_at": "2022-06-17T14:29:35.478303"
 },
 {
@@ -1419,6 +1425,7 @@
     "profile_url": null,
     "location": "노원구 상계동",
     "content": "테스트 리뷰2",
+    "review_type": 0,
     "created_at": "2022-06-17T14:29:35.475205"
 },
 {
@@ -1428,6 +1435,7 @@
     "profile_url": null,
     "location": "노원구 상계동",
     "content": "테스트 리뷰1",
+    "review_type": 0,
     "created_at": "2022-06-17T14:29:35.469625"
 }
 ```
@@ -1448,6 +1456,10 @@
 
 - 성공(200)
 
+| param       | type | description   |
+|-------------|------|---------------|
+| review_type  | Integer | 리뷰 타입 (0: 판매자 후기, 1: 구매 후기) |
+
 ```json
 {
     "id": 4,
@@ -1456,6 +1468,7 @@
     "profile_url": null,
     "location": "노원구 상계동",
     "content": "테스트 리뷰4",
+    "review_type": 0,
     "created_at": "2022-06-17T14:29:35.481689"
 },
 {
@@ -1465,6 +1478,7 @@
     "profile_url": null,
     "location": "노원구 상계동",
     "content": "테스트 리뷰3",
+    "review_type": 0,
     "created_at": "2022-06-17T14:29:35.478303"
 },
 {
@@ -1474,6 +1488,7 @@
     "profile_url": null,
     "location": "노원구 상계동",
     "content": "테스트 리뷰2",
+    "review_type": 0,
     "created_at": "2022-06-17T14:29:35.475205"
 },
 {
@@ -1483,6 +1498,7 @@
     "profile_url": null,
     "location": "노원구 상계동",
     "content": "테스트 리뷰1",
+    "review_type": 0,
     "created_at": "2022-06-17T14:29:35.469625"
 }
 ```
@@ -1607,6 +1623,10 @@
 
 - 성공(200)
 
+| param       | type | description   |
+|-------------|------|---------------|
+| review_type  | Integer | 리뷰 타입 (0: 판매자 후기, 1: 구매 후기) |
+
 ```json
 {
     "id": 4,
@@ -1615,6 +1635,7 @@
     "profile_url": null,
     "location": "노원구 상계동",
     "content": "테스트 리뷰4",
+    "review_type": 1,
     "created_at": "2022-06-17T14:29:35.481689"
 },
 {
@@ -1624,6 +1645,7 @@
     "profile_url": null,
     "location": "노원구 상계동",
     "content": "테스트 리뷰3",
+    "review_type": 1,
     "created_at": "2022-06-17T14:29:35.478303"
 },
 {
@@ -1633,6 +1655,7 @@
     "profile_url": null,
     "location": "노원구 상계동",
     "content": "테스트 리뷰2",
+    "review_type": 1,
     "created_at": "2022-06-17T14:29:35.475205"
 },
 {
@@ -1642,6 +1665,7 @@
     "profile_url": null,
     "location": "노원구 상계동",
     "content": "테스트 리뷰1",
+    "review_type": 1,
     "created_at": "2022-06-17T14:29:35.469625"
 }
 ```
