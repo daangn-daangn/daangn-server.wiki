@@ -1830,7 +1830,7 @@
 - 물품 관련 항목인 `product_id`, `price`, `title`, `thumb_nail_image`과 리뷰 남긴 사용자 항목인 `reviewer_id`, `nickname`, `profile_url`은 동시에 나타나지 않는다. 한 쪽 필드가 채워져있는 경우 나머지 필드는 null
   - 알림 유형이 0인 경우, `price`, `reviewer_id`, `nickname`, `profile_url`이 null
   - 알림 유형이 1인 경우, `reviewer_id`, `nickname`, `profile_url`이 null
-  - 알림 유형이 2인 경우, `price`, `reviewer_id`, `nickname`, `profile_url`이 null
+  - 알림 유형이 2인 경우, `price`이 null
   - 알림 유형이 3인 경우, `product_id`, `price`, `title`, `thumb_nail_image`는 null
 - 추가로 알림 유형 0,1,2 중에 알림 유형 2에서만 `price` 항목을 사용한다.
 
@@ -1866,18 +1866,18 @@
         "view": true
     },
     {
-        "id": 3,
+        "id": 6,
         "noti_code": 2,
         "noti_type": "판매자가 판매완료로 상태를 변경한 경우",
-        "product_id": 1,
+        "product_id": 4,
         "price": null,
         "title": "mockProduct 팝니다3",
-        "thumb_nail_image": "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/product-image/82c55a67-400f-4bef-8066-ecb65cd86582test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220628T075436Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220628%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=33dccbbc28f390025049ee10b697b28b11b8489f46154c52579d1a348f1fd312",
-        "reviewer_id": null,
-        "nickname": null,
-        "profile_url": null,
-        "created_at": "2022-06-28T16:50:44.338378",
-        "view": true
+        "thumb_nail_image": null,
+        "reviewer_id": 2,
+        "nickname": "이재훈",
+        "profile_url": "https://cotchan-test-bucket.s3.ap-northeast-2.amazonaws.com/profile-image/1c50fadb-76db-4892-8d71-6ef517a1dd71img_110x110.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220725T154513Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220725%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=e4b041b043445e14937e8a7715fbc532859644ae11800f83a1fa1e233c5498dc",
+        "created_at": "2022-07-25T10:21:54",
+        "view": false
     },
     {
         "id": 2,
