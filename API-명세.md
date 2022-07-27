@@ -1189,7 +1189,7 @@
         "title": "그램 팝니다",
         "location": "서울시 강동구",
         "price": 9999,
-        "image_url": null,
+        "thumb_nail_image": null,
         "favorite_count": 3,
         "chatting_count": 2,
         "has_review": true,
@@ -1200,7 +1200,7 @@
         "title": "맥북 팝니다",
         "location": "서울시 강동구",
         "price": 9999,
-        "image_url": "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/7f10531b-bff3-4ac0-b185-4e89f820c764test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220604T155616Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220604%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=c9ead73ed5a3b41cb536148ff0f3a5f048ab68298368c2a43c7edd75ba0e887d",
+        "thumb_nail_image": "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/7f10531b-bff3-4ac0-b185-4e89f820c764test001.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220604T155616Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA45U7IOW6L%2F20220604%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=c9ead73ed5a3b41cb536148ff0f3a5f048ab68298368c2a43c7edd75ba0e887d",
         "favorite_count": 0,
         "chatting_count": 0,
         "has_review": true,
@@ -1275,22 +1275,44 @@
 ```json
 [
     {
-        "title": "mockProduct 팝니다2",
-        "location": "노원구 상계동",
-        "price": 20000,
-        "image_url": null,
-        "favorite_count": 4,
+        "id": 3,
+        "title": "WH-1000XM4 팝니다.",
+        "location": "서울특별시 구로구 구로동",
+        "price": 350000,
+        "thumb_nail_image": "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/c488cb78-fbc7-4527-b964-1594afa5e2e7WH_1.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220727T164512Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220727%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=966220682fd28eb16f6e09a5df5a6456f035ece11e20cd4819351aec778f3a13",
+        "favorite_count": 1,
         "chatting_count": 0,
-        "created_at": "2022-05-31T08:10:54.361287"
+        "created_at": "2022-07-27T17:08:57"
     },
     {
-        "title": "mockProduct 팝니다1",
-        "location": "노원구 상계동",
-        "price": 10000,
-        "image_url": null,
-        "favorite_count": 5,
-        "chatting_count": 4,
-        "created_at": "2022-05-31T08:10:54.355857"
+        "id": 2,
+        "title": "에센허브 티트리 아크네 데일리 워시 팔아요.",
+        "location": "서울특별시 구로구 구로동",
+        "price": 12000,
+        "thumb_nail_image": "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/a23ea5cf-bf7a-4282-b426-38ca313ae59a%E1%84%8B%E1%85%A6%E1%84%89%E1%85%A6%E1%86%AB%E1%84%89%E1%85%A7%E1%86%AF%E1%84%92%E1%85%A5%E1%84%87%E1%85%B3_1.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220727T164512Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220727%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=847c0131b37502fbd77f939be41bd99d9b763ee5e3be83c5e060c4998d4512a8",
+        "favorite_count": 2,
+        "chatting_count": 0,
+        "created_at": "2022-07-27T16:56:09"
+    },
+    {
+        "id": 4,
+        "title": "뉴 클린스왑 에이 처분합니다~",
+        "location": "서울특별시 구로구 구로동",
+        "price": 24000,
+        "thumb_nail_image": "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/d9463672-abd6-4a92-8853-d283947d9761clean-swap_1.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220727T164512Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220727%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=342e57291ff30511c129cf029affe5b573d0e37181fd4e4ae2882730ddf74a74",
+        "favorite_count": 1,
+        "chatting_count": 0,
+        "created_at": "2022-07-27T17:13:14"
+    },
+    {
+        "id": 7,
+        "title": "에어컨",
+        "location": "서울특별시 구로구 구로동",
+        "price": 50000,
+        "thumb_nail_image": "https://BUCKET_NAME.s3.ap-northeast-2.amazonaws.com/product-image/c69c0660-b44f-43db-ab13-33376383ee48%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202022-07-27%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%205.20.59.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220727T164512Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Credential=AKIA4EAIYFA4UNFHSYQQ%2F20220727%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=fdc1ee9bc49307632faaf90b220d9e5b7f8d00f2c6799cf390b15701f893c1b8",
+        "favorite_count": 1,
+        "chatting_count": 1,
+        "created_at": "2022-07-27T17:21:42"
     }
 ]
 ```
